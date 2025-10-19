@@ -8,7 +8,8 @@ module Top(
     output SCLK,CS, // serial clock and chip select
     output DAC_SCLK, // DAC Serial Clock
     output DAC_MOSI, // DAC Data (Master Out, Slave In)
-    output DAC_SYNC  // DAC Sync/Chip Select
+    output DAC_SYNC,  // DAC Sync/Chip Select
+    output [0:0] led
     );
     //=====================
     // Params and Constants
@@ -34,6 +35,7 @@ module Top(
     wire dac_update_signal;
     wire dac_is_working;
     wire [11:0] unsigned_dac_value;
+    wire isOpen;
     //=====================  
     // Generate SPI clock @ 12.5 MHz
     //=====================
@@ -98,7 +100,8 @@ module Top(
         .envelope_in (envelope_level),
         .open_threshold (open_threshold_wire),
         .close_threshold (close_threshold_wire),
-        .audio_output (processed_audio_out)
+        .audio_output (processed_audio_out),
+        .isOpen (isOpen)
     );     
     assign unsigned_dac_value = processed_audio_out + 12'd2048;
 
@@ -117,6 +120,7 @@ module Top(
         .chmode (2'b00),              // Channel enabled
         .value  (unsigned_dac_value)  // The audio data to check
     );
+    
     da2 dac_driver_inst (
         .clk     (clk),
         .rst     (reset),
@@ -128,4 +132,5 @@ module Top(
         .value   (unsigned_dac_value), // The audio data to send
         .update  (dac_update_signal)   // The trigger from the auto-updater
     );
+    assign led[0] = isOpen;
 endmodule

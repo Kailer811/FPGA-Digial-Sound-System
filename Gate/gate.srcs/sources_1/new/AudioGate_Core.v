@@ -3,14 +3,15 @@ module AudioGate_Core(
     input reset,
     input signed [11:0] signed_mic_in,
     input [11:0] envelope_in, open_threshold, close_threshold,
-    output reg signed [11:0] audio_output
+    output reg signed [11:0] audio_output,
+    output isOpen
     );
     // define the states for the gate
   
     parameter GATE_CLOSED = 1'b0;
     parameter GATE_OPEN   = 1'b1;
     reg GATE_STATE        = GATE_CLOSED;
-    
+    assign isOpen = GATE_STATE == GATE_OPEN;
     //===================================
     // state machine for the gate control
     //===================================
