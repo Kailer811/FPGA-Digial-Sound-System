@@ -1,0 +1,112 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Fri Oct 17 18:52:33 2025
+| Host         : Ethan running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file Top_control_sets_placed.rpt
+| Design       : Top
+| Device       : xc7a35t
+------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Number of unique control sets                            |    45 |
+| Unused register locations in slices containing registers |   238 |
++----------------------------------------------------------+-------+
+
+
+2. Histogram
+------------
+
++--------+--------------+
+| Fanout | Control Sets |
++--------+--------------+
+|      2 |           37 |
+|      4 |            1 |
+|      8 |            3 |
+|    16+ |            4 |
++--------+--------------+
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               4 |            2 |
+| No           | No                    | Yes                    |              90 |           24 |
+| No           | Yes                   | No                     |              60 |           22 |
+| Yes          | No                    | No                     |              24 |            7 |
+| Yes          | No                    | Yes                    |              32 |           14 |
+| Yes          | Yes                   | No                     |               8 |            1 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++------------------------------------------------+-----------------------------------+-----------------------------------------------+------------------+----------------+
+|                  Clock Signal                  |           Enable Signal           |                Set/Reset Signal               | Slice Load Count | Bel Load Count |
++------------------------------------------------+-----------------------------------+-----------------------------------------------+------------------+----------------+
+|  dac_clk_gen_inst/CLK                          |                                   | dac_clk_gen_inst/SCLK_i_2_n_0                 |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[1]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[1]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[5]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[5]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[10]_LDC_i_1_n_0 |                                   | dac_driver_inst/SDATAbuff_reg[10]_LDC_i_2_n_0 |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[4]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[4]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[3]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[3]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[11]_LDC_i_1_n_0 |                                   | dac_driver_inst/SDATAbuff_reg[11]_LDC_i_2_n_0 |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[2]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[2]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[0]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[0]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[6]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[6]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[7]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[7]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[8]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[8]_LDC_i_2_n_0  |                1 |              2 |
+|  dac_driver_inst/SDATAbuff_reg[9]_LDC_i_1_n_0  |                                   | dac_driver_inst/SDATAbuff_reg[9]_LDC_i_2_n_0  |                1 |              2 |
+|  clk_IBUF_BUFG                                 |                                   | DAC_SYNC_OBUF_BUFG                            |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[4]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[5]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[10]_LDC_i_2_n_0 |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[1]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[11]_LDC_i_2_n_0 |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[2]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[3]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[6]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[9]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[7]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            |                                   | dac_driver_inst/SDATAbuff_reg[8]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[1]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[5]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[10]_LDC_i_1_n_0 |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[4]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[3]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[11]_LDC_i_1_n_0 |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[2]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[0]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[6]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[7]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[8]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | dac_driver_inst/SDATAbuff_reg[9]_LDC_i_1_n_0  |                1 |              2 |
+|  clk_IBUF_BUFG                                 |                                   |                                               |                2 |              4 |
+| ~DAC_SCLK_OBUF_BUFG                            |                                   | DAC_SYNC_OBUF_BUFG                            |                1 |              8 |
+|  clk_IBUF_BUFG                                 | mic3_inst/transaction_counter0__0 | mic3_inst/transaction_counter[3]_i_1_n_0      |                1 |              8 |
+|  DAC_SCLK_OBUF_BUFG                            | dac_driver_inst/count             | DAC_SYNC_OBUF_BUFG                            |                2 |              8 |
+|  clk_IBUF_BUFG                                 | mic3_inst/audio[11]_i_1_n_0       |                                               |                7 |             24 |
+|  DAC_SYNC_OBUF_BUFG                            |                                   | reset_IBUF                                    |                3 |             24 |
+|  mic3_inst/SCLK_OBUF                           |                                   | reset_IBUF                                    |                4 |             26 |
+|  clk_IBUF_BUFG                                 |                                   | reset_IBUF                                    |               13 |             42 |
++------------------------------------------------+-----------------------------------+-----------------------------------------------+------------------+----------------+
+
+

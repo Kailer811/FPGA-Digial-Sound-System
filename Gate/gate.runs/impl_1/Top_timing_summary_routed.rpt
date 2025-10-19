@@ -1,0 +1,2022 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Fri Oct 17 18:53:03 2025
+| Host         : Ethan running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -max_paths 10 -file Top_timing_summary_routed.rpt -pb Top_timing_summary_routed.pb -rpx Top_timing_summary_routed.rpx -warn_on_violation
+| Design       : Top
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.22 2018-03-21
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  false
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock
+2. checking constant_clock
+3. checking pulse_width_clock
+4. checking unconstrained_internal_endpoints
+5. checking no_input_delay
+6. checking no_output_delay
+7. checking multiple_clock
+8. checking generated_clocks
+9. checking loops
+10. checking partial_input_delay
+11. checking partial_output_delay
+12. checking latch_loops
+
+1. checking no_clock
+--------------------
+ There are 13 register/latch pins with no clock driven by root clock pin: clk_div_ctr_reg[2]/Q (HIGH)
+
+ There are 31 register/latch pins with no clock driven by root clock pin: dac_clk_gen_inst/SCLK_reg/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: dac_clk_gen_inst/clk_m_reg/Q (HIGH)
+
+ There are 24 register/latch pins with no clock driven by root clock pin: dac_driver_inst/SYNC_reg/Q (HIGH)
+
+ There are 12 register/latch pins with no clock driven by root clock pin: main_inst/GATE_STATE_reg/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[0]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[10]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[11]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[1]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[2]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[3]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[4]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[5]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[6]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[7]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[8]/Q (HIGH)
+
+ There is 1 register/latch pin with no clock driven by root clock pin: mic3_inst/audio_reg[9]/Q (HIGH)
+
+ There are 13 register/latch pins with no clock driven by root clock pin: mic3_inst/state_reg[0]/Q (HIGH)
+
+ There are 13 register/latch pins with no clock driven by root clock pin: mic3_inst/state_reg[1]/Q (HIGH)
+
+
+2. checking constant_clock
+--------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock
+-----------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints
+--------------------------------------------
+ There are 141 pins that are not constrained for maximum delay. (HIGH)
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay
+--------------------------
+ There are 7 input ports with no input delay specified. (HIGH)
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay
+---------------------------
+ There are 5 ports with no output delay specified. (HIGH)
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock
+--------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks
+----------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops
+-----------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay
+--------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay
+---------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops
+------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+     -6.213     -322.837                     60                   97        0.164        0.000                      0                   97        4.500        0.000                       0                    41  
+
+
+Timing constraints are not met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock        Waveform(ns)       Period(ns)      Frequency(MHz)
+-----        ------------       ----------      --------------
+sys_clk_pin  {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+sys_clk_pin        -6.213     -322.837                     60                   96        0.164        0.000                      0                   96        4.500        0.000                       0                    41  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group         From Clock         To Clock               WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------         ----------         --------               -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+**async_default**  sys_clk_pin        sys_clk_pin              6.091        0.000                      0                    1        1.395        0.000                      0                    1  
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  sys_clk_pin
+  To Clock:  sys_clk_pin
+
+Setup :           60  Failing Endpoints,  Worst Slack       -6.213ns,  Total Violation     -322.837ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.164ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.500ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (VIOLATED) :        -6.213ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2/A[21]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.680ns  (logic 10.848ns (69.184%)  route 4.832ns (30.816%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.869ns = ( 14.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337    20.043 r  env_inst/envelope_q2_i_8/O[1]
+                         net (fo=3, routed)           0.718    20.761    env_inst/envelope_q1[33]
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/A[21]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.528    14.869    env_inst/CLK
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/CLK
+                         clock pessimism              0.258    15.127    
+                         clock uncertainty           -0.035    15.092    
+    DSP48_X1Y24          DSP48E1 (Setup_dsp48e1_CLK_A[21])
+                                                     -0.544    14.548    env_inst/envelope_q2
+  -------------------------------------------------------------------
+                         required time                         14.548    
+                         arrival time                         -20.761    
+  -------------------------------------------------------------------
+                         slack                                 -6.213    
+
+Slack (VIOLATED) :        -6.197ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2/A[23]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.663ns  (logic 10.842ns (69.220%)  route 4.821ns (30.780%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.869ns = ( 14.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.331    20.037 r  env_inst/envelope_q2_i_8/O[3]
+                         net (fo=3, routed)           0.707    20.744    env_inst/envelope_q1[35]
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/A[23]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.528    14.869    env_inst/CLK
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/CLK
+                         clock pessimism              0.258    15.127    
+                         clock uncertainty           -0.035    15.092    
+    DSP48_X1Y24          DSP48E1 (Setup_dsp48e1_CLK_A[23])
+                                                     -0.545    14.547    env_inst/envelope_q2
+  -------------------------------------------------------------------
+                         required time                         14.547    
+                         arrival time                         -20.744    
+  -------------------------------------------------------------------
+                         slack                                 -6.197    
+
+Slack (VIOLATED) :        -6.190ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2__0/A[23]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.654ns  (logic 10.842ns (69.261%)  route 4.812ns (30.739%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.045ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.867ns = ( 14.867 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.331    20.037 r  env_inst/envelope_q2_i_8/O[3]
+                         net (fo=3, routed)           0.698    20.735    env_inst/envelope_q1[35]
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/A[23]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.526    14.867    env_inst/CLK
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/CLK
+                         clock pessimism              0.258    15.125    
+                         clock uncertainty           -0.035    15.090    
+    DSP48_X1Y25          DSP48E1 (Setup_dsp48e1_CLK_A[23])
+                                                     -0.545    14.545    env_inst/envelope_q2__0
+  -------------------------------------------------------------------
+                         required time                         14.545    
+                         arrival time                         -20.735    
+  -------------------------------------------------------------------
+                         slack                                 -6.190    
+
+Slack (VIOLATED) :        -6.109ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2/A[22]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.582ns  (logic 10.767ns (69.101%)  route 4.815ns (30.899%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.869ns = ( 14.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    19.962 r  env_inst/envelope_q2_i_8/O[2]
+                         net (fo=3, routed)           0.701    20.662    env_inst/envelope_q1[34]
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/A[22]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.528    14.869    env_inst/CLK
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/CLK
+                         clock pessimism              0.258    15.127    
+                         clock uncertainty           -0.035    15.092    
+    DSP48_X1Y24          DSP48E1 (Setup_dsp48e1_CLK_A[22])
+                                                     -0.539    14.553    env_inst/envelope_q2
+  -------------------------------------------------------------------
+                         required time                         14.553    
+                         arrival time                         -20.662    
+  -------------------------------------------------------------------
+                         slack                                 -6.109    
+
+Slack (VIOLATED) :        -6.101ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2__0/A[22]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.571ns  (logic 10.767ns (69.147%)  route 4.804ns (30.853%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.045ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.867ns = ( 14.867 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256    19.962 r  env_inst/envelope_q2_i_8/O[2]
+                         net (fo=3, routed)           0.690    20.652    env_inst/envelope_q1[34]
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/A[22]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.526    14.867    env_inst/CLK
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/CLK
+                         clock pessimism              0.258    15.125    
+                         clock uncertainty           -0.035    15.090    
+    DSP48_X1Y25          DSP48E1 (Setup_dsp48e1_CLK_A[22])
+                                                     -0.539    14.551    env_inst/envelope_q2__0
+  -------------------------------------------------------------------
+                         required time                         14.551    
+                         arrival time                         -20.652    
+  -------------------------------------------------------------------
+                         slack                                 -6.101    
+
+Slack (VIOLATED) :        -6.098ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2__0/A[21]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.563ns  (logic 10.848ns (69.703%)  route 4.715ns (30.297%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.045ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.867ns = ( 14.867 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337    20.043 r  env_inst/envelope_q2_i_8/O[1]
+                         net (fo=3, routed)           0.601    20.644    env_inst/envelope_q1[33]
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/A[21]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.526    14.867    env_inst/CLK
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/CLK
+                         clock pessimism              0.258    15.125    
+                         clock uncertainty           -0.035    15.090    
+    DSP48_X1Y25          DSP48E1 (Setup_dsp48e1_CLK_A[21])
+                                                     -0.544    14.546    env_inst/envelope_q2__0
+  -------------------------------------------------------------------
+                         required time                         14.546    
+                         arrival time                         -20.644    
+  -------------------------------------------------------------------
+                         slack                                 -6.098    
+
+Slack (VIOLATED) :        -6.095ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2__0/A[20]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.571ns  (logic 10.743ns (68.994%)  route 4.828ns (31.006%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.045ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.867ns = ( 14.867 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.232    19.938 r  env_inst/envelope_q2_i_8/O[0]
+                         net (fo=3, routed)           0.714    20.652    env_inst/envelope_q1[32]
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/A[20]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.526    14.867    env_inst/CLK
+    DSP48_X1Y25          DSP48E1                                      r  env_inst/envelope_q2__0/CLK
+                         clock pessimism              0.258    15.125    
+                         clock uncertainty           -0.035    15.090    
+    DSP48_X1Y25          DSP48E1 (Setup_dsp48e1_CLK_A[20])
+                                                     -0.533    14.557    env_inst/envelope_q2__0
+  -------------------------------------------------------------------
+                         required time                         14.557    
+                         arrival time                         -20.652    
+  -------------------------------------------------------------------
+                         slack                                 -6.095    
+
+Slack (VIOLATED) :        -6.085ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2/A[20]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.563ns  (logic 10.743ns (69.030%)  route 4.820ns (30.970%))
+  Logic Levels:           20  (CARRY4=13 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.869ns = ( 14.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.706 r  env_inst/envelope_q2_i_9/CO[3]
+                         net (fo=1, routed)           0.000    19.706    env_inst/envelope_q2_i_9_n_0
+    SLICE_X56Y63         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.232    19.938 r  env_inst/envelope_q2_i_8/O[0]
+                         net (fo=3, routed)           0.706    20.644    env_inst/envelope_q1[32]
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/A[20]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.528    14.869    env_inst/CLK
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/CLK
+                         clock pessimism              0.258    15.127    
+                         clock uncertainty           -0.035    15.092    
+    DSP48_X1Y24          DSP48E1 (Setup_dsp48e1_CLK_A[20])
+                                                     -0.533    14.559    env_inst/envelope_q2
+  -------------------------------------------------------------------
+                         required time                         14.559    
+                         arrival time                         -20.644    
+  -------------------------------------------------------------------
+                         slack                                 -6.085    
+
+Slack (VIOLATED) :        -6.076ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2/A[17]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.543ns  (logic 10.731ns (69.042%)  route 4.812ns (30.958%))
+  Logic Levels:           19  (CARRY4=12 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.869ns = ( 14.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337    19.926 r  env_inst/envelope_q2_i_9/O[1]
+                         net (fo=3, routed)           0.698    20.624    env_inst/envelope_q1[29]
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/A[17]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.528    14.869    env_inst/CLK
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/CLK
+                         clock pessimism              0.258    15.127    
+                         clock uncertainty           -0.035    15.092    
+    DSP48_X1Y24          DSP48E1 (Setup_dsp48e1_CLK_A[17])
+                                                     -0.544    14.548    env_inst/envelope_q2
+  -------------------------------------------------------------------
+                         required time                         14.548    
+                         arrival time                         -20.624    
+  -------------------------------------------------------------------
+                         slack                                 -6.076    
+
+Slack (VIOLATED) :        -6.060ns  (required time - arrival time)
+  Source:                 mic3_inst/audio_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            env_inst/envelope_q2/A[19]
+                            (rising edge-triggered cell DSP48E1 clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        15.526ns  (logic 10.725ns (69.079%)  route 4.801ns (30.921%))
+  Logic Levels:           19  (CARRY4=12 DSP48E1=2 LUT1=1 LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        0.047ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.869ns = ( 14.869 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.081ns
+    Clock Pessimism Removal (CPR):    0.258ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.560     5.081    mic3_inst/CLK
+    SLICE_X52Y52         FDRE                                         r  mic3_inst/audio_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X52Y52         FDRE (Prop_fdre_C_Q)         0.518     5.599 f  mic3_inst/audio_reg[0]/Q
+                         net (fo=10, routed)          0.196     5.794    mic3_inst/envelope_q2__1[0]
+    SLICE_X53Y52         LUT1 (Prop_lut1_I0_O)        0.124     5.918 r  mic3_inst/envelope_q2__1_i_21/O
+                         net (fo=1, routed)           0.474     6.393    mic3_inst/envelope_q2__1_i_21_n_0
+    SLICE_X52Y53         CARRY4 (Prop_carry4_CYINIT_CO[3])
+                                                      0.595     6.988 r  mic3_inst/envelope_q2__1_i_14/CO[3]
+                         net (fo=1, routed)           0.000     6.988    mic3_inst/envelope_q2__1_i_14_n_0
+    SLICE_X52Y54         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.323     7.311 r  mic3_inst/envelope_q2__1_i_13/O[1]
+                         net (fo=5, routed)           0.543     7.854    mic3_inst/abs_input0[6]
+    SLICE_X51Y54         LUT6 (Prop_lut6_I5_O)        0.306     8.160 r  mic3_inst/alpha_selected1_carry_i_10/O
+                         net (fo=1, routed)           0.290     8.450    mic3_inst/alpha_selected1_carry_i_10_n_0
+    SLICE_X51Y53         LUT4 (Prop_lut4_I3_O)        0.124     8.574 r  mic3_inst/alpha_selected1_carry_i_1/O
+                         net (fo=1, routed)           0.322     8.896    env_inst/DI[3]
+    SLICE_X53Y53         CARRY4 (Prop_carry4_DI[3]_CO[3])
+                                                      0.385     9.281 r  env_inst/alpha_selected1_carry/CO[3]
+                         net (fo=1, routed)           0.000     9.281    env_inst/alpha_selected1_carry_n_0
+    SLICE_X53Y54         CARRY4 (Prop_carry4_CI_CO[1])
+                                                      0.157     9.438 r  env_inst/alpha_selected1_carry__0/CO[1]
+                         net (fo=29, routed)          0.814    10.252    env_inst/alpha_selected1
+    SLICE_X53Y55         LUT3 (Prop_lut3_I2_O)        0.329    10.581 r  env_inst/envelope_q3_carry_i_4/O
+                         net (fo=1, routed)           0.000    10.581    env_inst/envelope_q3_carry_i_4_n_0
+    SLICE_X53Y55         CARRY4 (Prop_carry4_S[0]_CO[3])
+                                                      0.532    11.113 r  env_inst/envelope_q3_carry/CO[3]
+                         net (fo=1, routed)           0.000    11.113    env_inst/envelope_q3_carry_n_0
+    SLICE_X53Y56         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.227 r  env_inst/envelope_q3_carry__0/CO[3]
+                         net (fo=1, routed)           0.000    11.227    env_inst/envelope_q3_carry__0_n_0
+    SLICE_X53Y57         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.114    11.341 r  env_inst/envelope_q3_carry__1/CO[3]
+                         net (fo=1, routed)           0.000    11.341    env_inst/envelope_q3_carry__1_n_0
+    SLICE_X53Y58         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.334    11.675 r  env_inst/envelope_q3_carry__2/O[1]
+                         net (fo=1, routed)           0.547    12.222    env_inst/envelope_q3[15]
+    DSP48_X1Y22          DSP48E1 (Prop_dsp48e1_B[15]_PCOUT[47])
+                                                      4.030    16.252 r  env_inst/envelope_q2__1/PCOUT[47]
+                         net (fo=1, routed)           0.002    16.254    env_inst/envelope_q2__1_n_106
+    DSP48_X1Y23          DSP48E1 (Prop_dsp48e1_PCIN[47]_P[0])
+                                                      1.518    17.772 r  env_inst/envelope_q2__2/P[0]
+                         net (fo=2, routed)           0.926    18.698    env_inst/envelope_q20_in[17]
+    SLICE_X56Y59         LUT2 (Prop_lut2_I0_O)        0.124    18.822 r  env_inst/envelope_q2_i_32/O
+                         net (fo=1, routed)           0.000    18.822    env_inst/envelope_q2_i_32_n_0
+    SLICE_X56Y59         CARRY4 (Prop_carry4_S[1]_CO[3])
+                                                      0.533    19.355 r  env_inst/envelope_q2_i_12/CO[3]
+                         net (fo=1, routed)           0.000    19.355    env_inst/envelope_q2_i_12_n_0
+    SLICE_X56Y60         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.472 r  env_inst/envelope_q2_i_11/CO[3]
+                         net (fo=1, routed)           0.000    19.472    env_inst/envelope_q2_i_11_n_0
+    SLICE_X56Y61         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117    19.589 r  env_inst/envelope_q2_i_10/CO[3]
+                         net (fo=1, routed)           0.000    19.589    env_inst/envelope_q2_i_10_n_0
+    SLICE_X56Y62         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.331    19.920 r  env_inst/envelope_q2_i_9/O[3]
+                         net (fo=3, routed)           0.687    20.607    env_inst/envelope_q1[31]
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/A[19]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.528    14.869    env_inst/CLK
+    DSP48_X1Y24          DSP48E1                                      r  env_inst/envelope_q2/CLK
+                         clock pessimism              0.258    15.127    
+                         clock uncertainty           -0.035    15.092    
+    DSP48_X1Y24          DSP48E1 (Setup_dsp48e1_CLK_A[19])
+                                                     -0.545    14.547    env_inst/envelope_q2
+  -------------------------------------------------------------------
+                         required time                         14.547    
+                         arrival time                         -20.607    
+  -------------------------------------------------------------------
+                         slack                                 -6.060    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.164ns  (arrival time - required time)
+  Source:                 dac_driver_inst/working_reg/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            dac_clk_gen_inst/clk_m_reg/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.297ns  (logic 0.186ns (62.548%)  route 0.111ns (37.452%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.013ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.958ns
+    Source Clock Delay      (SCD):    1.444ns
+    Clock Pessimism Removal (CPR):    0.501ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.561     1.444    dac_driver_inst/CLK
+    SLICE_X43Y54         FDCE                                         r  dac_driver_inst/working_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y54         FDCE (Prop_fdce_C_Q)         0.141     1.585 r  dac_driver_inst/working_reg/Q
+                         net (fo=4, routed)           0.111     1.697    dac_driver_inst/dac_is_working
+    SLICE_X42Y54         LUT2 (Prop_lut2_I0_O)        0.045     1.742 r  dac_driver_inst/clk_m_i_1/O
+                         net (fo=1, routed)           0.000     1.742    dac_clk_gen_inst/working_reg
+    SLICE_X42Y54         FDRE                                         r  dac_clk_gen_inst/clk_m_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.831     1.958    dac_clk_gen_inst/clk
+    SLICE_X42Y54         FDRE                                         r  dac_clk_gen_inst/clk_m_reg/C
+                         clock pessimism             -0.501     1.457    
+    SLICE_X42Y54         FDRE (Hold_fdre_C_D)         0.120     1.577    dac_clk_gen_inst/clk_m_reg
+  -------------------------------------------------------------------
+                         required time                         -1.577    
+                         arrival time                           1.742    
+  -------------------------------------------------------------------
+                         slack                                  0.164    
+
+Slack (MET) :             0.193ns  (arrival time - required time)
+  Source:                 mic3_inst/transaction_counter_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            mic3_inst/state_reg[0]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.329ns  (logic 0.186ns (56.488%)  route 0.143ns (43.512%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.988ns
+    Source Clock Delay      (SCD):    1.474ns
+    Clock Pessimism Removal (CPR):    0.498ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.591     1.474    mic3_inst/CLK
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X59Y58         FDRE (Prop_fdre_C_Q)         0.141     1.615 f  mic3_inst/transaction_counter_reg[2]/Q
+                         net (fo=3, routed)           0.143     1.759    mic3_inst/transaction_counter_reg__0[2]
+    SLICE_X60Y58         LUT6 (Prop_lut6_I1_O)        0.045     1.804 r  mic3_inst/state[0]_i_1/O
+                         net (fo=1, routed)           0.000     1.804    mic3_inst/state[0]_i_1_n_0
+    SLICE_X60Y58         FDRE                                         r  mic3_inst/state_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.860     1.988    mic3_inst/CLK
+    SLICE_X60Y58         FDRE                                         r  mic3_inst/state_reg[0]/C
+                         clock pessimism             -0.498     1.490    
+    SLICE_X60Y58         FDRE (Hold_fdre_C_D)         0.120     1.610    mic3_inst/state_reg[0]
+  -------------------------------------------------------------------
+                         required time                         -1.610    
+                         arrival time                           1.804    
+  -------------------------------------------------------------------
+                         slack                                  0.193    
+
+Slack (MET) :             0.201ns  (arrival time - required time)
+  Source:                 dac_driver_inst/working_reg/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            dac_driver_inst/contCount_reg/D
+                            (rising edge-triggered cell FDPE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.329ns  (logic 0.186ns (56.613%)  route 0.143ns (43.387%))
+  Logic Levels:           1  (LUT6=1)
+  Clock Path Skew:        0.037ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.959ns
+    Source Clock Delay      (SCD):    1.444ns
+    Clock Pessimism Removal (CPR):    0.478ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.561     1.444    dac_driver_inst/CLK
+    SLICE_X43Y54         FDCE                                         r  dac_driver_inst/working_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X43Y54         FDCE (Prop_fdce_C_Q)         0.141     1.585 r  dac_driver_inst/working_reg/Q
+                         net (fo=4, routed)           0.143     1.728    dac_driver_inst/dac_is_working
+    SLICE_X44Y54         LUT6 (Prop_lut6_I5_O)        0.045     1.773 r  dac_driver_inst/contCount_i_1/O
+                         net (fo=1, routed)           0.000     1.773    dac_driver_inst/contCount0
+    SLICE_X44Y54         FDPE                                         r  dac_driver_inst/contCount_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.831     1.959    dac_driver_inst/CLK
+    SLICE_X44Y54         FDPE                                         r  dac_driver_inst/contCount_reg/C
+                         clock pessimism             -0.478     1.481    
+    SLICE_X44Y54         FDPE (Hold_fdpe_C_D)         0.091     1.572    dac_driver_inst/contCount_reg
+  -------------------------------------------------------------------
+                         required time                         -1.572    
+                         arrival time                           1.773    
+  -------------------------------------------------------------------
+                         slack                                  0.201    
+
+Slack (MET) :             0.247ns  (arrival time - required time)
+  Source:                 mic3_inst/transaction_counter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            mic3_inst/transaction_counter_reg[3]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.354ns  (logic 0.184ns (51.942%)  route 0.170ns (48.058%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.988ns
+    Source Clock Delay      (SCD):    1.474ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.591     1.474    mic3_inst/CLK
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X59Y58         FDRE (Prop_fdre_C_Q)         0.141     1.615 r  mic3_inst/transaction_counter_reg[0]/Q
+                         net (fo=5, routed)           0.170     1.785    mic3_inst/transaction_counter_reg__0[0]
+    SLICE_X59Y58         LUT4 (Prop_lut4_I1_O)        0.043     1.828 r  mic3_inst/transaction_counter[3]_i_2/O
+                         net (fo=1, routed)           0.000     1.828    mic3_inst/p_0_in__0[3]
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[3]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.860     1.988    mic3_inst/CLK
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[3]/C
+                         clock pessimism             -0.514     1.474    
+    SLICE_X59Y58         FDRE (Hold_fdre_C_D)         0.107     1.581    mic3_inst/transaction_counter_reg[3]
+  -------------------------------------------------------------------
+                         required time                         -1.581    
+                         arrival time                           1.828    
+  -------------------------------------------------------------------
+                         slack                                  0.247    
+
+Slack (MET) :             0.264ns  (arrival time - required time)
+  Source:                 mic3_inst/transaction_counter_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            mic3_inst/transaction_counter_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.356ns  (logic 0.186ns (52.212%)  route 0.170ns (47.788%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.988ns
+    Source Clock Delay      (SCD):    1.474ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.591     1.474    mic3_inst/CLK
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X59Y58         FDRE (Prop_fdre_C_Q)         0.141     1.615 r  mic3_inst/transaction_counter_reg[0]/Q
+                         net (fo=5, routed)           0.170     1.785    mic3_inst/transaction_counter_reg__0[0]
+    SLICE_X59Y58         LUT3 (Prop_lut3_I0_O)        0.045     1.830 r  mic3_inst/transaction_counter[2]_i_1/O
+                         net (fo=1, routed)           0.000     1.830    mic3_inst/transaction_counter[2]_i_1_n_0
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.860     1.988    mic3_inst/CLK
+    SLICE_X59Y58         FDRE                                         r  mic3_inst/transaction_counter_reg[2]/C
+                         clock pessimism             -0.514     1.474    
+    SLICE_X59Y58         FDRE (Hold_fdre_C_D)         0.092     1.566    mic3_inst/transaction_counter_reg[2]
+  -------------------------------------------------------------------
+                         required time                         -1.566    
+                         arrival time                           1.830    
+  -------------------------------------------------------------------
+                         slack                                  0.264    
+
+Slack (MET) :             0.268ns  (arrival time - required time)
+  Source:                 dac_driver_inst/contCount_reg/C
+                            (rising edge-triggered cell FDPE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            dac_driver_inst/count_reg/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.375ns  (logic 0.186ns (49.619%)  route 0.189ns (50.381%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.959ns
+    Source Clock Delay      (SCD):    1.445ns
+    Clock Pessimism Removal (CPR):    0.498ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.562     1.445    dac_driver_inst/CLK
+    SLICE_X44Y54         FDPE                                         r  dac_driver_inst/contCount_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X44Y54         FDPE (Prop_fdpe_C_Q)         0.141     1.586 r  dac_driver_inst/contCount_reg/Q
+                         net (fo=4, routed)           0.189     1.775    dac_driver_inst/contCount
+    SLICE_X44Y53         LUT4 (Prop_lut4_I3_O)        0.045     1.820 r  dac_driver_inst/count_i_1/O
+                         net (fo=1, routed)           0.000     1.820    dac_driver_inst/count_i_1_n_0
+    SLICE_X44Y53         FDCE                                         r  dac_driver_inst/count_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.831     1.959    dac_driver_inst/CLK
+    SLICE_X44Y53         FDCE                                         r  dac_driver_inst/count_reg/C
+                         clock pessimism             -0.498     1.461    
+    SLICE_X44Y53         FDCE (Hold_fdce_C_D)         0.091     1.552    dac_driver_inst/count_reg
+  -------------------------------------------------------------------
+                         required time                         -1.552    
+                         arrival time                           1.820    
+  -------------------------------------------------------------------
+                         slack                                  0.268    
+
+Slack (MET) :             0.270ns  (arrival time - required time)
+  Source:                 dac_driver_inst/contCount_reg/C
+                            (rising edge-triggered cell FDPE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            dac_driver_inst/SYNC_reg/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.377ns  (logic 0.186ns (49.356%)  route 0.191ns (50.644%))
+  Logic Levels:           1  (LUT4=1)
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.959ns
+    Source Clock Delay      (SCD):    1.445ns
+    Clock Pessimism Removal (CPR):    0.498ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.562     1.445    dac_driver_inst/CLK
+    SLICE_X44Y54         FDPE                                         r  dac_driver_inst/contCount_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X44Y54         FDPE (Prop_fdpe_C_Q)         0.141     1.586 f  dac_driver_inst/contCount_reg/Q
+                         net (fo=4, routed)           0.191     1.777    dac_driver_inst/contCount
+    SLICE_X44Y55         LUT4 (Prop_lut4_I1_O)        0.045     1.822 r  dac_driver_inst/SYNC_i_1/O
+                         net (fo=1, routed)           0.000     1.822    dac_driver_inst/SYNC_i_1_n_0
+    SLICE_X44Y55         FDCE                                         r  dac_driver_inst/SYNC_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.831     1.959    dac_driver_inst/CLK
+    SLICE_X44Y55         FDCE                                         r  dac_driver_inst/SYNC_reg/C
+                         clock pessimism             -0.498     1.461    
+    SLICE_X44Y55         FDCE (Hold_fdce_C_D)         0.091     1.552    dac_driver_inst/SYNC_reg
+  -------------------------------------------------------------------
+                         required time                         -1.552    
+                         arrival time                           1.822    
+  -------------------------------------------------------------------
+                         slack                                  0.270    
+
+Slack (MET) :             0.289ns  (arrival time - required time)
+  Source:                 main_inst/GATE_STATE_reg/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            main_inst/GATE_STATE_reg/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.409ns  (logic 0.209ns (51.154%)  route 0.200ns (48.846%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.962ns
+    Source Clock Delay      (SCD):    1.447ns
+    Clock Pessimism Removal (CPR):    0.515ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.564     1.447    main_inst/CLK
+    SLICE_X50Y55         FDRE                                         r  main_inst/GATE_STATE_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X50Y55         FDRE (Prop_fdre_C_Q)         0.164     1.611 r  main_inst/GATE_STATE_reg/Q
+                         net (fo=42, routed)          0.200     1.811    main_inst/GATE_STATE
+    SLICE_X50Y55         LUT3 (Prop_lut3_I1_O)        0.045     1.856 r  main_inst/GATE_STATE_i_1/O
+                         net (fo=1, routed)           0.000     1.856    main_inst/GATE_STATE_i_1_n_0
+    SLICE_X50Y55         FDRE                                         r  main_inst/GATE_STATE_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.834     1.962    main_inst/CLK
+    SLICE_X50Y55         FDRE                                         r  main_inst/GATE_STATE_reg/C
+                         clock pessimism             -0.515     1.447    
+    SLICE_X50Y55         FDRE (Hold_fdre_C_D)         0.120     1.567    main_inst/GATE_STATE_reg
+  -------------------------------------------------------------------
+                         required time                         -1.567    
+                         arrival time                           1.856    
+  -------------------------------------------------------------------
+                         slack                                  0.289    
+
+Slack (MET) :             0.299ns  (arrival time - required time)
+  Source:                 clk_div_ctr_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            clk_div_ctr_reg[2]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.406ns  (logic 0.230ns (56.703%)  route 0.176ns (43.297%))
+  Logic Levels:           1  (LUT3=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.988ns
+    Source Clock Delay      (SCD):    1.474ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.591     1.474    clk_IBUF_BUFG
+    SLICE_X58Y59         FDRE                                         r  clk_div_ctr_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y59         FDRE (Prop_fdre_C_Q)         0.128     1.602 r  clk_div_ctr_reg[2]/Q
+                         net (fo=3, routed)           0.176     1.778    spi_clk
+    SLICE_X58Y59         LUT3 (Prop_lut3_I2_O)        0.102     1.880 r  clk_div_ctr[2]_i_1/O
+                         net (fo=1, routed)           0.000     1.880    clk_div_ctr[2]_i_1_n_0
+    SLICE_X58Y59         FDRE                                         r  clk_div_ctr_reg[2]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.860     1.988    clk_IBUF_BUFG
+    SLICE_X58Y59         FDRE                                         r  clk_div_ctr_reg[2]/C
+                         clock pessimism             -0.514     1.474    
+    SLICE_X58Y59         FDRE (Hold_fdre_C_D)         0.107     1.581    clk_div_ctr_reg[2]
+  -------------------------------------------------------------------
+                         required time                         -1.581    
+                         arrival time                           1.880    
+  -------------------------------------------------------------------
+                         slack                                  0.299    
+
+Slack (MET) :             0.327ns  (arrival time - required time)
+  Source:                 clk_div_ctr_reg[0]/C
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            clk_div_ctr_reg[1]/D
+                            (rising edge-triggered cell FDRE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             sys_clk_pin
+  Path Type:              Hold (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        0.418ns  (logic 0.186ns (44.494%)  route 0.232ns (55.506%))
+  Logic Levels:           1  (LUT2=1)
+  Clock Path Skew:        0.000ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.988ns
+    Source Clock Delay      (SCD):    1.474ns
+    Clock Pessimism Removal (CPR):    0.514ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.591     1.474    clk_IBUF_BUFG
+    SLICE_X58Y59         FDRE                                         r  clk_div_ctr_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X58Y59         FDRE (Prop_fdre_C_Q)         0.141     1.615 r  clk_div_ctr_reg[0]/Q
+                         net (fo=3, routed)           0.232     1.847    clk_div_ctr_reg_n_0_[0]
+    SLICE_X58Y59         LUT2 (Prop_lut2_I0_O)        0.045     1.892 r  clk_div_ctr[1]_i_1/O
+                         net (fo=1, routed)           0.000     1.892    clk_div_ctr[1]_i_1_n_0
+    SLICE_X58Y59         FDRE                                         r  clk_div_ctr_reg[1]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.860     1.988    clk_IBUF_BUFG
+    SLICE_X58Y59         FDRE                                         r  clk_div_ctr_reg[1]/C
+                         clock pessimism             -0.514     1.474    
+    SLICE_X58Y59         FDRE (Hold_fdre_C_D)         0.091     1.565    clk_div_ctr_reg[1]
+  -------------------------------------------------------------------
+                         required time                         -1.565    
+                         arrival time                           1.892    
+  -------------------------------------------------------------------
+                         slack                                  0.327    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         sys_clk_pin
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { clk }
+
+Check Type        Corner  Lib Pin  Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     BUFG/I   n/a            2.155         10.000      7.845      BUFGCTRL_X0Y2  clk_IBUF_BUFG_inst/I
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X58Y59   clk_div_ctr_reg[0]/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X58Y59   clk_div_ctr_reg[1]/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X58Y59   clk_div_ctr_reg[2]/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X42Y54   dac_clk_gen_inst/clk_m_reg/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X57Y61   env_inst/envelope_q_reg[12]/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X56Y61   env_inst/envelope_q_reg[13]/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X56Y61   env_inst/envelope_q_reg[14]/C
+Min Period        n/a     FDRE/C   n/a            1.000         10.000      9.000      SLICE_X55Y61   env_inst/envelope_q_reg[15]/C
+Min Period        n/a     FDCE/C   n/a            1.000         10.000      9.000      SLICE_X44Y55   dac_driver_inst/SYNC_reg/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X58Y59   clk_div_ctr_reg[0]/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X58Y59   clk_div_ctr_reg[1]/C
+Low Pulse Width   Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X58Y59   clk_div_ctr_reg[2]/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X58Y59   clk_div_ctr_reg[0]/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X58Y59   clk_div_ctr_reg[1]/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X58Y59   clk_div_ctr_reg[2]/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X42Y54   dac_clk_gen_inst/clk_m_reg/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X56Y62   env_inst/envelope_q_reg[16]/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X56Y62   env_inst/envelope_q_reg[17]/C
+Low Pulse Width   Fast    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X57Y62   env_inst/envelope_q_reg[18]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X42Y54   dac_clk_gen_inst/clk_m_reg/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X57Y61   env_inst/envelope_q_reg[12]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X56Y61   env_inst/envelope_q_reg[13]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X56Y61   env_inst/envelope_q_reg[14]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X55Y61   env_inst/envelope_q_reg[15]/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X44Y55   dac_driver_inst/SYNC_reg/C
+High Pulse Width  Slow    FDPE/C   n/a            0.500         5.000       4.500      SLICE_X44Y54   dac_driver_inst/contCount_reg/C
+High Pulse Width  Slow    FDCE/C   n/a            0.500         5.000       4.500      SLICE_X44Y53   dac_driver_inst/count_reg/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X56Y62   env_inst/envelope_q_reg[16]/C
+High Pulse Width  Slow    FDRE/C   n/a            0.500         5.000       4.500      SLICE_X56Y62   env_inst/envelope_q_reg[17]/C
+
+
+
+---------------------------------------------------------------------------------------------------
+Path Group:  **async_default**
+From Clock:  sys_clk_pin
+  To Clock:  sys_clk_pin
+
+Setup :            0  Failing Endpoints,  Worst Slack        6.091ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        1.395ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             6.091ns  (required time - arrival time)
+  Source:                 dac_driver_inst/SYNC_reg/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            dac_driver_inst/contCount_reg/PRE
+                            (recovery check against rising-edge clock sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Recovery (Max at Slow Process Corner)
+  Requirement:            10.000ns  (sys_clk_pin rise@10.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        3.490ns  (logic 0.552ns (15.817%)  route 2.938ns (84.183%))
+  Logic Levels:           1  (BUFG=1)
+  Clock Path Skew:        -0.025ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    4.779ns = ( 14.779 - 10.000 ) 
+    Source Clock Delay      (SCD):    5.076ns
+    Clock Pessimism Removal (CPR):    0.272ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.458     1.458 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.967     3.425    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.096     3.521 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.555     5.076    dac_driver_inst/CLK
+    SLICE_X44Y55         FDCE                                         r  dac_driver_inst/SYNC_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X44Y55         FDCE (Prop_fdce_C_Q)         0.456     5.532 f  dac_driver_inst/SYNC_reg/Q
+                         net (fo=27, routed)          1.174     6.705    DAC_SYNC_OBUF
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.096     6.801 f  DAC_SYNC_OBUF_BUFG_inst/O
+                         net (fo=22, routed)          1.764     8.566    dac_driver_inst/AR[0]
+    SLICE_X44Y54         FDPE                                         f  dac_driver_inst/contCount_reg/PRE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                     10.000    10.000 r  
+    W5                                                0.000    10.000 r  clk (IN)
+                         net (fo=0)                   0.000    10.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         1.388    11.388 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           1.862    13.250    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.091    13.341 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          1.438    14.779    dac_driver_inst/CLK
+    SLICE_X44Y54         FDPE                                         r  dac_driver_inst/contCount_reg/C
+                         clock pessimism              0.272    15.051    
+                         clock uncertainty           -0.035    15.016    
+    SLICE_X44Y54         FDPE (Recov_fdpe_C_PRE)     -0.359    14.657    dac_driver_inst/contCount_reg
+  -------------------------------------------------------------------
+                         required time                         14.657    
+                         arrival time                          -8.566    
+  -------------------------------------------------------------------
+                         slack                                  6.091    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             1.395ns  (arrival time - required time)
+  Source:                 dac_driver_inst/SYNC_reg/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            dac_driver_inst/contCount_reg/PRE
+                            (removal check against rising-edge clock sys_clk_pin  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             **async_default**
+  Path Type:              Removal (Min at Fast Process Corner)
+  Requirement:            0.000ns  (sys_clk_pin rise@0.000ns - sys_clk_pin rise@0.000ns)
+  Data Path Delay:        1.316ns  (logic 0.167ns (12.694%)  route 1.149ns (87.306%))
+  Logic Levels:           1  (BUFG=1)
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.959ns
+    Source Clock Delay      (SCD):    1.445ns
+    Clock Pessimism Removal (CPR):    0.498ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.226     0.226 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.631     0.858    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.026     0.884 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.562     1.445    dac_driver_inst/CLK
+    SLICE_X44Y55         FDCE                                         r  dac_driver_inst/SYNC_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X44Y55         FDCE (Prop_fdce_C_Q)         0.141     1.586 f  dac_driver_inst/SYNC_reg/Q
+                         net (fo=27, routed)          0.511     2.097    DAC_SYNC_OBUF
+    BUFGCTRL_X0Y1        BUFG (Prop_bufg_I_O)         0.026     2.123 f  DAC_SYNC_OBUF_BUFG_inst/O
+                         net (fo=22, routed)          0.638     2.761    dac_driver_inst/AR[0]
+    SLICE_X44Y54         FDPE                                         f  dac_driver_inst/contCount_reg/PRE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk_pin rise edge)
+                                                      0.000     0.000 r  
+    W5                                                0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    W5                   IBUF (Prop_ibuf_I_O)         0.414     0.414 r  clk_IBUF_inst/O
+                         net (fo=1, routed)           0.685     1.099    clk_IBUF
+    BUFGCTRL_X0Y2        BUFG (Prop_bufg_I_O)         0.029     1.128 r  clk_IBUF_BUFG_inst/O
+                         net (fo=42, routed)          0.831     1.959    dac_driver_inst/CLK
+    SLICE_X44Y54         FDPE                                         r  dac_driver_inst/contCount_reg/C
+                         clock pessimism             -0.498     1.461    
+    SLICE_X44Y54         FDPE (Remov_fdpe_C_PRE)     -0.095     1.366    dac_driver_inst/contCount_reg
+  -------------------------------------------------------------------
+                         required time                         -1.366    
+                         arrival time                           2.761    
+  -------------------------------------------------------------------
+                         slack                                  1.395    
+
+
+
+
+
