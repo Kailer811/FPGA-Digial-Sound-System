@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Fri Oct 17 11:22:02 2025
+| Date         : Fri Oct 24 14:58:18 2025
 | Host         : Russell running 64-bit major release  (build 9200)
 | Command      : report_drc -file board_drc_opted.rpt -pb board_drc_opted.pb -rpx board_drc_opted.rpx
 | Design       : board
@@ -24,28 +24,12 @@ Table of Contents
       Design limits: <entire design considered>
            Ruledeck: default
              Max violations: <unlimited>
-             Violations found: 1
-+-------------+----------+-------------------------------------------------------------+------------+
-| Rule        | Severity | Description                                                 | Violations |
-+-------------+----------+-------------------------------------------------------------+------------+
-| PLHOLDVIO-2 | Warning  | Non-Optimal connections which could lead to hold violations | 1          |
-+-------------+----------+-------------------------------------------------------------+------------+
+             Violations found: 0
++------+----------+-------------+------------+
+| Rule | Severity | Description | Violations |
++------+----------+-------------+------------+
++------+----------+-------------+------------+
 
 2. REPORT DETAILS
 -----------------
-PLHOLDVIO-2#1 Warning
-Non-Optimal connections which could lead to hold violations  
-A LUT uut/sclk_OBUF_inst_i_1 is driving clock pin of 17 cells. This could lead to large hold time violations. First few involved cells are:
-    uut/rx_buff_reg[0] {FDCE}
-    uut/rx_buff_reg[10] {FDCE}
-    uut/rx_buff_reg[11] {FDCE}
-    uut/rx_buff_reg[12] {FDCE}
-    uut/rx_buff_reg[1] {FDCE}
-    uut/rx_buff_reg[2] {FDCE}
-    uut/rx_buff_reg[3] {FDCE}
-    uut/rx_buff_reg[4] {FDCE}
-    uut/rx_buff_reg[5] {FDCE}
-
-Related violations: <none>
-
 

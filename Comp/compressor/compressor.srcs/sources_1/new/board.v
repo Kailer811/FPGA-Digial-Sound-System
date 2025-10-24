@@ -1,75 +1,64 @@
-`timescale 1ns / 1ps
-//////////////////////////////////////////////////////////////////////////////////
-// Company: 
-// Engineer: 
-// 
-// Create Date: 10/17/2025 10:58:56 AM
-// Design Name: 
-// Module Name: board
-// Project Name: 
-// Target Devices: 
-// Tool Versions: 
-// Description: 
-// 
-// Dependencies: 
-// 
-// Revision:
-// Revision 0.01 - File Created
-// Additional Comments:
-// 
-//////////////////////////////////////////////////////////////////////////////////
-
-
 /* ------------------------------------------------ *
- * Title       : Pmod MIC3 interface test board     *
- * Project     : Pmod MIC3 interface                *
+ * Title       : Pmod DA2 interface test            *
+ * Project     : Pmod DA2 interface                 *
  * ------------------------------------------------ *
- * File        : test_board.v                       *
+ * File        : test.v                             *
  * Author      : Yigit Suoglu                       *
- * Last Edit   : 12/12/2020                         *
+ * Last Edit   : 06/01/2021                         *
  * ------------------------------------------------ *
- * Description : Test interface using LEDs          *
+ * Description : Test code for Pmod DA2 interface   *
  * ------------------------------------------------ */
 
-//`include "Pmods/MIC3/Sources/mic3.v"
+//`include "Pmods/DA2/Sources/da2.v"
+//`include "Utils/ssd_util.v"
 //`include "Utils/btn_debouncer.v"
 
 module board(
   input clk,
-  input reset,
-  input miso, //P3
-  output cs, //P1
-  output sclk, //P4
-  input sw,
-  input btnC,
-  output [15:0] led);
-  wire [11:0] audio;
-  wire new_data;
-  wire read, single;
+  input rst,
+  input [11:0] sw,
+  input btnR,
+  input updateC,
+  output [3:0] an,
+  output [6:0] seg,
+  input enR,
+  input inR, 
+  output SCLK,
+  output SDATA,
+  output SYNC);
+  wire updateS, update, SCLK_en, SCLK_gen;
+  reg [11:0] R_sig;
+  wire [11:0] val;
 
-  assign read = single | sw;
+  debouncer btnbd(clk, rst, btnR, updateS);
+  da2 uut(clk, rst, SCLK, SDATA, SYNC, SCLK_en, 2'd0, val, update);
+  clkDiv25en sclkGEN(clk, rst, 1'b1, SCLK_gen);
   
-  reg [2:0] spi_div;
-  always @(posedge clk) spi_div <= spi_div + 3'd1;
-  wire ext_spi_clk = spi_div[2]; // 100 MHz / 8 = 12.5 MHz
+  ssd_util ssdCNTR(
+    .clk(clk),
+    .rst(rst),
+    .in0(4'b0111),    // leftmost digit
+    .in1(sw[11:8]),
+    .in2(sw[7:4]),
+    .in3(sw[3:0]),
+    .an(an),
+    .seg(seg),
+    .dp()             // optional: leave unconnected or connect to a wire
+  );
 
-  //Monitor audio from LEDs
-  assign led[0]  = (audio > 12'd241);
-  assign led[1]  = (audio > 12'd482);
-  assign led[2]  = (audio > 12'd723);
-  assign led[3]  = (audio > 12'd964);
-  assign led[4]  = (audio > 12'd1205);
-  assign led[5]  = (audio > 12'd1446);
-  assign led[6]  = (audio > 12'd1686);
-  assign led[7]  = (audio > 12'd1927);
-  assign led[8]  = (audio > 12'd2168);
-  assign led[9]  = (audio > 12'd2409);
-  assign led[10] = (audio > 12'd2650);
-  assign led[11] = (audio > 12'd2891);
-  assign led[12] = (audio > 12'd3132);
-  assign led[13] = (audio > 12'd3373);
-  assign led[14] = (audio > 12'd3614);
-  assign led[15] = (audio > 12'd3855);
+  da2ClkEn extClkContr(clk,SCLK_en,SCLK_gen,SCLK);
   
-  mic3 uut(clk, reset, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
+  assign update = updateS | updateC;
+  assign val = (enR) ? R_sig : sw;
+  always@(negedge SYNC or posedge rst)
+    begin
+      if(rst)
+        begin
+          R_sig <= 12'd0;
+        end
+      else
+        begin
+          R_sig <= R_sig + {11'd0, inR} + ({12{inR}} ^ {11'd0, enR});
+        end
+    end
 endmodule//board
