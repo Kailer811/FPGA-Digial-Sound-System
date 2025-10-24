@@ -36,4 +36,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log Fx_unit.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fx_unit.tcl
+EAStep vivado -log Fs_clk.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fs_clk.tcl

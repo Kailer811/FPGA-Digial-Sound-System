@@ -6,4 +6,4 @@
 # Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 #
 
-vivado -log Fx_unit.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fx_unit.tcl -notrace
+vivado -log Fs_clk.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fs_clk.tcl -notrace

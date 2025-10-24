@@ -28,12 +28,7 @@ set_property default_lib xil_defaultlib [current_project]
 set_property target_language Verilog [current_project]
 set_property ip_output_repo /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
-read_verilog -library xil_defaultlib {
-  /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fs_clk.v
-  /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Spi_clk.v
-  /home/kailer/Downloads/EE2026/FDP/Pmod/mic3.v
-  /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v
-}
+read_verilog -library xil_defaultlib /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fs_clk.v
 # Mark all dcp files as not used in implementation to prevent them from being
 # stitched into the results of this synthesis run. Any black boxes in the
 # design are intentionally left as such for best results. Dcp files will be
@@ -48,12 +43,12 @@ set_property used_in_implementation false [get_files /home/kailer/Downloads/Basy
 set_param ips.enableIPCacheLiteLoad 0
 close [open __synthesis_is_running__ w]
 
-synth_design -top Fx_unit -part xc7a35tcpg236-1
+synth_design -top Fs_clk -part xc7a35tcpg236-1
 
 
 # disable binary constraint mode for synth run checkpoints
 set_param constraints.enableBinaryConstraints false
-write_checkpoint -force -noxdef Fx_unit.dcp
-create_report "synth_1_synth_report_utilization_0" "report_utilization -file Fx_unit_utilization_synth.rpt -pb Fx_unit_utilization_synth.pb"
+write_checkpoint -force -noxdef Fs_clk.dcp
+create_report "synth_1_synth_report_utilization_0" "report_utilization -file Fs_clk_utilization_synth.rpt -pb Fs_clk_utilization_synth.pb"
 file delete __synthesis_is_running__
 close [open __synthesis_is_complete__ w]

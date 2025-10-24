@@ -37,4 +37,16 @@ module Fx_unit(
     mic3 fx_mic(.clk (clk), .rst (rst), .ext_spi_clk (spi_clk),
                 .SCLK (Mic3_sclk), .CS (Mic3_cs), .MISO (Mic3_miso),
                 .read (sample), .audio (Mic3_aud), .new_data (Mic3_new_data));
+    wire signed [15:0] signed_aud = ( $signed({1'b0, Mic3_aud}) - 16'sd2048 ) << 4;
+    // wire [31:0] gained_aud;
+    // gain fx_gain (clk, sample, signed_aud, gain, gained_out);
+    wire signed [15:0] delay_aud, feedback, wet, audio_out;
+    delay #(.DEPTH(15000)) D (.clk(clk), .sample(sample), .audio_in(signed_aud), .audio_out(delay_aud))
+    gain G(.clk(clk), .sample(sample), .audio_in(feedback), .gain(16'h4000), .audio_out(wet));
+    assign feedback = signed_aud + wet;
+    mix2aud M (.clk(clk), .sample(sample), .a(signed_aud), .b(wet), .mix(16'h3333), .audio_out(audio_out));
+    wire signed [11:0] dac_in;
+    assign dac_in = audio_out >>> 4;
+
+
 endmodule

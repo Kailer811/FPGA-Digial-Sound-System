@@ -1,13 +1,13 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
----------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (lin64) Build 2258646 Thu Jun 14 20:02:38 MDT 2018
-| Date         : Thu Oct 16 23:08:06 2025
+| Date         : Fri Oct 17 11:36:38 2025
 | Host         : kailer-Yoga-Pro-7-14AHP9 running 64-bit Linux Mint 22.1
-| Command      : report_utilization -file Fx_unit_utilization_synth.rpt -pb Fx_unit_utilization_synth.pb
-| Design       : Fx_unit
+| Command      : report_utilization -file Fs_clk_utilization_synth.rpt -pb Fs_clk_utilization_synth.pb
+| Design       : Fs_clk
 | Device       : 7a35tcpg236-1
 | Design State : Synthesized
----------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------
 
 Utilization Design Information
 
@@ -30,11 +30,11 @@ Table of Contents
 +-------------------------+------+-------+-----------+-------+
 |        Site Type        | Used | Fixed | Available | Util% |
 +-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             |   34 |     0 |     20800 |  0.16 |
-|   LUT as Logic          |   34 |     0 |     20800 |  0.16 |
+| Slice LUTs*             |   18 |     0 |     20800 |  0.09 |
+|   LUT as Logic          |   18 |     0 |     20800 |  0.09 |
 |   LUT as Memory         |    0 |     0 |      9600 |  0.00 |
-| Slice Registers         |   26 |     0 |     41600 |  0.06 |
-|   Register as Flip Flop |   26 |     0 |     41600 |  0.06 |
+| Slice Registers         |   12 |     0 |     41600 |  0.03 |
+|   Register as Flip Flop |   12 |     0 |     41600 |  0.03 |
 |   Register as Latch     |    0 |     0 |     41600 |  0.00 |
 | F7 Muxes                |    0 |     0 |     16300 |  0.00 |
 | F8 Muxes                |    0 |     0 |      8150 |  0.00 |
@@ -57,7 +57,7 @@ Table of Contents
 | 0     |          Yes |           - |          Set |
 | 0     |          Yes |           - |        Reset |
 | 0     |          Yes |         Set |            - |
-| 26    |          Yes |       Reset |            - |
+| 12    |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
@@ -90,7 +90,7 @@ Table of Contents
 +-----------------------------+------+-------+-----------+-------+
 |          Site Type          | Used | Fixed | Available | Util% |
 +-----------------------------+------+-------+-----------+-------+
-| Bonded IOB                  |    4 |     0 |       106 |  3.77 |
+| Bonded IOB                  |    2 |     0 |       106 |  1.89 |
 | Bonded IPADs                |    0 |     0 |        10 |  0.00 |
 | Bonded OPADs                |    0 |     0 |         4 |  0.00 |
 | PHY_CONTROL                 |    0 |     0 |         5 |  0.00 |
@@ -149,15 +149,14 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| FDRE     |   26 |        Flop & Latch |
-| LUT6     |   15 |                 LUT |
-| LUT3     |   10 |                 LUT |
-| LUT5     |    7 |                 LUT |
-| LUT4     |    7 |                 LUT |
-| LUT2     |    5 |                 LUT |
-| IBUF     |    3 |                  IO |
-| LUT1     |    2 |                 LUT |
-| OBUFT    |    1 |                  IO |
+| FDRE     |   12 |        Flop & Latch |
+| LUT6     |   10 |                 LUT |
+| LUT5     |    4 |                 LUT |
+| LUT4     |    4 |                 LUT |
+| LUT3     |    4 |                 LUT |
+| OBUF     |    1 |                  IO |
+| LUT2     |    1 |                 LUT |
+| IBUF     |    1 |                  IO |
 | BUFG     |    1 |               Clock |
 +----------+------+---------------------+
 

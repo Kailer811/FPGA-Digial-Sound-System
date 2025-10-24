@@ -27,9 +27,9 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 // pre-commands:
-ISETouchFile( "init_design", "begin" );
+ISETouchFile( "write_bitstream", "begin" );
 ISEStep( "vivado",
-         "-log Fx_unit.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fx_unit.tcl -notrace" );
+         "-log Fs_clk.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fs_clk.tcl -notrace" );
 
 
 
