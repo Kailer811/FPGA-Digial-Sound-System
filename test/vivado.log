@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:02:38 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Fri Oct 24 20:06:03 2025
+# Process ID: 227396
+# Current directory: /home/kailer/EE2026/FDP/test
+# Command line: vivado
+# Log file: /home/kailer/EE2026/FDP/test/vivado.log
+# Journal file: /home/kailer/EE2026/FDP/test/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /home/kailer/EE2026/FDP/Pmod/compressor/compressor.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/russe/AppData/Roaming/Xilinx/Vivado/.Xil/Vivado-20888-Russell/PrjAr/_X_' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2018.2/data/ip'.
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Fri Oct 24 20:16:40 2025] Launched synth_1...
+Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/compressor/compressor.runs/synth_1/runme.log
+[Fri Oct 24 20:16:40 2025] Launched impl_1...
+Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/compressor/compressor.runs/impl_1/runme.log
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 25 11:29:35 2025...

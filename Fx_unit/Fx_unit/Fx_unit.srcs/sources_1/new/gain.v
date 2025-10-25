@@ -27,4 +27,14 @@ module gain(
     input signed [15:0] gain,
     output reg signed [15:0] audio_out
     );
+    reg signed [47:0] product;
+    reg signed [31:0] multiply;
+
+    always @ (posedge clk) begin
+        if (sample) begin
+            product = audio_in * gain;
+            multiply = product >>> 15;
+            audio_out <= (multiply > 32767) ? 16'sh7FFF : (multiply < -32768) ? sh8000 : multiply[15:0];
+        end
+    end
 endmodule

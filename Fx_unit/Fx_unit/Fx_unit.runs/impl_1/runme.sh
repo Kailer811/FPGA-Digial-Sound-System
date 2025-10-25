@@ -37,7 +37,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .init_design.begin.rst
-EAStep vivado -log Fx_unit.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fx_unit.tcl -notrace
+/bin/touch .write_bitstream.begin.rst
+EAStep vivado -log Fs_clk.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fs_clk.tcl -notrace
 
 

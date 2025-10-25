@@ -2,11 +2,11 @@
 # Vivado v2018.2 (64-bit)
 # SW Build 2258646 on Thu Jun 14 20:02:38 MDT 2018
 # IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
-# Start of session at: Thu Oct 16 23:08:06 2025
-# Process ID: 28437
+# Start of session at: Fri Oct 17 11:38:07 2025
+# Process ID: 58428
 # Current directory: /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/impl_1
-# Command line: vivado -log Fx_unit.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Fx_unit.tcl -notrace
-# Log file: /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/impl_1/Fx_unit.vdi
+# Command line: vivado -log Fs_clk.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Fs_clk.tcl -notrace
+# Log file: /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/impl_1/Fs_clk.vdi
 # Journal file: /home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/impl_1/vivado.jou
 #-----------------------------------------------------------
-source Fx_unit.tcl -notrace
+source Fs_clk.tcl -notrace

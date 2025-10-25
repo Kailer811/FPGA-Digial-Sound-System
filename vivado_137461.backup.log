@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:02:38 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Fri Oct 24 16:34:18 2025
+# Process ID: 137461
+# Current directory: /home/kailer/EE2026/FDP
+# Command line: vivado
+# Log file: /home/kailer/EE2026/FDP/vivado.log
+# Journal file: /home/kailer/EE2026/FDP/vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project /home/kailer/EE2026/init_dp/FDP.xpr
+INFO: [Project 1-313] Project file moved from '/home/kailer/Downloads/EE2026/FDP' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2018.2/data/ip'.
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Oct 24 16:34:39 2025...
