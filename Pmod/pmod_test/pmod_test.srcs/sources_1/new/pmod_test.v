@@ -21,15 +21,20 @@
 
 
 module pmod_test(
-    input clk,
-    input rst,
-    input miso, //P3
-    output cs, //P1
-    output sclk, //P4
-    input sw,
-    input btnR,
-    output [15:0] led
+    clk, rst,
+    miso, cs, sclk,// P3, P1, P4
+    
+    sw, btnR, led,
+
+    sync_dac, sclk_dac, sdata_dac, sdata_dac2 //P1, P4, __ , P2-3
     );
+  input clk, rst, miso;
+  output cs, sclk;
+
+  input sw, btnR;
+  output [15:0] led;
+
+  output sync_dac, sclk_dac, sdata_dac, sdata_dac2; 
 
   wire [11:0] audio;
   wire new_data;
@@ -60,4 +65,5 @@ module pmod_test(
   assign led[15] = (audio > 12'd3855);
   
   mic3 uut(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
+  amp2 amp(clk, rst, audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
 endmodule

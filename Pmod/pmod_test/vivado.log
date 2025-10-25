@@ -2,28 +2,41 @@
 # Vivado v2018.2 (64-bit)
 # SW Build 2258646 on Thu Jun 14 20:02:38 MDT 2018
 # IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
-# Start of session at: Fri Oct 24 20:11:27 2025
-# Process ID: 230216
+# Start of session at: Sat Oct 25 11:41:15 2025
+# Process ID: 282811
 # Current directory: /home/kailer/EE2026/FDP/Pmod/pmod_test
-# Command line: vivado pmod_test.xpr
+# Command line: vivado
 # Log file: /home/kailer/EE2026/FDP/Pmod/pmod_test/vivado.log
 # Journal file: /home/kailer/EE2026/FDP/Pmod/pmod_test/vivado.jou
 #-----------------------------------------------------------
 start_gui
-open_project pmod_test.xpr
+open_project /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr
 Scanning sources...
 Finished scanning sources
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2018.2/data/ip'.
 update_compile_order -fileset sources_1
+close [ open /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/amp2.v w ]
+add_files /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/amp2.v
+update_compile_order -fileset sources_1
+export_ip_user_files -of_objects  [get_files /home/kailer/EE2026/FDP/Basys3_main_const.xdc] -no_script -reset -force -quiet
+remove_files  -fileset constrs_1 /home/kailer/EE2026/FDP/Basys3_main_const.xdc
+add_files -fileset constrs_1 -norecurse /home/kailer/EE2026/FDP/Pmod/pmod_test/Basys3_main_const.xdc
+update_compile_order -fileset sources_1
 update_compile_order -fileset sources_1
 update_compile_order -fileset sources_1
 reset_run synth_1
 launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 20:20:44 2025] Launched synth_1...
+[Sat Oct 25 12:02:36 2025] Launched synth_1...
 Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 20:20:44 2025] Launched impl_1...
+[Sat Oct 25 12:02:36 2025] Launched impl_1...
+Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
+reset_run synth_1
+launch_runs impl_1 -to_step write_bitstream -jobs 8
+[Sat Oct 25 12:07:09 2025] Launched synth_1...
+Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
+[Sat Oct 25 12:07:09 2025] Launched impl_1...
 Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
 open_hw
 connect_hw_server
@@ -36,39 +49,6 @@ INFO: [Labtools 27-2221] Launch Output:
     ** Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 
 
-open_hw_target
-INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183B9A8D9A
-set_property PROGRAM.FILE {/home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/pmod_test.bit} [get_hw_devices xc7a35t_0]
-current_hw_device [get_hw_devices xc7a35t_0]
-refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
-INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
-WARNING: [Labtools 27-3361] The debug hub core was not detected.
-Resolution: 
-1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
-2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
-For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
-set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
-set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
-set_property PROGRAM.FILE {/home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/pmod_test.bit} [get_hw_devices xc7a35t_0]
-program_hw_devices [get_hw_devices xc7a35t_0]
-INFO: [Labtools 27-3164] End of startup status: HIGH
-refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
-INFO: [Labtools 27-1434] Device xc7a35t (JTAG device index = 0) is programmed with a design that has no supported debug core(s) in it.
-WARNING: [Labtools 27-3361] The debug hub core was not detected.
-Resolution: 
-1. Make sure the clock connected to the debug hub (dbg_hub) core is a free running clock and is active.
-2. Make sure the BSCAN_SWITCH_USER_MASK device property in Vivado Hardware Manager reflects the user scan chain setting in the design and refresh the device.  To determine the user scan chain setting in the design, open the implemented design and use 'get_property C_USER_SCAN_CHAIN [get_debug_cores dbg_hub]'.
-For more details on setting the scan chain property, consult the Vivado Debug and Programming User Guide (UG908).
-reset_run synth_1
-ERROR: [Labtoolstcl 44-513] HW Target shutdown. Closing target: localhost:3121/xilinx_tcf/Digilent/210183B9A8D9A
-launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 20:27:31 2025] Launched synth_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 20:27:31 2025] Launched impl_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
-disconnect_hw_server localhost:3121
-connect_hw_server
-INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
 open_hw_target
 INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210183B9A8D9A
 set_property PROGRAM.FILE {/home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/pmod_test.bit} [get_hw_devices xc7a35t_0]
