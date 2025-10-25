@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date             : Fri Oct 24 14:58:46 2025
+| Date             : Sat Oct 25 17:05:07 2025
 | Host             : Russell running 64-bit major release  (build 9200)
 | Command          : report_power -file board_power_routed.rpt -pb board_power_summary_routed.pb -rpx board_power_routed.rpx
 | Design           : board
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.087        |
+| Total On-Chip Power (W)  | 0.085        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.015        |
+| Dynamic (W)              | 0.014        |
 | Device Static (W)        | 0.072        |
 | Effective TJA (C/W)      | 5.0          |
 | Max Ambient (C)          | 84.6         |
@@ -52,17 +52,17 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |    <0.001 |        3 |       --- |             --- |
-| Slice Logic    |    <0.001 |      262 |       --- |             --- |
-|   LUT as Logic |    <0.001 |      114 |     20800 |            0.55 |
+| Clocks         |     0.001 |        3 |       --- |             --- |
+| Slice Logic    |    <0.001 |      300 |       --- |             --- |
+|   LUT as Logic |    <0.001 |      143 |     20800 |            0.69 |
 |   BUFG         |    <0.001 |        2 |        32 |            6.25 |
-|   Register     |    <0.001 |       99 |     41600 |            0.24 |
-|   CARRY4       |    <0.001 |       11 |      8150 |            0.13 |
-|   Others       |     0.000 |       13 |       --- |             --- |
-| Signals        |    <0.001 |      196 |       --- |             --- |
-| I/O            |     0.013 |       32 |       106 |           30.19 |
+|   Register     |    <0.001 |      111 |     41600 |            0.27 |
+|   CARRY4       |    <0.001 |        6 |      8150 |            0.07 |
+|   Others       |     0.000 |       12 |       --- |             --- |
+| Signals        |    <0.001 |      242 |       --- |             --- |
+| I/O            |     0.011 |       27 |       106 |           25.47 |
 | Static Power   |     0.072 |          |           |                 |
-| Total          |     0.087 |          |           |                 |
+| Total          |     0.085 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -74,7 +74,7 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+
 | Vccint    |       1.000 |     0.012 |       0.002 |      0.010 |
 | Vccaux    |       1.800 |     0.013 |       0.000 |      0.013 |
-| Vcco33    |       3.300 |     0.005 |       0.004 |      0.001 |
+| Vcco33    |       3.300 |     0.004 |       0.003 |      0.001 |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
@@ -138,15 +138,16 @@ Table of Contents
 3.1 By Hierarchy
 ----------------
 
-+---------------+-----------+
-| Name          | Power (W) |
-+---------------+-----------+
-| board         |     0.015 |
-|   btnbd       |    <0.001 |
-|   extClkContr |    <0.001 |
-|   sclkGEN     |    <0.001 |
-|   ssdCNTR     |    <0.001 |
-|   uut         |    <0.001 |
-+---------------+-----------+
++----------------+-----------+
+| Name           | Power (W) |
++----------------+-----------+
+| board          |     0.014 |
+|   amp          |    <0.001 |
+|     dac        |    <0.001 |
+|     dacUpdater |    <0.001 |
+|     sclkGEN    |    <0.001 |
+|   comp         |    <0.001 |
+|   uut          |    <0.001 |
++----------------+-----------+
 
 

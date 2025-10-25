@@ -1,64 +1,73 @@
-/* ------------------------------------------------ *
- * Title       : Pmod DA2 interface test            *
- * Project     : Pmod DA2 interface                 *
- * ------------------------------------------------ *
- * File        : test.v                             *
- * Author      : Yigit Suoglu                       *
- * Last Edit   : 06/01/2021                         *
- * ------------------------------------------------ *
- * Description : Test code for Pmod DA2 interface   *
- * ------------------------------------------------ */
+ `timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 10/24/2025 04:36:49 PM
+// Design Name: 
+// Module Name: pmod_test
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
 
-//`include "Pmods/DA2/Sources/da2.v"
-//`include "Utils/ssd_util.v"
-//`include "Utils/btn_debouncer.v"
 
 module board(
-  input clk,
-  input rst,
-  input [11:0] sw,
-  input btnR,
-  input updateC,
-  output [3:0] an,
-  output [6:0] seg,
-  input enR,
-  input inR, 
-  output SCLK,
-  output SDATA,
-  output SYNC);
-  wire updateS, update, SCLK_en, SCLK_gen;
-  reg [11:0] R_sig;
-  wire [11:0] val;
+    clk, rst,
+    miso, cs, sclk,// P3, P1, P4
+    
+    sw, btnR, led,
 
-  debouncer btnbd(clk, rst, btnR, updateS);
-  da2 uut(clk, rst, SCLK, SDATA, SYNC, SCLK_en, 2'd0, val, update);
-  clkDiv25en sclkGEN(clk, rst, 1'b1, SCLK_gen);
-  
-  ssd_util ssdCNTR(
-    .clk(clk),
-    .rst(rst),
-    .in0(4'b0111),    // leftmost digit
-    .in1(sw[11:8]),
-    .in2(sw[7:4]),
-    .in3(sw[3:0]),
-    .an(an),
-    .seg(seg),
-    .dp()             // optional: leave unconnected or connect to a wire
-  );
+    sync_dac, sclk_dac, sdata_dac, sdata_dac2 //P1, P4, __ , P2-3
+    );
+  input clk, rst, miso;
+  output cs, sclk;
 
-  da2ClkEn extClkContr(clk,SCLK_en,SCLK_gen,SCLK);
+  input [1:0] sw, btnR;
+  output [15:0] led;
+
+  output sync_dac, sclk_dac, sdata_dac, sdata_dac2; 
+
+  wire [11:0] audio;
+  wire new_data;
+  wire read, single;
+  wire [11:0] out_audio;
+  wire [11:0] new_audio;
+
+  assign read = single | sw[0];
   
-  assign update = updateS | updateC;
-  assign val = (enR) ? R_sig : sw;
-  always@(negedge SYNC or posedge rst)
-    begin
-      if(rst)
-        begin
-          R_sig <= 12'd0;
-        end
-      else
-        begin
-          R_sig <= R_sig + {11'd0, inR} + ({12{inR}} ^ {11'd0, enR});
-        end
-    end
-endmodule//board
+  reg [2:0] spi_div;
+  always @(posedge clk) spi_div <= spi_div + 3'd1;
+  wire ext_spi_clk = spi_div[2]; // 100 MHz / 8 = 12.5 MHz
+
+  //Monitor audio from LEDs
+  assign led[0]  = (audio > 12'd241);
+  assign led[1]  = (audio > 12'd482);
+  assign led[2]  = (audio > 12'd723);
+  assign led[3]  = (audio > 12'd964);
+  assign led[4]  = (audio > 12'd1205);
+  assign led[5]  = (audio > 12'd1446);
+  assign led[6]  = (audio > 12'd1686);
+  assign led[7]  = (audio > 12'd1927);
+  assign led[8]  = (audio > 12'd2168);
+  assign led[9]  = (audio > 12'd2409);
+  assign led[10] = (audio > 12'd2650);
+  assign led[11] = (audio > 12'd2891);
+  assign led[12] = (audio > 12'd3132);
+  assign led[13] = (audio > 12'd3373);
+  assign led[14] = (audio > 12'd3614);
+  assign led[15] = (audio > 12'd3855);
+  
+  mic3 uut(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
+  compression2 comp (clk, rst, new_data, audio, new_audio);
+  assign out_audio = (sw[1]) ? new_audio : audio;
+  amp2 amp(clk, rst, out_audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
+endmodule
