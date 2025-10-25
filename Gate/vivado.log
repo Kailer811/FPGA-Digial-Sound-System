@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Sun Oct 19 16:49:30 2025
+# Process ID: 30256
+# Current directory: C:/Users/ethan/Downloads/FDP_Grp5/Gate
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent23580 C:\Users\ethan\Downloads\FDP_Grp5\Gate\gate.xpr
+# Log file: C:/Users/ethan/Downloads/FDP_Grp5/Gate/vivado.log
+# Journal file: C:/Users/ethan/Downloads/FDP_Grp5/Gate\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/ethan/Downloads/FDP.xpr/gate' since last save.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:06 . Memory (MB): peak = 887.301 ; gain = 139.715
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Oct 19 16:50:51 2025...
