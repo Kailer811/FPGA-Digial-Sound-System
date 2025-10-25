@@ -1,0 +1,190 @@
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
+| Date         : Sun Oct 19 17:01:58 2025
+| Host         : Ethan running 64-bit major release  (build 9200)
+| Command      : report_drc -file Top_drc_routed.rpt -pb Top_drc_routed.pb -rpx Top_drc_routed.rpx
+| Design       : Top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: design_1
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 28
++-------------+----------+-------------------------------------------------------------+------------+
+| Rule        | Severity | Description                                                 | Violations |
++-------------+----------+-------------------------------------------------------------+------------+
+| DPIP-1      | Warning  | Input pipelining                                            | 6          |
+| DPOP-1      | Warning  | PREG Output pipelining                                      | 4          |
+| DPOP-2      | Warning  | MREG Output pipelining                                      | 4          |
+| PDRC-153    | Warning  | Gated clock check                                           | 13         |
+| PLHOLDVIO-2 | Warning  | Non-Optimal connections which could lead to hold violations | 1          |
++-------------+----------+-------------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP env_inst/envelope_q2 input env_inst/envelope_q2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP env_inst/envelope_q2__0 input env_inst/envelope_q2__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP env_inst/envelope_q2__1 input env_inst/envelope_q2__1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP env_inst/envelope_q2__1 input env_inst/envelope_q2__1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP env_inst/envelope_q2__2 input env_inst/envelope_q2__2/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP env_inst/envelope_q2__2 input env_inst/envelope_q2__2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP env_inst/envelope_q2 output env_inst/envelope_q2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP env_inst/envelope_q2__0 output env_inst/envelope_q2__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP env_inst/envelope_q2__1 output env_inst/envelope_q2__1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#4 Warning
+PREG Output pipelining  
+DSP env_inst/envelope_q2__2 output env_inst/envelope_q2__2/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP env_inst/envelope_q2 multiplier stage env_inst/envelope_q2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP env_inst/envelope_q2__0 multiplier stage env_inst/envelope_q2__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP env_inst/envelope_q2__1 multiplier stage env_inst/envelope_q2__1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP env_inst/envelope_q2__2 multiplier stage env_inst/envelope_q2__2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+PDRC-153#1 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[0]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[0]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[0]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#2 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[10]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[10]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[10]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#3 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[11]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[11]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[11]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#4 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[1]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[1]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[1]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#5 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[2]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[2]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[2]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#6 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[3]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[3]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[3]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#7 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[4]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[4]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[4]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#8 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[5]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[5]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[5]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#9 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[6]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[6]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[6]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#10 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[7]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[7]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[7]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#11 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[8]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[8]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[8]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#12 Warning
+Gated clock check  
+Net dac_driver_inst/SDATAbuff_reg[9]_LDC_i_1_n_0 is a gated clock net sourced by a combinational pin dac_driver_inst/SDATAbuff_reg[9]_LDC_i_1/O, cell dac_driver_inst/SDATAbuff_reg[9]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PDRC-153#13 Warning
+Gated clock check  
+Net mic3_inst/SCLK_OBUF is a gated clock net sourced by a combinational pin mic3_inst/SCLK_OBUF_inst_i_1/O, cell mic3_inst/SCLK_OBUF_inst_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Related violations: <none>
+
+PLHOLDVIO-2#1 Warning
+Non-Optimal connections which could lead to hold violations  
+A LUT mic3_inst/SCLK_OBUF_inst_i_1 is driving clock pin of 13 cells. This could lead to large hold time violations. First few involved cells are:
+    mic3_inst/rx_buff_reg[0] {FDCE}
+    mic3_inst/rx_buff_reg[10] {FDCE}
+    mic3_inst/rx_buff_reg[11] {FDCE}
+    mic3_inst/rx_buff_reg[12] {FDCE}
+    mic3_inst/rx_buff_reg[1] {FDCE}
+    mic3_inst/rx_buff_reg[2] {FDCE}
+    mic3_inst/rx_buff_reg[3] {FDCE}
+    mic3_inst/rx_buff_reg[4] {FDCE}
+    mic3_inst/rx_buff_reg[5] {FDCE}
+
+Related violations: <none>
+
+
