@@ -7,7 +7,7 @@ module ControlLogic(
     output reg [11:0] close_threshold,
     output reg [23:0] release_time
     );
-    // Integer Value = 2047 * 10^(dBFS / 20) this formula calculates the 
+    // Integer Value = 2047 * 10^(dBFS / 20) this formula calculates the dB
     localparam HIGH   = 12'd73;
     localparam MEDIUM = 12'd20;
     localparam LOW    = 12'd6;
