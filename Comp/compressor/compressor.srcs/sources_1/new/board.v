@@ -1,11 +1,11 @@
-`timescale 1ns / 1ps
+ `timescale 1ns / 1ps
 //////////////////////////////////////////////////////////////////////////////////
 // Company: 
 // Engineer: 
 // 
-// Create Date: 10/17/2025 10:58:56 AM
+// Create Date: 10/24/2025 04:36:49 PM
 // Design Name: 
-// Module Name: board
+// Module Name: pmod_test
 // Project Name: 
 // Target Devices: 
 // Tool Versions: 
@@ -20,34 +20,29 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 
-/* ------------------------------------------------ *
- * Title       : Pmod MIC3 interface test board     *
- * Project     : Pmod MIC3 interface                *
- * ------------------------------------------------ *
- * File        : test_board.v                       *
- * Author      : Yigit Suoglu                       *
- * Last Edit   : 12/12/2020                         *
- * ------------------------------------------------ *
- * Description : Test interface using LEDs          *
- * ------------------------------------------------ */
-
-//`include "Pmods/MIC3/Sources/mic3.v"
-//`include "Utils/btn_debouncer.v"
-
 module board(
-  input clk,
-  input reset,
-  input miso, //P3
-  output cs, //P1
-  output sclk, //P4
-  input sw,
-  input btnC,
-  output [15:0] led);
+    clk, rst,
+    miso, cs, sclk,// P3, P1, P4
+    
+    sw, btnR, led,
+
+    sync_dac, sclk_dac, sdata_dac, sdata_dac2 //P1, P4, __ , P2-3
+    );
+  input clk, rst, miso;
+  output cs, sclk;
+
+  input [1:0] sw, btnR;
+  output [15:0] led;
+
+  output sync_dac, sclk_dac, sdata_dac, sdata_dac2; 
+
   wire [11:0] audio;
   wire new_data;
   wire read, single;
+  wire [11:0] out_audio;
+  wire [11:0] new_audio;
 
-  assign read = single | sw;
+  assign read = single | sw[0];
   
   reg [2:0] spi_div;
   always @(posedge clk) spi_div <= spi_div + 3'd1;
@@ -71,5 +66,8 @@ module board(
   assign led[14] = (audio > 12'd3614);
   assign led[15] = (audio > 12'd3855);
   
-  mic3 uut(clk, reset, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
-endmodule//board
+  mic3 uut(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
+  compression2 comp (clk, rst, new_data, audio, new_audio);
+  assign out_audio = (sw[1]) ? new_audio : audio;
+  amp2 amp(clk, rst, out_audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
+endmodule

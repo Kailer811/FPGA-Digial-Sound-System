@@ -68,12 +68,12 @@ set rc [catch {
   create_project -in_memory -part xc7a35tcpg236-1
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
-  set_property webtalk.parent_dir /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.cache/wt [current_project]
-  set_property parent.project_path /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr [current_project]
-  set_property ip_output_repo /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.cache/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/russe/School/FDP_Grp5/Pmod/pmod_test/pmod_test.cache/wt [current_project]
+  set_property parent.project_path C:/Users/russe/School/FDP_Grp5/Pmod/pmod_test/pmod_test.xpr [current_project]
+  set_property ip_output_repo C:/Users/russe/School/FDP_Grp5/Pmod/pmod_test/pmod_test.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
-  add_files -quiet /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/pmod_test.dcp
-  read_xdc /home/kailer/EE2026/FDP/Pmod/pmod_test/Basys3_main_const.xdc
+  add_files -quiet C:/Users/russe/School/FDP_Grp5/Pmod/pmod_test/pmod_test.runs/synth_1/pmod_test.dcp
+  read_xdc C:/Users/russe/School/FDP_Grp5/Pmod/pmod_test/Basys3_main_const.xdc
   link_design -top pmod_test -part xc7a35tcpg236-1
   close_msg_db -file init_design.pb
 } RESULT]

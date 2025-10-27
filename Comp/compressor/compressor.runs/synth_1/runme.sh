@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/russe/OneDrive/Desktop/compressor/compressor.runs/synth_1'
+HD_PWD='C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

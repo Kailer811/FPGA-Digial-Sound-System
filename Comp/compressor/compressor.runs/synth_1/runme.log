@@ -14,22 +14,38 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 31408 
+INFO: Helper process launched with PID 23760 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 356.438 ; gain = 99.492
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:01 . Memory (MB): peak = 356.422 ; gain = 98.938
 ---------------------------------------------------------------------------------
-INFO: [Synth 8-6157] synthesizing module 'board' [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/sources_1/new/board.v:37]
-INFO: [Synth 8-6157] synthesizing module 'mic3' [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/sources_1/new/mic3.v:14]
+INFO: [Synth 8-6157] synthesizing module 'board' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/board.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mic3' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/mic3.v:14]
 	Parameter IDLE bound to: 2'b00 
 	Parameter PRE bound to: 2'b01 
 	Parameter WORKING bound to: 2'b11 
 	Parameter POST bound to: 2'b10 
-INFO: [Synth 8-6155] done synthesizing module 'mic3' (1#1) [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/sources_1/new/mic3.v:14]
-WARNING: [Synth 8-3848] Net single in module/entity board does not have driver. [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/sources_1/new/board.v:48]
-INFO: [Synth 8-6155] done synthesizing module 'board' (2#1) [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/sources_1/new/board.v:37]
-WARNING: [Synth 8-3331] design board has unconnected port btnC
+INFO: [Synth 8-6155] done synthesizing module 'mic3' (1#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/mic3.v:14]
+INFO: [Synth 8-6157] synthesizing module 'compression2' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/compression2.v:1]
+	Parameter MID bound to: 14'sb00100000000000 
+	Parameter THRES bound to: 14'b00000000110010 
+INFO: [Synth 8-6155] done synthesizing module 'compression2' (2#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/compression2.v:1]
+INFO: [Synth 8-6157] synthesizing module 'amp2' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/amp2.v:23]
+INFO: [Synth 8-6157] synthesizing module 'da2AutoUpdate' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:191]
+INFO: [Synth 8-6155] done synthesizing module 'da2AutoUpdate' (3#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:191]
+INFO: [Synth 8-6157] synthesizing module 'da2' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:23]
+WARNING: [Synth 8-5788] Register SDATAbuff_reg in module da2 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:46]
+INFO: [Synth 8-6155] done synthesizing module 'da2' (4#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:23]
+INFO: [Synth 8-6157] synthesizing module 'clkDiv25en' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:262]
+INFO: [Synth 8-6155] done synthesizing module 'clkDiv25en' (5#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:262]
+INFO: [Synth 8-6155] done synthesizing module 'amp2' (6#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/amp2.v:23]
+WARNING: [Synth 8-3848] Net single in module/entity board does not have driver. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/board.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'board' (7#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/board.v:23]
+WARNING: [Synth 8-3331] design clkDiv25en has unconnected port rst
+WARNING: [Synth 8-3331] design da2AutoUpdate has unconnected port clk
+WARNING: [Synth 8-3331] design board has unconnected port btnR[1]
+WARNING: [Synth 8-3331] design board has unconnected port btnR[0]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.285 ; gain = 154.340
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.664 ; gain = 154.180
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -42,41 +58,41 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.285 ; gain = 154.340
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.664 ; gain = 154.180
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.285 ; gain = 154.340
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.664 ; gain = 154.180
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7a35tcpg236-1
 INFO: [Project 1-570] Preparing netlist for logic optimization
 
 Processing XDC Constraints
 Initializing timing engine
-Parsing XDC File [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/constrs_1/new/cons.xdc]
-Finished Parsing XDC File [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/constrs_1/new/cons.xdc]
-INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/russe/OneDrive/Desktop/compressor/compressor.srcs/constrs_1/new/cons.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/board_propImpl.xdc].
+Parsing XDC File [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc]
+Finished Parsing XDC File [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/board_propImpl.xdc].
 Resolution: To avoid this warning, move constraints listed in [.Xil/board_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
 Completed Processing XDC Constraints
 
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 735.504 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 745.070 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 735.504 ; gain = 478.559
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 745.070 ; gain = 487.586
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 735.504 ; gain = 478.559
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 745.070 ; gain = 487.586
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 735.504 ; gain = 478.559
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 745.070 ; gain = 487.586
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'mic3'
 INFO: [Synth 8-5544] ROM "stopper0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
@@ -93,7 +109,7 @@ INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address s
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'mic3'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 735.504 ; gain = 478.559
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 745.070 ; gain = 487.586
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -106,18 +122,25 @@ Start RTL Component Statistics
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   2 Input      4 Bit       Adders := 1     
+	   2 Input     14 Bit       Adders := 3     
+	   2 Input      4 Bit       Adders := 2     
 	   2 Input      3 Bit       Adders := 1     
 +---Registers : 
+	               16 Bit    Registers := 1     
+	               14 Bit    Registers := 1     
 	               13 Bit    Registers := 1     
-	               12 Bit    Registers := 1     
-	                4 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
 	                3 Bit    Registers := 1     
-	                1 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
 +---Muxes : 
+	   2 Input     16 Bit        Muxes := 2     
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 3     
 	   4 Input      2 Bit        Muxes := 1     
 	   2 Input      2 Bit        Muxes := 3     
-	   2 Input      1 Bit        Muxes := 4     
+	   2 Input      1 Bit        Muxes := 7     
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -131,6 +154,8 @@ Detailed RTL Component Info :
 	   2 Input      3 Bit       Adders := 1     
 +---Registers : 
 	                3 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 1     
 Module mic3 
 Detailed RTL Component Info : 
 +---Adders : 
@@ -144,6 +169,35 @@ Detailed RTL Component Info :
 	   4 Input      2 Bit        Muxes := 1     
 	   2 Input      2 Bit        Muxes := 3     
 	   2 Input      1 Bit        Muxes := 4     
+Module compression2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     14 Bit       Adders := 3     
++---Registers : 
+	               14 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     14 Bit        Muxes := 2     
+	   2 Input     12 Bit        Muxes := 2     
+Module da2AutoUpdate 
+Detailed RTL Component Info : 
++---Registers : 
+	               12 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+Module da2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 3     
+Module clkDiv25en 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
 ---------------------------------------------------------------------------------
 Finished RTL Hierarchical Component Statistics
 ---------------------------------------------------------------------------------
@@ -160,10 +214,16 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 Warning: Parallel synthesis criteria is not met 
-WARNING: [Synth 8-3331] design board has unconnected port btnC
-WARNING: [Synth 8-3332] Sequential element (uut/last_POST_reg) is unused and will be removed from module board.
+WARNING: [Synth 8-3331] design board has unconnected port btnR[1]
+WARNING: [Synth 8-3331] design board has unconnected port btnR[0]
+INFO: [Synth 8-3886] merging instance 'amp/dacUpdater/chmode_reg_reg[1]' (FDC) to 'amp/dacUpdater/chmode_reg_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dacUpdater/chmode_reg_reg[0] )
+INFO: [Synth 8-3886] merging instance 'comp/comp_audio_reg[11]' (FDCE) to 'comp/comp_audio_reg[12]'
+WARNING: [Synth 8-3332] Sequential element (amp/dacUpdater/chmode_reg_reg[0]) is unused and will be removed from module board.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dac/SDATAbuff_reg[0]_C )
+WARNING: [Synth 8-3332] Sequential element (amp/dac/SDATAbuff_reg[0]_C) is unused and will be removed from module board.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 735.504 ; gain = 478.559
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 745.070 ; gain = 487.586
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -175,13 +235,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 735.504 ; gain = 478.559
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 745.070 ; gain = 487.586
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 743.352 ; gain = 486.406
+Finished Timing Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -193,7 +253,7 @@ Report RTL Partitions:
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -217,7 +277,7 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -230,7 +290,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -242,25 +302,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -273,49 +333,58 @@ Report BlackBoxes:
 +-+--------------+----------+
 
 Report Cell Usage: 
-+------+-----+------+
-|      |Cell |Count |
-+------+-----+------+
-|1     |BUFG |     1|
-|2     |LUT1 |     2|
-|3     |LUT2 |    18|
-|4     |LUT3 |     8|
-|5     |LUT4 |     7|
-|6     |LUT5 |     7|
-|7     |LUT6 |    21|
-|8     |FDCE |    17|
-|9     |FDRE |    18|
-|10    |IBUF |     4|
-|11    |OBUF |    18|
-+------+-----+------+
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     3|
+|2     |CARRY4 |     6|
+|3     |LUT1   |    18|
+|4     |LUT2   |    12|
+|5     |LUT3   |    29|
+|6     |LUT4   |    17|
+|7     |LUT5   |    42|
+|8     |LUT6   |    51|
+|9     |FDCE   |    65|
+|10    |FDPE   |    13|
+|11    |FDRE   |    20|
+|12    |LDC    |    12|
+|13    |IBUF   |     5|
+|14    |OBUF   |    22|
++------+-------+------+
 
 Report Instance Areas: 
-+------+---------+-------+------+
-|      |Instance |Module |Cells |
-+------+---------+-------+------+
-|1     |top      |       |   121|
-|2     |  uut    |mic3   |    92|
-+------+---------+-------+------+
++------+---------------+--------------+------+
+|      |Instance       |Module        |Cells |
++------+---------------+--------------+------+
+|1     |top            |              |   315|
+|2     |  amp          |amp2          |    97|
+|3     |    dac        |da2           |    80|
+|4     |    dacUpdater |da2AutoUpdate |    13|
+|5     |    sclkGEN    |clkDiv25en    |     4|
+|6     |  comp         |compression2  |    55|
+|7     |  uut          |mic3          |   127|
++------+---------------+--------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:23 . Memory (MB): peak = 744.027 ; gain = 487.082
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 2 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:18 . Memory (MB): peak = 744.027 ; gain = 162.863
-Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:24 . Memory (MB): peak = 744.027 ; gain = 487.082
+Synthesis finished with 0 errors, 0 critical warnings and 4 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:08 ; elapsed = 00:00:11 . Memory (MB): peak = 760.648 ; gain = 169.758
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 760.648 ; gain = 503.164
 INFO: [Project 1-571] Translating synthesized netlist
-INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-17] Analyzing 23 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
 INFO: [Project 1-111] Unisim Transformation Summary:
-No Unisim elements were transformed.
+  A total of 12 instances were transformed.
+  LDC => LDCE: 12 instances
 
 INFO: [Common 17-83] Releasing license: Synthesis
-22 Infos, 4 Warnings, 0 Critical Warnings and 0 Errors encountered.
+36 Infos, 10 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:26 . Memory (MB): peak = 752.266 ; gain = 508.379
+synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:18 . Memory (MB): peak = 760.648 ; gain = 516.305
 WARNING: [Constraints 18-5210] No constraint will be written out.
-INFO: [Common 17-1381] The checkpoint 'C:/Users/russe/OneDrive/Desktop/compressor/compressor.runs/synth_1/board.dcp' has been generated.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.runs/synth_1/board.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file board_utilization_synth.rpt -pb board_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 752.266 ; gain = 0.000
-INFO: [Common 17-206] Exiting Vivado at Fri Oct 17 11:21:32 2025...
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 760.648 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Sat Oct 25 17:04:19 2025...
