@@ -27,16 +27,16 @@ module Fx_unit(
     );
 
     // 12-bit unsigned -> signed, then up-scale to 16-bit
-    wire signed [15:0] signed_aud = $signed({1'b0, audio_in}) - 13'sd2048;
+    wire signed [15:0] dry = $signed({1'b0, audio_in}) - 13'sd2048;
 
     // wire [31:0] gained_aud;
     // gain fx_gain (clk, sample, signed_aud, gain, gained_out);
-    wire signed [15:0] predelay_aud, delay_aud, feedback, wet, audio_fx;
-    predelay P (.clk(clk), .sample(new_data), .audio_in(signed_aud), .len(720), .audio_out(predelay_aud));
-    delay D (.clk(clk), .sample(new_data), .audio_in(predelay_aud), .DEPTH(96000), .audio_out(delay_aud));
-    assign feedback = signed_aud + wet;
-    gain G(.clk(clk), .sample(new_data), .audio_in(feedback), .gain(16'sh6666), .audio_out(wet));
-    mix2aud M (.clk(clk), .sample(new_data), .a(signed_aud), .b(wet), .mix(16'h7FFF), .audio_out(audio_fx));
+    wire signed [15:0] pre_in, wet, fb_mul, fb_sum, audio_fx;
+    predelay P (.clk(clk), .sample(new_data), .audio_in(dry), .len(720), .audio_out(pre_in));
+    gain G(.clk(clk), .sample(new_data), .audio_in(wet), .gain(16'sh6666), .audio_out(fb_mul));
+    assign fb_sum = pre_in + fb_mul;
+    delay #(.DEPTH(96000)) D (.clk(clk), .sample(new_data), .audio_in(fb_sum), .audio_out(wet));
+    mix2aud M (.clk(clk), .sample(new_data), .a(dry), .b(wet), .mix(16'h7FFF), .audio_out(audio_fx));
     // mix2aud M (.clk(clk), .sample(new_data), .a(signed_aud), .b(wet), .mix(0), .audio_out(audio_fx));
 
     // wire [12:0] audio_fx_unsigned;

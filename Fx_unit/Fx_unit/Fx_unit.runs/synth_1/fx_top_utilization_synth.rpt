@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (lin64) Build 2258646 Thu Jun 14 20:02:38 MDT 2018
-| Date         : Mon Oct 27 12:37:09 2025
+| Date         : Mon Oct 27 14:33:14 2025
 | Host         : kailer-Yoga-Pro-7-14AHP9 running 64-bit Linux Mint 22.1
 | Command      : report_utilization -file fx_top_utilization_synth.rpt -pb fx_top_utilization_synth.pb
 | Design       : fx_top
@@ -27,18 +27,20 @@ Table of Contents
 1. Slice Logic
 --------------
 
-+-------------------------+------+-------+-----------+-------+
-|        Site Type        | Used | Fixed | Available | Util% |
-+-------------------------+------+-------+-----------+-------+
-| Slice LUTs*             |  198 |     0 |     20800 |  0.95 |
-|   LUT as Logic          |  198 |     0 |     20800 |  0.95 |
-|   LUT as Memory         |    0 |     0 |      9600 |  0.00 |
-| Slice Registers         |  144 |     0 |     41600 |  0.35 |
-|   Register as Flip Flop |  132 |     0 |     41600 |  0.32 |
-|   Register as Latch     |   12 |     0 |     41600 |  0.03 |
-| F7 Muxes                |    0 |     0 |     16300 |  0.00 |
-| F8 Muxes                |    0 |     0 |      8150 |  0.00 |
-+-------------------------+------+-------+-----------+-------+
++----------------------------+------+-------+-----------+-------+
+|          Site Type         | Used | Fixed | Available | Util% |
++----------------------------+------+-------+-----------+-------+
+| Slice LUTs*                | 3772 |     0 |     20800 | 18.13 |
+|   LUT as Logic             |  956 |     0 |     20800 |  4.60 |
+|   LUT as Memory            | 2816 |     0 |      9600 | 29.33 |
+|     LUT as Distributed RAM | 2816 |     0 |           |       |
+|     LUT as Shift Register  |    0 |     0 |           |       |
+| Slice Registers            |  419 |     0 |     41600 |  1.01 |
+|   Register as Flip Flop    |  407 |     0 |     41600 |  0.98 |
+|   Register as Latch        |   12 |     0 |     41600 |  0.03 |
+| F7 Muxes                   |  272 |     0 |     16300 |  1.67 |
+| F8 Muxes                   |  128 |     0 |      8150 |  1.57 |
++----------------------------+------+-------+-----------+-------+
 * Warning! The Final LUT count, after physical optimizations and full implementation, is typically lower. Run opt_design after synthesis, if not already completed, for a more realistic count.
 
 
@@ -57,20 +59,21 @@ Table of Contents
 | 13    |          Yes |           - |          Set |
 | 64    |          Yes |           - |        Reset |
 | 15    |          Yes |         Set |            - |
-| 52    |          Yes |       Reset |            - |
+| 327   |          Yes |       Reset |            - |
 +-------+--------------+-------------+--------------+
 
 
 2. Memory
 ---------
 
-+----------------+------+-------+-----------+-------+
-|    Site Type   | Used | Fixed | Available | Util% |
-+----------------+------+-------+-----------+-------+
-| Block RAM Tile |    0 |     0 |        50 |  0.00 |
-|   RAMB36/FIFO* |    0 |     0 |        50 |  0.00 |
-|   RAMB18       |    0 |     0 |       100 |  0.00 |
-+----------------+------+-------+-----------+-------+
++-------------------+------+-------+-----------+-------+
+|     Site Type     | Used | Fixed | Available | Util% |
++-------------------+------+-------+-----------+-------+
+| Block RAM Tile    |   48 |     0 |        50 | 96.00 |
+|   RAMB36/FIFO*    |   48 |     0 |        50 | 96.00 |
+|     RAMB36E1 only |   48 |       |           |       |
+|   RAMB18          |    0 |     0 |       100 |  0.00 |
++-------------------+------+-------+-----------+-------+
 * Note: Each Block RAM Tile only has one FIFO logic available and therefore can accommodate only one FIFO36E1 or one FIFO18E1. However, if a FIFO18E1 occupies a Block RAM Tile, that tile can still accommodate a RAMB18E1
 
 
@@ -80,8 +83,8 @@ Table of Contents
 +----------------+------+-------+-----------+-------+
 |    Site Type   | Used | Fixed | Available | Util% |
 +----------------+------+-------+-----------+-------+
-| DSPs           |    2 |     0 |        90 |  2.22 |
-|   DSP48E1 only |    2 |       |           |       |
+| DSPs           |    3 |     0 |        90 |  3.33 |
+|   DSP48E1 only |    3 |       |           |       |
 +----------------+------+-------+-----------+-------+
 
 
@@ -150,22 +153,26 @@ Table of Contents
 +----------+------+---------------------+
 | Ref Name | Used | Functional Category |
 +----------+------+---------------------+
-| LUT2     |   77 |                 LUT |
-| LUT6     |   54 |                 LUT |
-| FDRE     |   52 |        Flop & Latch |
+| RAMD64E  | 2816 |  Distributed Memory |
+| LUT6     |  724 |                 LUT |
+| FDRE     |  327 |        Flop & Latch |
+| MUXF7    |  272 |               MuxFx |
+| MUXF8    |  128 |               MuxFx |
+| LUT2     |  120 |                 LUT |
 | FDCE     |   52 |        Flop & Latch |
-| LUT1     |   38 |                 LUT |
-| LUT5     |   34 |                 LUT |
+| LUT1     |   51 |                 LUT |
+| RAMB36E1 |   48 |        Block Memory |
+| LUT4     |   44 |                 LUT |
+| LUT5     |   41 |                 LUT |
+| CARRY4   |   35 |          CarryLogic |
 | OBUF     |   22 |                  IO |
-| CARRY4   |   22 |          CarryLogic |
 | LUT3     |   19 |                 LUT |
 | FDSE     |   15 |        Flop & Latch |
 | FDPE     |   13 |        Flop & Latch |
 | LDCE     |   12 |        Flop & Latch |
-| LUT4     |    9 |                 LUT |
 | IBUF     |    5 |                  IO |
+| DSP48E1  |    3 |    Block Arithmetic |
 | BUFG     |    3 |               Clock |
-| DSP48E1  |    2 |    Block Arithmetic |
 +----------+------+---------------------+
 
 
