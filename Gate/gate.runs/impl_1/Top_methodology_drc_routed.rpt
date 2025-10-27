@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Mon Oct 27 13:15:30 2025
+| Date         : Mon Oct 27 21:20:37 2025
 | Host         : Ethan running 64-bit major release  (build 9200)
 | Command      : report_methodology -file Top_methodology_drc_routed.rpt -pb Top_methodology_drc_routed.pb -rpx Top_methodology_drc_routed.rpx
 | Design       : Top
@@ -23,7 +23,7 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max violations: <unlimited>
-             Violations found: 170
+             Violations found: 158
 +-----------+----------+-------------------------------+------------+
 | Rule      | Severity | Description                   | Violations |
 +-----------+----------+-------------------------------+------------+
@@ -31,8 +31,8 @@ Table of Contents
 | SYNTH-11  | Warning  | DSP output not registered     | 2          |
 | SYNTH-13  | Warning  | combinational multiplier      | 2          |
 | TIMING-16 | Warning  | Large setup violation         | 60         |
-| TIMING-17 | Warning  | Non-clocked sequential cell   | 57         |
-| TIMING-18 | Warning  | Missing input or output delay | 13         |
+| TIMING-17 | Warning  | Non-clocked sequential cell   | 44         |
+| TIMING-18 | Warning  | Missing input or output delay | 14         |
 | TIMING-20 | Warning  | Non-clocked latch             | 12         |
 +-----------+----------+-------------------------------+------------+
 
@@ -180,302 +180,302 @@ Related violations: <none>
 
 TIMING-16#1 Warning
 Large setup violation  
-There is a large setup violation of -4.048 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[0] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -3.989 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[2] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#2 Warning
 Large setup violation  
-There is a large setup violation of -4.049 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[0] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -3.990 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[2] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#3 Warning
 Large setup violation  
-There is a large setup violation of -4.165 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[4] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.216 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[0] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#4 Warning
 Large setup violation  
-There is a large setup violation of -4.166 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[4] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.217 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[0] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#5 Warning
 Large setup violation  
-There is a large setup violation of -4.170 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[3] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.281 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[3] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#6 Warning
 Large setup violation  
-There is a large setup violation of -4.171 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[3] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.282 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[3] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#7 Warning
 Large setup violation  
-There is a large setup violation of -4.179 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[1] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.319 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[1] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#8 Warning
 Large setup violation  
-There is a large setup violation of -4.180 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[1] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.320 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[1] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#9 Warning
 Large setup violation  
-There is a large setup violation of -4.215 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[2] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.330 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[4] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#10 Warning
 Large setup violation  
-There is a large setup violation of -4.216 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[2] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.331 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[4] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#11 Warning
 Large setup violation  
-There is a large setup violation of -4.655 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[12]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.605 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[12]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#12 Warning
 Large setup violation  
-There is a large setup violation of -4.679 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[14]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.626 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[14]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#13 Warning
 Large setup violation  
-There is a large setup violation of -4.754 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[15]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.699 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[15]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#14 Warning
 Large setup violation  
-There is a large setup violation of -4.760 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[13]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.718 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[13]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#15 Warning
 Large setup violation  
-There is a large setup violation of -4.771 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[16]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.719 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[16]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#16 Warning
 Large setup violation  
-There is a large setup violation of -4.795 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[18]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.740 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[18]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#17 Warning
 Large setup violation  
-There is a large setup violation of -4.870 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[19]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.813 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[19]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#18 Warning
 Large setup violation  
-There is a large setup violation of -4.876 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[17]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.832 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[17]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#19 Warning
 Large setup violation  
-There is a large setup violation of -4.888 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[20]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.832 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[20]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#20 Warning
 Large setup violation  
-There is a large setup violation of -4.912 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[22]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.853 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[22]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#21 Warning
 Large setup violation  
-There is a large setup violation of -4.987 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[23]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.926 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[23]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#22 Warning
 Large setup violation  
-There is a large setup violation of -4.993 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[21]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -4.945 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q_reg[21]/D (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#23 Warning
 Large setup violation  
-There is a large setup violation of -5.104 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[5] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.243 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[5] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#24 Warning
 Large setup violation  
-There is a large setup violation of -5.105 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[5] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.244 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[5] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#25 Warning
 Large setup violation  
-There is a large setup violation of -5.515 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[7] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.361 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[6] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#26 Warning
 Large setup violation  
-There is a large setup violation of -5.516 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[7] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.362 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[6] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#27 Warning
 Large setup violation  
-There is a large setup violation of -5.572 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[6] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.570 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[10] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#28 Warning
 Large setup violation  
-There is a large setup violation of -5.573 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[6] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.571 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[10] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#29 Warning
 Large setup violation  
-There is a large setup violation of -5.599 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[8] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.638 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[7] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#30 Warning
 Large setup violation  
-There is a large setup violation of -5.600 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[8] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.639 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[7] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#31 Warning
 Large setup violation  
-There is a large setup violation of -5.720 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[11] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.702 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[14] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#32 Warning
 Large setup violation  
-There is a large setup violation of -5.721 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[11] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.781 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[12] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#33 Warning
 Large setup violation  
-There is a large setup violation of -5.729 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[12] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.797 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[8] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#34 Warning
 Large setup violation  
-There is a large setup violation of -5.730 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[9] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.798 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[8] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#35 Warning
 Large setup violation  
-There is a large setup violation of -5.731 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[9] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.816 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[18] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#36 Warning
 Large setup violation  
-There is a large setup violation of -5.781 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[10] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.861 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[11] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#37 Warning
 Large setup violation  
-There is a large setup violation of -5.782 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[10] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.862 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[11] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#38 Warning
 Large setup violation  
-There is a large setup violation of -5.840 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[15] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.863 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[20] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#39 Warning
 Large setup violation  
-There is a large setup violation of -5.853 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[16] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.874 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[20] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#40 Warning
 Large setup violation  
-There is a large setup violation of -5.855 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[13] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.880 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[22] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#41 Warning
 Large setup violation  
-There is a large setup violation of -5.868 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[13] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.890 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[14] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#42 Warning
 Large setup violation  
-There is a large setup violation of -5.913 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[14] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.895 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[16] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#43 Warning
 Large setup violation  
-There is a large setup violation of -5.914 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[14] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.899 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[13] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#44 Warning
 Large setup violation  
-There is a large setup violation of -5.919 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[12] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.900 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[9] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#45 Warning
 Large setup violation  
-There is a large setup violation of -5.963 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[19] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.901 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[9] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#46 Warning
 Large setup violation  
-There is a large setup violation of -5.972 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[17] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.941 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[15] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#47 Warning
 Large setup violation  
-There is a large setup violation of -5.982 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[20] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.959 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[23] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#48 Warning
 Large setup violation  
-There is a large setup violation of -5.985 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[17] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.967 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[12] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#49 Warning
 Large setup violation  
-There is a large setup violation of -6.003 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[22] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.982 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[21] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#50 Warning
 Large setup violation  
-There is a large setup violation of -6.030 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[18] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -5.989 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[21] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#51 Warning
 Large setup violation  
-There is a large setup violation of -6.031 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[15] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.004 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[18] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#52 Warning
 Large setup violation  
-There is a large setup violation of -6.031 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[18] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.013 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[17] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#53 Warning
 Large setup violation  
-There is a large setup violation of -6.043 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[16] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.018 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[13] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#54 Warning
 Large setup violation  
-There is a large setup violation of -6.086 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[23] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.024 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[22] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#55 Warning
 Large setup violation  
-There is a large setup violation of -6.094 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[21] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.045 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[16] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#56 Warning
 Large setup violation  
-There is a large setup violation of -6.117 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[19] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.055 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[19] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#57 Warning
 Large setup violation  
-There is a large setup violation of -6.133 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[20] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.066 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[15] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#58 Warning
 Large setup violation  
-There is a large setup violation of -6.154 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[22] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.097 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[23] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#59 Warning
 Large setup violation  
-There is a large setup violation of -6.221 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[21] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.132 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2__0/A[17] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-16#60 Warning
 Large setup violation  
-There is a large setup violation of -6.233 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[23] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
+There is a large setup violation of -6.180 ns between mic3_inst/audio_reg[0]/C (clocked by sys_clk_pin) and env_inst/envelope_q2/A[19] (clocked by sys_clk_pin). Large setup violations at the end of those stages might be difficult to fix during the post-placement implementation flow and could be the result of non-optimal XDC constraints or non-optimal design architecture
 Related violations: <none>
 
 TIMING-17#1 Warning
@@ -698,132 +698,72 @@ Non-clocked sequential cell
 The clock pin dac_updater_inst/value_reg_reg[9]/C is not reached by a timing clock
 Related violations: <none>
 
-TIMING-17#45 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[0]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#46 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[10]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#47 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[11]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#48 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[12]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#49 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[1]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#50 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[2]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#51 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[3]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#52 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[4]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#53 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[5]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#54 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[6]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#55 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[7]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#56 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[8]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#57 Warning
-Non-clocked sequential cell  
-The clock pin mic3_inst/rx_buff_reg[9]/C is not reached by a timing clock
-Related violations: <none>
-
 TIMING-18#1 Warning
 Missing input or output delay  
-An input delay is missing on reset relative to clock(s) sys_clk_pin
+An input delay is missing on MISO relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#2 Warning
 Missing input or output delay  
-An input delay is missing on sw[0] relative to clock(s) sys_clk_pin
+An input delay is missing on reset relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#3 Warning
 Missing input or output delay  
-An input delay is missing on sw[1] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[0] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#4 Warning
 Missing input or output delay  
-An input delay is missing on sw[2] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[1] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#5 Warning
 Missing input or output delay  
-An input delay is missing on sw[3] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[2] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#6 Warning
 Missing input or output delay  
-An input delay is missing on sw[4] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[3] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#7 Warning
 Missing input or output delay  
-An input delay is missing on sw[5] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[4] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#8 Warning
 Missing input or output delay  
-An input delay is missing on sw[6] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[5] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#9 Warning
 Missing input or output delay  
-An input delay is missing on sw[7] relative to clock(s) sys_clk_pin
+An input delay is missing on sw[6] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#10 Warning
 Missing input or output delay  
-An output delay is missing on CS relative to clock(s) sys_clk_pin
+An input delay is missing on sw[7] relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#11 Warning
 Missing input or output delay  
-An output delay is missing on DAC_SYNC relative to clock(s) sys_clk_pin
+An output delay is missing on CS relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#12 Warning
 Missing input or output delay  
-An output delay is missing on SCLK relative to clock(s) sys_clk_pin
+An output delay is missing on DAC_SYNC relative to clock(s) sys_clk_pin
 Related violations: <none>
 
 TIMING-18#13 Warning
+Missing input or output delay  
+An output delay is missing on SCLK relative to clock(s) sys_clk_pin
+Related violations: <none>
+
+TIMING-18#14 Warning
 Missing input or output delay  
 An output delay is missing on led[0] relative to clock(s) sys_clk_pin
 Related violations: <none>

@@ -1,6 +1,3 @@
-//
-// MODULE: envelope_detector
-//
 module envelope_detector(
     input clk, 
     reset, 

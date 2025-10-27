@@ -1,5 +1,3 @@
-`timescale 1ns / 1ps
-
 module mic3(
     input clk,          // Main system clock 
     input reset,        // System reset
@@ -51,35 +49,29 @@ module mic3(
     end
 
 
-    reg  SCLK_dly;
-    wire SCLK_posedge;
+    reg  ESclk_dly;
+    wire ESclk_posedge;
 
-    // Edge detector to safely increment counter in the main clk domain
-    always @(posedge clk) SCLK_dly <= SCLK;
-    assign SCLK_posedge = ~SCLK_dly & SCLK;
+    // Safer edge detector for ESclk in the main clk domain
+    always @(posedge clk) ESclk_dly <= ESclk;
+    assign ESclk_posedge = ~ESclk_dly & ESclk;
 
     always @(posedge clk) begin
         if (reset || in_PRE) begin // Reset counter before transaction starts
             transaction_counter <= 4'd0;
-        end else if (in_WORKING && SCLK_posedge) begin
+        end else if (in_WORKING && ESclk_posedge) begin
             transaction_counter <= transaction_counter + 1;
         end
     end
 
-    //==============================================
-    // Shift register to capture MISO data. Sized to 16 bits.
-    //==============================================
-    always @(posedge SCLK or posedge reset) begin
-        if (reset) begin
-            rx_buff <= 16'd0;
-        end else begin
-            rx_buff <= {rx_buff[14:0], MISO}; // Shift in new bit
+    // Shift register to capture MISO data, synchronized to the main clock
+    always @(posedge clk) begin
+        if (in_WORKING && ESclk_posedge) begin
+            rx_buff <= {rx_buff[14:0], MISO}; // Shift in new bit on the rising edge of ESclk
         end
     end
 
-    //==============================================
-    // Latch Audio Data & Control SPI signals
-    //==============================================
+    // Latch Audio Data
     always @(posedge clk) begin
         if (in_POST) begin
             // The 12 data bits follow 3 leading zeros in a 16-bit frame.
@@ -88,7 +80,7 @@ module mic3(
         end
     end
 
-    // Chip select is active low. It's low during PRE, WORKING, and POST states.
+    // Chip select is active low.
     assign CS = in_IDLE;
     
     // SCLK is only active during the WORKING state.

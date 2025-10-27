@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<webTalkData  fileName='usage_statistics_webtalk.xml'  majorVersion='1' minorVersion='0' timeStamp='Mon Oct 27 13:15:44 2025'>
+<webTalkData  fileName='usage_statistics_webtalk.xml'  majorVersion='1' minorVersion='0' timeStamp='Mon Oct 27 21:20:46 2025'>
 <section name="__ROOT__" level="0" order="1" description="">
  <section name="software_version_and_target_device" level="1" order="1" description="">
   <keyValuePair key="beta" value="FALSE" description="" />
   <keyValuePair key="build_version" value="2258646" description="" />
-  <keyValuePair key="date_generated" value="Mon Oct 27 13:15:44 2025" description="" />
+  <keyValuePair key="date_generated" value="Mon Oct 27 21:20:46 2025" description="" />
   <keyValuePair key="os_platform" value="WIN64" description="" />
   <keyValuePair key="product_version" value="Vivado v2018.2 (64-bit)" description="" />
   <keyValuePair key="project_id" value="9c6457745614465481ffcfe7df5a4e45" description="" />
-  <keyValuePair key="project_iteration" value="4" description="" />
+  <keyValuePair key="project_iteration" value="5" description="" />
   <keyValuePair key="random_id" value="623b80f1-fc24-4fe2-b394-f43fc9fda188" description="" />
   <keyValuePair key="registration_id" value="623b80f1-fc24-4fe2-b394-f43fc9fda188" description="" />
   <keyValuePair key="route_design" value="TRUE" description="" />
@@ -47,8 +47,7 @@
    <keyValuePair key="dpip-1" value="6" description="" />
    <keyValuePair key="dpop-1" value="4" description="" />
    <keyValuePair key="dpop-2" value="4" description="" />
-   <keyValuePair key="pdrc-153" value="13" description="" />
-   <keyValuePair key="plholdvio-2" value="1" description="" />
+   <keyValuePair key="pdrc-153" value="12" description="" />
   </section>
  </section>
  <section name="report_methodology" level="1" order="4" description="">
@@ -68,8 +67,8 @@
    <keyValuePair key="synth-11" value="2" description="" />
    <keyValuePair key="synth-13" value="2" description="" />
    <keyValuePair key="timing-16" value="60" description="" />
-   <keyValuePair key="timing-17" value="57" description="" />
-   <keyValuePair key="timing-18" value="13" description="" />
+   <keyValuePair key="timing-17" value="44" description="" />
+   <keyValuePair key="timing-18" value="14" description="" />
    <keyValuePair key="timing-20" value="12" description="" />
   </section>
  </section>
@@ -96,7 +95,7 @@
    <keyValuePair key="bidir_output_enable" value="1.000000" description="" />
    <keyValuePair key="board_layers" value="12to15 (12 to 15 Layers)" description="" />
    <keyValuePair key="board_selection" value="medium (10&quot;x10&quot;)" description="" />
-   <keyValuePair key="clocks" value="0.000906" description="" />
+   <keyValuePair key="clocks" value="0.000874" description="" />
    <keyValuePair key="confidence_level_clock_activity" value="Low" description="" />
    <keyValuePair key="confidence_level_design_state" value="High" description="" />
    <keyValuePair key="confidence_level_device_models" value="High" description="" />
@@ -109,7 +108,7 @@
    <keyValuePair key="die" value="xc7a35tcpg236-1" description="" />
    <keyValuePair key="dsp" value="0.002785" description="" />
    <keyValuePair key="dsp_output_toggle" value="12.500000" description="" />
-   <keyValuePair key="dynamic" value="0.017122" description="" />
+   <keyValuePair key="dynamic" value="0.017185" description="" />
    <keyValuePair key="effective_thetaja" value="5.0" description="" />
    <keyValuePair key="enable_probability" value="0.990000" description="" />
    <keyValuePair key="family" value="artix7" description="" />
@@ -119,7 +118,7 @@
    <keyValuePair key="i/o" value="0.010785" description="" />
    <keyValuePair key="input_toggle" value="12.500000" description="" />
    <keyValuePair key="junction_temp" value="25.4 (C)" description="" />
-   <keyValuePair key="logic" value="0.001053" description="" />
+   <keyValuePair key="logic" value="0.001072" description="" />
    <keyValuePair key="mgtavcc_dynamic_current" value="0.000000" description="" />
    <keyValuePair key="mgtavcc_static_current" value="0.000000" description="" />
    <keyValuePair key="mgtavcc_total_current" value="0.000000" description="" />
@@ -130,12 +129,12 @@
    <keyValuePair key="mgtavtt_voltage" value="1.200000" description="" />
    <keyValuePair key="netlist_net_matched" value="NA" description="" />
    <keyValuePair key="off-chip_power" value="0.000000" description="" />
-   <keyValuePair key="on-chip_power" value="0.088859" description="" />
+   <keyValuePair key="on-chip_power" value="0.088922" description="" />
    <keyValuePair key="output_enable" value="1.000000" description="" />
    <keyValuePair key="output_load" value="5.000000" description="" />
    <keyValuePair key="output_toggle" value="12.500000" description="" />
    <keyValuePair key="package" value="cpg236" description="" />
-   <keyValuePair key="pct_clock_constrained" value="2.000000" description="" />
+   <keyValuePair key="pct_clock_constrained" value="1.000000" description="" />
    <keyValuePair key="pct_inputs_defined" value="11" description="" />
    <keyValuePair key="platform" value="nt64" description="" />
    <keyValuePair key="process" value="typical" description="" />
@@ -144,7 +143,7 @@
    <keyValuePair key="read_saif" value="False" description="" />
    <keyValuePair key="set/reset_probability" value="0.000000" description="" />
    <keyValuePair key="signal_rate" value="False" description="" />
-   <keyValuePair key="signals" value="0.001593" description="" />
+   <keyValuePair key="signals" value="0.001670" description="" />
    <keyValuePair key="simulation_file" value="None" description="" />
    <keyValuePair key="speedgrade" value="-1" description="" />
    <keyValuePair key="static_prob" value="False" description="" />
@@ -173,9 +172,9 @@
    <keyValuePair key="vccbram_static_current" value="0.000162" description="" />
    <keyValuePair key="vccbram_total_current" value="0.000162" description="" />
    <keyValuePair key="vccbram_voltage" value="1.000000" description="" />
-   <keyValuePair key="vccint_dynamic_current" value="0.006429" description="" />
-   <keyValuePair key="vccint_static_current" value="0.009564" description="" />
-   <keyValuePair key="vccint_total_current" value="0.015994" description="" />
+   <keyValuePair key="vccint_dynamic_current" value="0.006492" description="" />
+   <keyValuePair key="vccint_static_current" value="0.009565" description="" />
+   <keyValuePair key="vccint_total_current" value="0.016057" description="" />
    <keyValuePair key="vccint_voltage" value="1.000000" description="" />
    <keyValuePair key="vcco12_dynamic_current" value="0.000000" description="" />
    <keyValuePair key="vcco12_static_current" value="0.000000" description="" />
@@ -303,11 +302,11 @@
    <keyValuePair key="dsp48e1_functional_category" value="Block Arithmetic" description="" />
    <keyValuePair key="dsp48e1_used" value="4" description="" />
    <keyValuePair key="fdce_functional_category" value="Flop &amp; Latch" description="" />
-   <keyValuePair key="fdce_used" value="48" description="" />
+   <keyValuePair key="fdce_used" value="35" description="" />
    <keyValuePair key="fdpe_functional_category" value="Flop &amp; Latch" description="" />
    <keyValuePair key="fdpe_used" value="13" description="" />
    <keyValuePair key="fdre_functional_category" value="Flop &amp; Latch" description="" />
-   <keyValuePair key="fdre_used" value="36" description="" />
+   <keyValuePair key="fdre_used" value="49" description="" />
    <keyValuePair key="ibuf_functional_category" value="IO" description="" />
    <keyValuePair key="ibuf_used" value="9" description="" />
    <keyValuePair key="ldce_functional_category" value="Flop &amp; Latch" description="" />
@@ -344,8 +343,8 @@
    <keyValuePair key="lut_as_logic_available" value="20800" description="" />
    <keyValuePair key="lut_as_logic_fixed" value="0" description="" />
    <keyValuePair key="lut_as_logic_fixed" value="0" description="" />
-   <keyValuePair key="lut_as_logic_used" value="190" description="" />
-   <keyValuePair key="lut_as_logic_used" value="190" description="" />
+   <keyValuePair key="lut_as_logic_used" value="189" description="" />
+   <keyValuePair key="lut_as_logic_used" value="189" description="" />
    <keyValuePair key="lut_as_logic_util_percentage" value="0.91" description="" />
    <keyValuePair key="lut_as_logic_util_percentage" value="0.91" description="" />
    <keyValuePair key="lut_as_memory_available" value="9600" description="" />
@@ -364,8 +363,8 @@
    <keyValuePair key="lut_ff_pairs_with_one_unused_lut_output_used" value="42" description="" />
    <keyValuePair key="lut_flip_flop_pairs_available" value="20800" description="" />
    <keyValuePair key="lut_flip_flop_pairs_fixed" value="0" description="" />
-   <keyValuePair key="lut_flip_flop_pairs_used" value="48" description="" />
-   <keyValuePair key="lut_flip_flop_pairs_util_percentage" value="0.23" description="" />
+   <keyValuePair key="lut_flip_flop_pairs_used" value="50" description="" />
+   <keyValuePair key="lut_flip_flop_pairs_util_percentage" value="0.24" description="" />
    <keyValuePair key="register_as_flip_flop_available" value="41600" description="" />
    <keyValuePair key="register_as_flip_flop_fixed" value="0" description="" />
    <keyValuePair key="register_as_flip_flop_used" value="97" description="" />
@@ -378,25 +377,25 @@
    <keyValuePair key="slice_fixed" value="0" description="" />
    <keyValuePair key="slice_luts_available" value="20800" description="" />
    <keyValuePair key="slice_luts_fixed" value="0" description="" />
-   <keyValuePair key="slice_luts_used" value="190" description="" />
+   <keyValuePair key="slice_luts_used" value="189" description="" />
    <keyValuePair key="slice_luts_util_percentage" value="0.91" description="" />
    <keyValuePair key="slice_registers_available" value="41600" description="" />
    <keyValuePair key="slice_registers_fixed" value="0" description="" />
    <keyValuePair key="slice_registers_used" value="109" description="" />
    <keyValuePair key="slice_registers_util_percentage" value="0.26" description="" />
-   <keyValuePair key="slice_used" value="97" description="" />
-   <keyValuePair key="slice_util_percentage" value="1.19" description="" />
+   <keyValuePair key="slice_used" value="94" description="" />
+   <keyValuePair key="slice_util_percentage" value="1.15" description="" />
    <keyValuePair key="slicel_fixed" value="0" description="" />
-   <keyValuePair key="slicel_used" value="61" description="" />
+   <keyValuePair key="slicel_used" value="49" description="" />
    <keyValuePair key="slicem_fixed" value="0" description="" />
-   <keyValuePair key="slicem_used" value="36" description="" />
+   <keyValuePair key="slicem_used" value="45" description="" />
    <keyValuePair key="unique_control_sets_used" value="45" description="" />
    <keyValuePair key="using_o5_and_o6_fixed" value="45" description="" />
-   <keyValuePair key="using_o5_and_o6_used" value="34" description="" />
-   <keyValuePair key="using_o5_output_only_fixed" value="34" description="" />
+   <keyValuePair key="using_o5_and_o6_used" value="35" description="" />
+   <keyValuePair key="using_o5_output_only_fixed" value="35" description="" />
    <keyValuePair key="using_o5_output_only_used" value="0" description="" />
    <keyValuePair key="using_o6_output_only_fixed" value="0" description="" />
-   <keyValuePair key="using_o6_output_only_used" value="156" description="" />
+   <keyValuePair key="using_o6_output_only_used" value="154" description="" />
   </section>
   <section name="specific_feature" level="2" order="7" description="">
    <keyValuePair key="bscane2_available" value="4" description="" />
@@ -439,7 +438,7 @@
  </section>
  <section name="router" level="1" order="7" description="">
   <section name="usage" level="2" order="1" description="">
-   <keyValuePair key="actual_expansions" value="768504" description="" />
+   <keyValuePair key="actual_expansions" value="772342" description="" />
    <keyValuePair key="bogomips" value="0" description="" />
    <keyValuePair key="bram18" value="0" description="" />
    <keyValuePair key="bram36" value="0" description="" />
@@ -449,7 +448,7 @@
    <keyValuePair key="ctrls" value="45" description="" />
    <keyValuePair key="dsp" value="4" description="" />
    <keyValuePair key="effort" value="2" description="" />
-   <keyValuePair key="estimated_expansions" value="403512" description="" />
+   <keyValuePair key="estimated_expansions" value="389232" description="" />
    <keyValuePair key="ff" value="109" description="" />
    <keyValuePair key="global_clocks" value="3" description="" />
    <keyValuePair key="high_fanout_nets" value="1" description="" />
@@ -505,8 +504,8 @@
   <section name="usage" level="2" order="2" description="">
    <keyValuePair key="elapsed" value="00:00:25s" description="" />
    <keyValuePair key="hls_ip" value="0" description="" />
-   <keyValuePair key="memory_gain" value="561.379MB" description="" />
-   <keyValuePair key="memory_peak" value="806.625MB" description="" />
+   <keyValuePair key="memory_gain" value="567.777MB" description="" />
+   <keyValuePair key="memory_peak" value="812.797MB" description="" />
   </section>
  </section>
  <section name="unisim_transformation" level="1" order="9" description="">
@@ -514,9 +513,9 @@
    <keyValuePair key="bufg" value="3" description="" />
    <keyValuePair key="carry4" value="28" description="" />
    <keyValuePair key="dsp48e1" value="4" description="" />
-   <keyValuePair key="fdce" value="48" description="" />
+   <keyValuePair key="fdce" value="35" description="" />
    <keyValuePair key="fdpe" value="13" description="" />
-   <keyValuePair key="fdre" value="36" description="" />
+   <keyValuePair key="fdre" value="49" description="" />
    <keyValuePair key="gnd" value="8" description="" />
    <keyValuePair key="ibuf" value="9" description="" />
    <keyValuePair key="ldce" value="12" description="" />
@@ -533,9 +532,9 @@
    <keyValuePair key="bufg" value="3" description="" />
    <keyValuePair key="carry4" value="28" description="" />
    <keyValuePair key="dsp48e1" value="4" description="" />
-   <keyValuePair key="fdce" value="48" description="" />
+   <keyValuePair key="fdce" value="35" description="" />
    <keyValuePair key="fdpe" value="13" description="" />
-   <keyValuePair key="fdre" value="36" description="" />
+   <keyValuePair key="fdre" value="49" description="" />
    <keyValuePair key="gnd" value="8" description="" />
    <keyValuePair key="ibuf" value="9" description="" />
    <keyValuePair key="ldce" value="12" description="" />
@@ -554,15 +553,15 @@
    <keyValuePair key="addsrcwizard_specify_hdl_netlist_block_design" value="1" description="" />
    <keyValuePair key="addsrcwizard_specify_or_create_constraint_files" value="1" description="" />
    <keyValuePair key="basedialog_cancel" value="2" description="" />
-   <keyValuePair key="basedialog_ok" value="33" description="" />
-   <keyValuePair key="basedialog_yes" value="11" description="" />
-   <keyValuePair key="cmdmsgdialog_ok" value="1" description="" />
+   <keyValuePair key="basedialog_ok" value="35" description="" />
+   <keyValuePair key="basedialog_yes" value="12" description="" />
+   <keyValuePair key="cmdmsgdialog_ok" value="2" description="" />
    <keyValuePair key="cmdmsgdialog_open_messages_view" value="1" description="" />
    <keyValuePair key="constraintschooserpanel_create_file" value="2" description="" />
    <keyValuePair key="createconstraintsfilepanel_file_name" value="1" description="" />
    <keyValuePair key="createsrcfiledialog_file_name" value="9" description="" />
-   <keyValuePair key="filesetpanel_file_set_panel_tree" value="122" description="" />
-   <keyValuePair key="flownavigatortreepanel_flow_navigator_tree" value="11" description="" />
+   <keyValuePair key="filesetpanel_file_set_panel_tree" value="126" description="" />
+   <keyValuePair key="flownavigatortreepanel_flow_navigator_tree" value="12" description="" />
    <keyValuePair key="fpgachooser_category" value="1" description="" />
    <keyValuePair key="fpgachooser_family" value="1" description="" />
    <keyValuePair key="fpgachooser_fpga_table" value="2" description="" />
@@ -593,8 +592,8 @@
    <keyValuePair key="pacommandnames_log_window" value="1" description="" />
    <keyValuePair key="pacommandnames_message_window" value="1" description="" />
    <keyValuePair key="paviews_code" value="2" description="" />
-   <keyValuePair key="paviews_device" value="1" description="" />
-   <keyValuePair key="paviews_project_summary" value="4" description="" />
+   <keyValuePair key="paviews_device" value="3" description="" />
+   <keyValuePair key="paviews_project_summary" value="5" description="" />
    <keyValuePair key="projectnamechooser_project_name" value="1" description="" />
    <keyValuePair key="saveprojectutils_save" value="3" description="" />
    <keyValuePair key="srcchooserpanel_create_file" value="7" description="" />
@@ -603,10 +602,10 @@
   <section name="java_command_handlers" level="2" order="2" description="">
    <keyValuePair key="addsources" value="6" description="" />
    <keyValuePair key="newproject" value="1" description="" />
-   <keyValuePair key="runbitgen" value="11" description="" />
-   <keyValuePair key="savefileproxyhandler" value="2" description="" />
+   <keyValuePair key="runbitgen" value="12" description="" />
+   <keyValuePair key="savefileproxyhandler" value="3" description="" />
    <keyValuePair key="showview" value="8" description="" />
-   <keyValuePair key="viewtaskimplementation" value="2" description="" />
+   <keyValuePair key="viewtaskimplementation" value="3" description="" />
   </section>
   <section name="other_data" level="2" order="3" description="">
    <keyValuePair key="guimode" value="4" description="" />
