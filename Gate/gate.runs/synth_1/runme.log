@@ -14,9 +14,9 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 9756 
+INFO: Helper process launched with PID 12536 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 356.352 ; gain = 99.828
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 355.988 ; gain = 99.176
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'Top' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/Top.v:3]
 	Parameter DATA_WIDTH bound to: 12 - type: integer 
@@ -35,12 +35,6 @@ INFO: [Synth 8-6157] synthesizing module 'envelope_detector' [C:/Users/ethan/Dow
 	Parameter FXP_WIDTH bound to: 24 - type: integer 
 	Parameter FXP_FRAC_BITS bound to: 12 - type: integer 
 	Parameter ADC_MIDPOINT bound to: 12'b100000000000 
-WARNING: [Synth 8-6014] Unused sequential element input_fxp_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:40]
-WARNING: [Synth 8-6014] Unused sequential element alpha_selected_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:44]
-WARNING: [Synth 8-6014] Unused sequential element one_minus_alpha_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element term1_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:51]
-WARNING: [Synth 8-6014] Unused sequential element term2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
-WARNING: [Synth 8-6014] Unused sequential element new_envelope_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:55]
 INFO: [Synth 8-6155] done synthesizing module 'envelope_detector' (2#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:1]
 INFO: [Synth 8-6157] synthesizing module 'ControlLogic' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:3]
 	Parameter HIGH bound to: 12'b000001001001 
@@ -74,7 +68,7 @@ WARNING: [Synth 8-3331] design ControlLogic has unconnected port sw[7]
 WARNING: [Synth 8-3331] design ControlLogic has unconnected port sw[6]
 WARNING: [Synth 8-3331] design ControlLogic has unconnected port sw[5]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 411.402 ; gain = 154.879
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 411.160 ; gain = 154.348
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -87,10 +81,10 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 411.402 ; gain = 154.879
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 411.160 ; gain = 154.348
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:03 . Memory (MB): peak = 411.402 ; gain = 154.879
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 411.160 ; gain = 154.348
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7a35tcpg236-1
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -106,32 +100,36 @@ Completed Processing XDC Constraints
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 739.164 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 744.902 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 739.164 ; gain = 482.641
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 744.902 ; gain = 488.090
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 739.164 ; gain = 482.641
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 744.902 ; gain = 488.090
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 739.164 ; gain = 482.641
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 744.902 ; gain = 488.090
 ---------------------------------------------------------------------------------
 WARNING: [Synth 8-3936] Found unconnected internal register 'rx_buff_reg' and it is trimmed from '16' to '15' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:70]
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'mic3'
 INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
-INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 2 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
-INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 2 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:51]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 2 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element term2_p2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element envelope_q_p1_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:39]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element  was removed. 
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:12 . Memory (MB): peak = 739.164 ; gain = 482.641
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 744.902 ; gain = 488.090
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -144,26 +142,30 @@ Start RTL Component Statistics
 ---------------------------------------------------------------------------------
 Detailed RTL Component Info : 
 +---Adders : 
-	   2 Input     48 Bit       Adders := 1     
-	   2 Input     24 Bit       Adders := 1     
+	   2 Input     48 Bit       Adders := 2     
 	   2 Input     12 Bit       Adders := 2     
 	   2 Input      4 Bit       Adders := 2     
 	   2 Input      3 Bit       Adders := 1     
 +---Registers : 
-	               25 Bit    Registers := 2     
-	               24 Bit    Registers := 1     
+	               48 Bit    Registers := 2     
+	               25 Bit    Registers := 1     
+	               24 Bit    Registers := 3     
+	               18 Bit    Registers := 1     
 	               16 Bit    Registers := 1     
 	               15 Bit    Registers := 1     
 	               12 Bit    Registers := 2     
+	                8 Bit    Registers := 1     
 	                4 Bit    Registers := 2     
 	                3 Bit    Registers := 1     
 	                2 Bit    Registers := 2     
 	                1 Bit    Registers := 9     
++---Multipliers : 
+	                24x48  Multipliers := 1     
 +---Muxes : 
 	   2 Input     24 Bit        Muxes := 1     
 	   4 Input     24 Bit        Muxes := 1     
 	   2 Input     16 Bit        Muxes := 2     
-	   2 Input     12 Bit        Muxes := 3     
+	   2 Input     12 Bit        Muxes := 4     
 	   5 Input      7 Bit        Muxes := 1     
 	   5 Input      2 Bit        Muxes := 1     
 	   2 Input      1 Bit        Muxes := 6     
@@ -198,15 +200,19 @@ Detailed RTL Component Info :
 Module envelope_detector 
 Detailed RTL Component Info : 
 +---Adders : 
-	   2 Input     48 Bit       Adders := 1     
-	   2 Input     24 Bit       Adders := 1     
+	   2 Input     48 Bit       Adders := 2     
 	   2 Input     12 Bit       Adders := 2     
 +---Registers : 
-	               25 Bit    Registers := 2     
-	               24 Bit    Registers := 1     
+	               48 Bit    Registers := 2     
+	               25 Bit    Registers := 1     
+	               24 Bit    Registers := 3     
+	               18 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
++---Multipliers : 
+	                24x48  Multipliers := 1     
 +---Muxes : 
 	   2 Input     24 Bit        Muxes := 1     
-	   2 Input     12 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 2     
 Module ControlLogic 
 Detailed RTL Component Info : 
 +---Muxes : 
@@ -255,60 +261,188 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 Warning: Parallel synthesis criteria is not met 
-WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
+WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-3936] Found unconnected internal register 'env_inst/term1_p2_reg' and it is trimmed from '48' to '36' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
 WARNING: [Synth 8-3936] Found unconnected internal register 'mic3_inst/rx_buff_reg' and it is trimmed from '15' to '14' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:70]
-WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
-DSP Report: Generating DSP env_inst/envelope_q2, operation Mode is: A2*B.
-DSP Report: register A is absorbed into DSP env_inst/envelope_q2.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: Generating DSP env_inst/envelope_q2, operation Mode is: (PCIN>>17)+A2*B.
-DSP Report: register A is absorbed into DSP env_inst/envelope_q2.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: Generating DSP env_inst/envelope_q2, operation Mode is: A*B.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: Generating DSP env_inst/envelope_q2, operation Mode is: (PCIN>>17)+A*B.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
-DSP Report: operator env_inst/envelope_q2 is absorbed into DSP env_inst/envelope_q2.
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 3 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element env_inst/term1_p2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element B was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element B was removed. 
+WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+DSP Report: Generating DSP env_inst/term2_p20, operation Mode is: A2*B2.
+DSP Report: register B is absorbed into DSP env_inst/term2_p20.
+DSP Report: register A is absorbed into DSP env_inst/term2_p20.
+DSP Report: operator env_inst/term2_p20 is absorbed into DSP env_inst/term2_p20.
+DSP Report: operator env_inst/term2_p20 is absorbed into DSP env_inst/term2_p20.
+DSP Report: Generating DSP env_inst/term2_p2_reg, operation Mode is: (PCIN>>17)+A2*B2.
+DSP Report: register B is absorbed into DSP env_inst/term2_p2_reg.
+DSP Report: register A is absorbed into DSP env_inst/term2_p2_reg.
+DSP Report: register env_inst/term2_p2_reg is absorbed into DSP env_inst/term2_p2_reg.
+DSP Report: operator env_inst/term2_p20 is absorbed into DSP env_inst/term2_p2_reg.
+DSP Report: operator env_inst/term2_p20 is absorbed into DSP env_inst/term2_p2_reg.
+DSP Report: Generating DSP env_inst/term1_p20, operation Mode is: A*B.
+DSP Report: operator env_inst/term1_p20 is absorbed into DSP env_inst/term1_p20.
+DSP Report: operator env_inst/term1_p20 is absorbed into DSP env_inst/term1_p20.
+DSP Report: Generating DSP env_inst/term1_p2_reg, operation Mode is: (PCIN>>17)+A*B.
+DSP Report: register env_inst/term1_p2_reg is absorbed into DSP env_inst/term1_p2_reg.
+DSP Report: operator env_inst/term1_p20 is absorbed into DSP env_inst/term1_p2_reg.
+DSP Report: operator env_inst/term1_p20 is absorbed into DSP env_inst/term1_p2_reg.
 WARNING: [Synth 8-3331] design Top has unconnected port sw[7]
 WARNING: [Synth 8-3331] design Top has unconnected port sw[6]
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[2]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[3]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[4]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[5]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[6]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[7]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[8]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[9]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[10]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[11]' (FDRE) to 'env_inst/input_fxp_p1_reg[1]'
+INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[1]' (FDRE) to 'env_inst/input_fxp_p1_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\env_inst/input_fxp_p1_reg[0] )
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[0]' (FDE) to 'env_inst/alpha_selected_p1_reg[9]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[1]' (FDE) to 'env_inst/alpha_selected_p1_reg[10]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[2]' (FDE) to 'env_inst/alpha_selected_p1_reg[3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\env_inst/alpha_selected_p1_reg[3] )
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[4]' (FDE) to 'env_inst/alpha_selected_p1_reg[5]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[5]' (FDE) to 'env_inst/alpha_selected_p1_reg[12]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[7]' (FDE) to 'env_inst/alpha_selected_p1_reg[14]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[12]' (FDE) to 'env_inst/alpha_selected_p1_reg[13]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[13]' (FDE) to 'env_inst/alpha_selected_p1_reg[15]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[15]' (FDE) to 'env_inst/alpha_selected_p1_reg[16]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[16]' (FDE) to 'env_inst/alpha_selected_p1_reg[17]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[17]' (FDE) to 'env_inst/alpha_selected_p1_reg[18]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[18]' (FDE) to 'env_inst/alpha_selected_p1_reg[19]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[19]' (FDE) to 'env_inst/alpha_selected_p1_reg[20]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[20]' (FDE) to 'env_inst/alpha_selected_p1_reg[21]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[21]' (FDE) to 'env_inst/alpha_selected_p1_reg[22]'
+INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[22]' (FDE) to 'env_inst/alpha_selected_p1_reg[23]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\p_1_out[24] )
 INFO: [Synth 8-3886] merging instance 'dac_updater_inst/chmode_reg_reg[1]' (FDC) to 'dac_updater_inst/chmode_reg_reg[0]'
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\dac_updater_inst/chmode_reg_reg[0] )
 WARNING: [Synth 8-3332] Sequential element (mic3_inst/last_POST_reg) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (p_1_out[24]) is unused and will be removed from module Top.
 WARNING: [Synth 8-3332] Sequential element (mic3_inst/rx_buff_reg[13]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[11]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[10]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[9]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[8]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[7]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[6]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[5]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[4]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[3]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[2]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[1]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (env_inst/envelope_q_reg[0]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (dac_updater_inst/chmode_reg_reg[0]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[47]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[46]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[45]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[44]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[43]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[42]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[41]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[40]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[39]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[38]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[37]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[36]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[35]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[34]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[33]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[32]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[31]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[30]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[29]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[28]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[27]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[26]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[25]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[24]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[23]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[22]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[21]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[20]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[19]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[18]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[17]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/input_fxp_p1_reg[0]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/alpha_selected_p1_reg[3]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[47]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[46]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[45]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[44]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[43]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[42]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[41]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[40]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[39]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[38]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[37]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[36]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[35]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[34]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[33]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[32]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[31]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[30]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[29]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[28]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[27]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[26]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[25]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[24]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[23]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[22]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[21]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[20]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[19]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[18]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[17]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[16]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[15]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[14]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[13]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[12]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[11]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[10]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[9]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[8]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[7]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[6]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[5]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[4]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[3]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[2]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[47]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[46]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[45]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[44]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[43]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[42]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[41]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[40]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[39]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[38]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[37]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[36]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[35]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[34]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[33]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[32]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[31]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[30]__0) is unused and will be removed from module Top.
+INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3886] merging instance 'env_inst/term1_p2_reg[0]' (FDE) to 'env_inst/term1_p2_reg[1]'
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\dac_driver_inst/SDATAbuff_reg[0]_C )
-WARNING: [Synth 8-3332] Sequential element (dac_driver_inst/SDATAbuff_reg[0]_C) is unused and will be removed from module Top.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\env_inst/term1_p2_reg[1] )
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 739.164 ; gain = 482.641
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 744.902 ; gain = 488.090
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
 ---------------------------------------------------------------------------------
 
 DSP: Preliminary Mapping  Report (see note below)
-+------------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
-|Module Name       | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
-+------------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
-|envelope_detector | A2*B            | 25     | 18     | -      | -      | 48     | 1    | 0    | -    | -    | -     | 0    | 0    | 
-|envelope_detector | (PCIN>>17)+A2*B | 25     | 8      | -      | -      | 31     | 1    | 0    | -    | -    | -     | 0    | 0    | 
-|envelope_detector | A*B             | 25     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
-|envelope_detector | (PCIN>>17)+A*B  | 19     | 8      | -      | -      | 19     | 0    | 0    | -    | -    | -     | 0    | 0    | 
-+------------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
++------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping      | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Top         | A2*B2            | 25     | 18     | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 0    | 
+|Top         | (PCIN>>17)+A2*B2 | 25     | 8      | -      | -      | 48     | 1    | 1    | -    | -    | -     | 0    | 1    | 
+|Top         | A*B              | 25     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|Top         | (PCIN>>17)+A*B   | 25     | 18     | -      | -      | 48     | 0    | 0    | -    | -    | -     | 0    | 1    | 
++------------+------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
 
 Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
 ---------------------------------------------------------------------------------
@@ -324,13 +458,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:22 . Memory (MB): peak = 788.812 ; gain = 532.289
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 791.559 ; gain = 534.746
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:23 . Memory (MB): peak = 811.480 ; gain = 554.957
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 802.133 ; gain = 545.320
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -342,7 +476,7 @@ Report RTL Partitions:
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:23 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -362,11 +496,13 @@ Finished Flattening Before IO Insertion
 ---------------------------------------------------------------------------------
 Start Final Netlist Cleanup
 ---------------------------------------------------------------------------------
+INFO: [Synth 8-5365] Flop env_inst/alpha_selected_p1_reg[6] is being inverted and renamed to env_inst/alpha_selected_p1_reg[6]_inv.
+INFO: [Synth 8-5365] Flop env_inst/alpha_selected_p1_reg[11] is being inverted and renamed to env_inst/alpha_selected_p1_reg[11]_inv.
 ---------------------------------------------------------------------------------
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -379,7 +515,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:23 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -391,25 +527,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -426,44 +562,47 @@ Report Cell Usage:
 |      |Cell      |Count |
 +------+----------+------+
 |1     |BUFG      |     3|
-|2     |CARRY4    |    28|
-|3     |DSP48E1   |     2|
-|4     |DSP48E1_1 |     2|
-|5     |LUT1      |    15|
-|6     |LUT2      |    60|
-|7     |LUT3      |    75|
-|8     |LUT4      |    36|
-|9     |LUT5      |    20|
-|10    |LUT6      |    18|
-|11    |FDCE      |    35|
-|12    |FDPE      |    13|
-|13    |FDRE      |    49|
-|14    |LDC       |    12|
-|15    |IBUF      |     9|
-|16    |OBUF      |     6|
+|2     |CARRY4    |    29|
+|3     |DSP48E1   |     1|
+|4     |DSP48E1_1 |     1|
+|5     |DSP48E1_2 |     1|
+|6     |DSP48E1_3 |     1|
+|7     |LUT1      |    37|
+|8     |LUT2      |    62|
+|9     |LUT3      |    56|
+|10    |LUT4      |    36|
+|11    |LUT5      |    20|
+|12    |LUT6      |    18|
+|13    |FDCE      |    35|
+|14    |FDPE      |    13|
+|15    |FDRE      |   112|
+|16    |FDSE      |     2|
+|17    |LDC       |    12|
+|18    |IBUF      |     9|
+|19    |OBUF      |     6|
 +------+----------+------+
 
 Report Instance Areas: 
 +------+-------------------+------------------+------+
 |      |Instance           |Module            |Cells |
 +------+-------------------+------------------+------+
-|1     |top                |                  |   383|
+|1     |top                |                  |   454|
 |2     |  con_inst         |ControlLogic      |     9|
 |3     |  dac_clk_gen_inst |clkDiv25en        |     4|
 |4     |  dac_driver_inst  |da2               |    92|
-|5     |  dac_updater_inst |da2AutoUpdate     |    17|
-|6     |  env_inst         |envelope_detector |   114|
-|7     |  main_inst        |AudioGate_Core    |    31|
+|5     |  dac_updater_inst |da2AutoUpdate     |    13|
+|6     |  env_inst         |envelope_detector |   161|
+|7     |  main_inst        |AudioGate_Core    |    35|
 |8     |  mic3_inst        |mic3              |    91|
 +------+-------------------+------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.797 ; gain = 556.273
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 24 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:17 . Memory (MB): peak = 812.797 ; gain = 228.512
-Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.797 ; gain = 556.273
+Synthesis finished with 0 errors, 0 critical warnings and 147 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 812.375 ; gain = 221.820
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
 INFO: [Project 1-571] Translating synthesized netlist
-INFO: [Netlist 29-17] Analyzing 53 Unisim elements for replacement
+INFO: [Netlist 29-17] Analyzing 54 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
@@ -472,11 +611,11 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   LDC => LDCE: 12 instances
 
 INFO: [Common 17-83] Releasing license: Synthesis
-38 Infos, 37 Warnings, 0 Critical Warnings and 0 Errors encountered.
+73 Infos, 126 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:26 . Memory (MB): peak = 812.797 ; gain = 568.938
+synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.375 ; gain = 568.621
 WARNING: [Constraints 18-5210] No constraint will be written out.
 INFO: [Common 17-1381] The checkpoint 'C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.runs/synth_1/Top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file Top_utilization_synth.rpt -pb Top_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 812.797 ; gain = 0.000
-INFO: [Common 17-206] Exiting Vivado at Mon Oct 27 21:19:32 2025...
+report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.015 . Memory (MB): peak = 812.375 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 27 22:32:05 2025...

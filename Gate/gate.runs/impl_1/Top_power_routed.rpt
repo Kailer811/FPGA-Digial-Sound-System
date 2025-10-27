@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date             : Mon Oct 27 21:20:37 2025
+| Date             : Mon Oct 27 22:32:59 2025
 | Host             : Ethan running 64-bit major release  (build 9200)
 | Command          : report_power -file Top_power_routed.rpt -pb Top_power_summary_routed.pb -rpx Top_power_routed.rpx
 | Design           : Top
@@ -30,10 +30,10 @@ Table of Contents
 ----------
 
 +--------------------------+--------------+
-| Total On-Chip Power (W)  | 0.089        |
+| Total On-Chip Power (W)  | 0.087        |
 | Design Power Budget (W)  | Unspecified* |
 | Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 0.017        |
+| Dynamic (W)              | 0.016        |
 | Device Static (W)        | 0.072        |
 | Effective TJA (C/W)      | 5.0          |
 | Max Ambient (C)          | 84.6         |
@@ -52,18 +52,18 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Clocks         |    <0.001 |        3 |       --- |             --- |
-| Slice Logic    |     0.001 |      381 |       --- |             --- |
-|   LUT as Logic |    <0.001 |      189 |     20800 |            0.91 |
-|   CARRY4       |    <0.001 |       28 |      8150 |            0.34 |
+| Clocks         |     0.001 |        3 |       --- |             --- |
+| Slice Logic    |     0.001 |      452 |       --- |             --- |
+|   LUT as Logic |    <0.001 |      192 |     20800 |            0.92 |
+|   Register     |    <0.001 |      174 |     41600 |            0.42 |
+|   CARRY4       |    <0.001 |       29 |      8150 |            0.36 |
 |   BUFG         |    <0.001 |        2 |        32 |            6.25 |
-|   Register     |    <0.001 |      109 |     41600 |            0.26 |
 |   Others       |     0.000 |       18 |       --- |             --- |
-| Signals        |     0.002 |      445 |       --- |             --- |
+| Signals        |     0.001 |      535 |       --- |             --- |
 | DSPs           |     0.003 |        4 |        90 |            4.44 |
-| I/O            |     0.011 |       15 |       106 |           14.15 |
+| I/O            |     0.009 |       15 |       106 |           14.15 |
 | Static Power   |     0.072 |          |           |                 |
-| Total          |     0.089 |          |           |                 |
+| Total          |     0.087 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -142,7 +142,7 @@ Table of Contents
 +--------------------+-----------+
 | Name               | Power (W) |
 +--------------------+-----------+
-| Top                |     0.017 |
+| Top                |     0.016 |
 |   con_inst         |    <0.001 |
 |   dac_clk_gen_inst |    <0.001 |
 |   dac_driver_inst  |    <0.001 |

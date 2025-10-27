@@ -20,42 +20,35 @@ module envelope_detector(
     
     // rectify the input signal (take its absolute value relative to the midpoint)
     wire [DATA_WIDTH-1:0] abs_input;
-    
-    // CHANGED: Logic to handle unsigned offset-binary format
-    // The magnitude is the distance from the silent midpoint (2048)
     assign abs_input = (mic_in >= ADC_MIDPOINT) ? (mic_in - ADC_MIDPOINT) : (ADC_MIDPOINT - mic_in);
     
-    // temp values to use within the always block
-    reg [FXP_WIDTH-1:0] alpha_selected;
-    reg [FXP_WIDTH-1:0] input_fxp;
-    reg [FXP_WIDTH-1:0] one_minus_alpha;
-    reg [FXP_WIDTH*2-1:0] term1, term2; 
-    reg [FXP_WIDTH-1:0] new_envelope;   
+    // Pipeline registers to hold intermediate values
+    reg [FXP_WIDTH-1:0]  alpha_selected_p1;
+    reg [FXP_WIDTH-1:0]  input_fxp_p1;
+    reg [FXP_WIDTH-1:0]  envelope_q_p1;
+    
+    reg [FXP_WIDTH*2-1:0] term1_p2, term2_p2; 
     
     always @(posedge clk) begin
         if (reset) begin
             envelope_q <= 0;
+
         end else begin
-            // convert 12 bit absolute input to a 24 bit fixed point format
-            input_fxp = {abs_input, {FXP_FRAC_BITS{1'b0}}};
+
+            input_fxp_p1 <= {abs_input, {FXP_FRAC_BITS{1'b0}}};
+            envelope_q_p1 <= envelope_q; // Pass current envelope value to the next stage
             
-            // select the correct alpha based on whether the signal is rising or falling
-            if (input_fxp > envelope_q) begin
-                alpha_selected = ATTACK;
+            // select the correct alpha
+            if ({abs_input, {FXP_FRAC_BITS{1'b0}}} > envelope_q) begin
+                alpha_selected_p1 <= ATTACK;
             end else begin
-                alpha_selected = RELEASE;
+                alpha_selected_p1 <= RELEASE;
             end
             
-            one_minus_alpha = {1'b1, {(FXP_WIDTH-1){1'b0}}} - alpha_selected;
+            term1_p2 <= ({1'b1, {(FXP_WIDTH-1){1'b0}}} - alpha_selected_p1) * input_fxp_p1;
+            term2_p2 <= alpha_selected_p1 * envelope_q_p1;
             
-            term1 = one_minus_alpha * input_fxp;
-            
-            term2 = alpha_selected * envelope_q;
-            
-            new_envelope = {term1 + term2} >> FXP_FRAC_BITS;
-            
-            envelope_q <= new_envelope;
-            
+            envelope_q <= {term1_p2 + term2_p2} >> FXP_FRAC_BITS;
         end
     end
     
