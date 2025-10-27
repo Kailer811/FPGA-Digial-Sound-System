@@ -14,10 +14,9 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 1210874 
-WARNING: [Synth 8-2292] literal value truncated to fit in 11 bits [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v:46]
+INFO: Helper process launched with PID 1425873 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:00.82 ; elapsed = 00:00:01 . Memory (MB): peak = 1240.883 ; gain = 87.402 ; free physical = 1717 ; free virtual = 8326
+Starting RTL Elaboration : Time (s): cpu = 00:00:00.73 ; elapsed = 00:00:01 . Memory (MB): peak = 1231.516 ; gain = 78.027 ; free physical = 1830 ; free virtual = 8640
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'fx_top' [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/fx_top.v:23]
 INFO: [Synth 8-6157] synthesizing module 'mic3' [/home/kailer/EE2026/FDP/Pmod/mic3.v:14]
@@ -27,32 +26,37 @@ INFO: [Synth 8-6157] synthesizing module 'mic3' [/home/kailer/EE2026/FDP/Pmod/mi
 	Parameter POST bound to: 2'b10 
 INFO: [Synth 8-6155] done synthesizing module 'mic3' (1#1) [/home/kailer/EE2026/FDP/Pmod/mic3.v:14]
 INFO: [Synth 8-6157] synthesizing module 'Fx_unit' [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v:23]
+INFO: [Synth 8-6157] synthesizing module 'predelay' [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/pre-delay.v:33]
+	Parameter WIDTH bound to: 16 - type: integer 
+	Parameter DEPTH_MAX bound to: 8192 - type: integer 
+	Parameter AW bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'predelay' (2#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/pre-delay.v:33]
 INFO: [Synth 8-6157] synthesizing module 'delay' [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v:22]
 	Parameter DEPTH bound to: 96000 - type: integer 
-INFO: [Synth 8-6155] done synthesizing module 'delay' (2#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v:22]
+INFO: [Synth 8-6155] done synthesizing module 'delay' (3#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v:22]
 INFO: [Synth 8-6157] synthesizing module 'gain' [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/gain.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'gain' (3#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/gain.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'gain' (4#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/gain.v:23]
 INFO: [Synth 8-6157] synthesizing module 'mix2aud' [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/mix2aud.v:23]
 	Parameter ONE bound to: 16'sb0111111111111111 
-INFO: [Synth 8-6155] done synthesizing module 'mix2aud' (4#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/mix2aud.v:23]
-INFO: [Synth 8-6155] done synthesizing module 'Fx_unit' (5#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'mix2aud' (5#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/mix2aud.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'Fx_unit' (6#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v:23]
 INFO: [Synth 8-6157] synthesizing module 'amp2' [/home/kailer/EE2026/FDP/Pmod/amp2.v:23]
 INFO: [Synth 8-6157] synthesizing module 'da2AutoUpdate' [/home/kailer/EE2026/FDP/Pmod/da2.v:191]
-INFO: [Synth 8-6155] done synthesizing module 'da2AutoUpdate' (6#1) [/home/kailer/EE2026/FDP/Pmod/da2.v:191]
+INFO: [Synth 8-6155] done synthesizing module 'da2AutoUpdate' (7#1) [/home/kailer/EE2026/FDP/Pmod/da2.v:191]
 INFO: [Synth 8-6157] synthesizing module 'da2' [/home/kailer/EE2026/FDP/Pmod/da2.v:23]
 WARNING: [Synth 8-5788] Register SDATAbuff_reg in module da2 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [/home/kailer/EE2026/FDP/Pmod/da2.v:46]
-INFO: [Synth 8-6155] done synthesizing module 'da2' (7#1) [/home/kailer/EE2026/FDP/Pmod/da2.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'da2' (8#1) [/home/kailer/EE2026/FDP/Pmod/da2.v:23]
 INFO: [Synth 8-6157] synthesizing module 'clkDiv25en' [/home/kailer/EE2026/FDP/Pmod/da2.v:262]
-INFO: [Synth 8-6155] done synthesizing module 'clkDiv25en' (8#1) [/home/kailer/EE2026/FDP/Pmod/da2.v:262]
-INFO: [Synth 8-6155] done synthesizing module 'amp2' (9#1) [/home/kailer/EE2026/FDP/Pmod/amp2.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'clkDiv25en' (9#1) [/home/kailer/EE2026/FDP/Pmod/da2.v:262]
+INFO: [Synth 8-6155] done synthesizing module 'amp2' (10#1) [/home/kailer/EE2026/FDP/Pmod/amp2.v:23]
 WARNING: [Synth 8-3848] Net single in module/entity fx_top does not have driver. [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/fx_top.v:38]
-INFO: [Synth 8-6155] done synthesizing module 'fx_top' (10#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/fx_top.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'fx_top' (11#1) [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/fx_top.v:23]
 WARNING: [Synth 8-3331] design clkDiv25en has unconnected port rst
 WARNING: [Synth 8-3331] design da2AutoUpdate has unconnected port clk
 WARNING: [Synth 8-3331] design Fx_unit has unconnected port rst
 WARNING: [Synth 8-3331] design fx_top has unconnected port btnR
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1299.305 ; gain = 145.824 ; free physical = 1663 ; free virtual = 8272
+Finished RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1301.578 ; gain = 148.090 ; free physical = 1766 ; free virtual = 8576
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -65,10 +69,10 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1299.305 ; gain = 145.824 ; free physical = 1663 ; free virtual = 8272
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1301.578 ; gain = 148.090 ; free physical = 1766 ; free virtual = 8576
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1299.305 ; gain = 145.824 ; free physical = 1663 ; free virtual = 8272
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1301.578 ; gain = 148.090 ; free physical = 1766 ; free virtual = 8576
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7a35tcpg236-1
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -84,22 +88,22 @@ Completed Processing XDC Constraints
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 1633.602 ; gain = 0.000 ; free physical = 1556 ; free virtual = 8166
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1634.875 ; gain = 0.000 ; free physical = 1570 ; free virtual = 8380
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1622 ; free virtual = 8231
+Finished Constraint Validation : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1634 ; free virtual = 8444
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1622 ; free virtual = 8231
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1634 ; free virtual = 8444
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1622 ; free virtual = 8231
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1634 ; free virtual = 8444
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'mic3'
 INFO: [Synth 8-5544] ROM "stopper0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
@@ -116,7 +120,7 @@ INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address s
 ---------------------------------------------------------------------------------------------------
 INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'mic3'
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:18 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1622 ; free virtual = 8232
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:17 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1634 ; free virtual = 8445
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -132,13 +136,14 @@ Detailed RTL Component Info :
 	   2 Input     32 Bit       Adders := 1     
 	   2 Input     17 Bit       Adders := 1     
 	   2 Input     16 Bit       Adders := 2     
+	   3 Input     13 Bit       Adders := 1     
 	   2 Input     13 Bit       Adders := 1     
 	   2 Input     12 Bit       Adders := 1     
 	   2 Input      4 Bit       Adders := 2     
 	   2 Input      3 Bit       Adders := 1     
 +---Registers : 
 	               32 Bit    Registers := 2     
-	               16 Bit    Registers := 4     
+	               16 Bit    Registers := 5     
 	               13 Bit    Registers := 1     
 	               12 Bit    Registers := 2     
 	                4 Bit    Registers := 2     
@@ -147,9 +152,11 @@ Detailed RTL Component Info :
 	                1 Bit    Registers := 8     
 +---RAMs : 
 	            1500K Bit         RAMs := 1     
+	             128K Bit         RAMs := 1     
 +---Muxes : 
 	   2 Input     17 Bit        Muxes := 1     
 	   2 Input     16 Bit        Muxes := 2     
+	   2 Input     13 Bit        Muxes := 1     
 	   2 Input     12 Bit        Muxes := 3     
 	   4 Input      2 Bit        Muxes := 1     
 	   2 Input      2 Bit        Muxes := 3     
@@ -182,6 +189,16 @@ Detailed RTL Component Info :
 	   4 Input      2 Bit        Muxes := 1     
 	   2 Input      2 Bit        Muxes := 3     
 	   2 Input      1 Bit        Muxes := 4     
+Module predelay 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     13 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
++---RAMs : 
+	             128K Bit         RAMs := 1     
++---Muxes : 
+	   2 Input     13 Bit        Muxes := 1     
 Module delay 
 Detailed RTL Component Info : 
 +---Adders : 
@@ -252,11 +269,10 @@ Warning: Parallel synthesis criteria is not met
 DSP Report: Generating DSP unit/G/product_reg, operation Mode is: (A*(B:0x6666))'.
 DSP Report: register unit/G/product_reg is absorbed into DSP unit/G/product_reg.
 DSP Report: operator unit/G/product0 is absorbed into DSP unit/G/product_reg.
-DSP Report: Generating DSP unit/M/multiply0_return0, operation Mode is: A*(B:0x7fff).
-DSP Report: operator unit/M/multiply0_return0 is absorbed into DSP unit/M/multiply0_return0.
 DSP Report: Generating DSP unit/M/multiply_return0, operation Mode is: A*B.
 DSP Report: operator unit/M/multiply_return0 is absorbed into DSP unit/M/multiply_return0.
 WARNING: [Synth 8-3331] design fx_top has unconnected port btnR
+INFO: [Synth 8-4652] Swapped enable and write-enable on 4 RAM instances of RAM unit/P/mem_reg to conserve power
 WARNING: [Synth 8-6014] Unused sequential element unit/D/audio_out_reg was removed.  [/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v:35]
 WARNING: [Synth 8-6014] Unused sequential element unit/D/ram_reg was removed. 
 INFO: [Synth 8-3886] merging instance 'unit/G/multiply_reg[16]' (FDE) to 'unit/G/multiply_reg[17]'
@@ -274,6 +290,9 @@ INFO: [Synth 8-3886] merging instance 'unit/G/multiply_reg[27]' (FDE) to 'unit/G
 INFO: [Synth 8-3886] merging instance 'unit/G/multiply_reg[28]' (FDE) to 'unit/G/multiply_reg[29]'
 INFO: [Synth 8-3886] merging instance 'unit/G/multiply_reg[29]' (FDE) to 'unit/G/multiply_reg[30]'
 INFO: [Synth 8-3886] merging instance 'unit/G/multiply_reg[30]' (FDE) to 'unit/G/multiply_reg[31]'
+INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[14]' (FDE) to 'unit/M/s_reg[15]'
+INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[15]' (FDE) to 'unit/M/s_reg[16]'
+INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[16]' (FDE) to 'unit/M/s_reg[17]'
 INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[17]' (FDE) to 'unit/M/s_reg[18]'
 INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[18]' (FDE) to 'unit/M/s_reg[19]'
 INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[19]' (FDE) to 'unit/M/s_reg[20]'
@@ -290,6 +309,19 @@ INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[29]' (FDE) to 'unit/M/s_reg[
 INFO: [Synth 8-3886] merging instance 'unit/M/s_reg[30]' (FDE) to 'unit/M/s_reg[31]'
 INFO: [Synth 8-3886] merging instance 'amp/dacUpdater/chmode_reg_reg[1]' (FDC) to 'amp/dacUpdater/chmode_reg_reg[0]'
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dacUpdater/chmode_reg_reg[0] )
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[12]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[11]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[10]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[9]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[8]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[7]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[6]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[5]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[4]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[3]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[2]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[1]) is unused and will be removed from module fx_top.
+WARNING: [Synth 8-3332] Sequential element (unit/P/rptr_reg[0]) is unused and will be removed from module fx_top.
 WARNING: [Synth 8-3332] Sequential element (unit/D/w_reg[16]) is unused and will be removed from module fx_top.
 WARNING: [Synth 8-3332] Sequential element (unit/D/w_reg[15]) is unused and will be removed from module fx_top.
 WARNING: [Synth 8-3332] Sequential element (unit/D/w_reg[14]) is unused and will be removed from module fx_top.
@@ -311,7 +343,7 @@ WARNING: [Synth 8-3332] Sequential element (amp/dacUpdater/chmode_reg_reg[0]) is
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dac/SDATAbuff_reg[0]_C )
 WARNING: [Synth 8-3332] Sequential element (amp/dac/SDATAbuff_reg[0]_C) is unused and will be removed from module fx_top.
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:18 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1605 ; free virtual = 8217
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:06 ; elapsed = 00:00:18 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1613 ; free virtual = 8426
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -322,7 +354,6 @@ DSP: Preliminary Mapping  Report (see note below)
 |Module Name | DSP Mapping     | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
 +------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
 |gain        | (A*(B:0x6666))' | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 1    | 0    | 
-|mix2aud     | A*(B:0x7fff)    | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
 |mix2aud     | A*B             | 16     | 13     | -      | -      | 29     | 0    | 0    | -    | -    | -     | 0    | 0    | 
 +------------+-----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
 
@@ -340,13 +371,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1446 ; free virtual = 8058
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:23 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1484 ; free virtual = 8298
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1446 ; free virtual = 8058
+Finished Timing Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1481 ; free virtual = 8294
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -358,7 +389,7 @@ Report RTL Partitions:
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Technology Mapping : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -382,7 +413,7 @@ Start Final Netlist Cleanup
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished IO Insertion : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -395,7 +426,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -407,25 +438,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:09 ; elapsed = 00:00:25 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:09 ; elapsed = 00:00:25 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:25 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:09 ; elapsed = 00:00:25 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -442,19 +473,19 @@ Report Cell Usage:
 |      |Cell      |Count |
 +------+----------+------+
 |1     |BUFG      |     3|
-|2     |CARRY4    |    24|
+|2     |CARRY4    |    22|
 |3     |DSP48E1   |     1|
-|4     |DSP48E1_1 |     2|
-|5     |LUT1      |    37|
-|6     |LUT2      |   101|
-|7     |LUT3      |    20|
-|8     |LUT4      |    11|
-|9     |LUT5      |    31|
-|10    |LUT6      |    57|
+|4     |DSP48E1_1 |     1|
+|5     |LUT1      |    38|
+|6     |LUT2      |    77|
+|7     |LUT3      |    19|
+|8     |LUT4      |     9|
+|9     |LUT5      |    34|
+|10    |LUT6      |    54|
 |11    |FDCE      |    52|
 |12    |FDPE      |    13|
-|13    |FDRE      |    40|
-|14    |FDSE      |    30|
+|13    |FDRE      |    52|
+|14    |FDSE      |    15|
 |15    |LDC       |    12|
 |16    |IBUF      |     5|
 |17    |OBUF      |    22|
@@ -464,24 +495,24 @@ Report Instance Areas:
 +------+---------------+--------------+------+
 |      |Instance       |Module        |Cells |
 +------+---------------+--------------+------+
-|1     |top            |              |   461|
+|1     |top            |              |   429|
 |2     |  amp          |amp2          |    97|
 |3     |    dac        |da2           |    80|
 |4     |    dacUpdater |da2AutoUpdate |    13|
 |5     |    sclkGEN    |clkDiv25en    |     4|
-|6     |  mic          |mic3          |   109|
-|7     |  unit         |Fx_unit       |   219|
-|8     |    G          |gain          |    61|
-|9     |    M          |mix2aud       |   152|
+|6     |  mic          |mic3          |   103|
+|7     |  unit         |Fx_unit       |   193|
+|8     |    G          |gain          |    78|
+|9     |    M          |mix2aud       |   109|
 +------+---------------+--------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:09 ; elapsed = 00:00:25 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1441 ; free virtual = 8054
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1477 ; free virtual = 8291
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 22 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 1633.602 ; gain = 145.824 ; free physical = 1493 ; free virtual = 8106
-Synthesis Optimization Complete : Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 1633.602 ; gain = 480.121 ; free physical = 1493 ; free virtual = 8106
+Synthesis finished with 0 errors, 0 critical warnings and 35 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:06 ; elapsed = 00:00:11 . Memory (MB): peak = 1634.875 ; gain = 148.090 ; free physical = 1550 ; free virtual = 8363
+Synthesis Optimization Complete : Time (s): cpu = 00:00:09 ; elapsed = 00:00:24 . Memory (MB): peak = 1634.875 ; gain = 481.387 ; free physical = 1550 ; free virtual = 8363
 INFO: [Project 1-571] Translating synthesized netlist
-INFO: [Netlist 29-17] Analyzing 44 Unisim elements for replacement
+INFO: [Netlist 29-17] Analyzing 41 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
@@ -490,11 +521,11 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   LDC => LDCE: 12 instances
 
 INFO: [Common 17-83] Releasing license: Synthesis
-70 Infos, 29 Warnings, 0 Critical Warnings and 0 Errors encountered.
+76 Infos, 41 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 1658.641 ; gain = 505.160 ; free physical = 1457 ; free virtual = 8069
+synth_design: Time (s): cpu = 00:00:10 ; elapsed = 00:00:25 . Memory (MB): peak = 1660.914 ; gain = 507.426 ; free physical = 1490 ; free virtual = 8303
 WARNING: [Constraints 18-5210] No constraint will be written out.
 INFO: [Common 17-1381] The checkpoint '/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/synth_1/fx_top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file fx_top_utilization_synth.rpt -pb fx_top_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.04 . Memory (MB): peak = 1682.652 ; gain = 0.000 ; free physical = 1454 ; free virtual = 8066
-INFO: [Common 17-206] Exiting Vivado at Sat Oct 25 17:04:54 2025...
+report_utilization: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.03 . Memory (MB): peak = 1684.926 ; gain = 0.000 ; free physical = 1489 ; free virtual = 8302
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 27 12:37:09 2025...

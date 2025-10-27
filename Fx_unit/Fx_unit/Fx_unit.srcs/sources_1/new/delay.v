@@ -20,11 +20,12 @@
 //////////////////////////////////////////////////////////////////////////////////
 
 module delay #(
-parameter DEPTH = 96000  // e.g. 1 second at 48 kHz
+// parameter DEPTH = 96000  // e.g. 1 second at 48 kHz
     )(
     input clk,
     input sample,
     input signed [15:0] audio_in,
+    input [16:0] DEPTH,
     output reg signed [15:0] audio_out
     );
     reg [$clog2(DEPTH)-1:0] w = 0;

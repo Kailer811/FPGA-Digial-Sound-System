@@ -2,18 +2,22 @@
 # Vivado v2018.2 (64-bit)
 # SW Build 2258646 on Thu Jun 14 20:02:38 MDT 2018
 # IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
-# Start of session at: Sat Oct 25 12:30:08 2025
-# Process ID: 359262
+# Start of session at: Mon Oct 27 13:38:12 2025
+# Process ID: 1487908
 # Current directory: /home/kailer/EE2026/FDP
 # Command line: vivado
 # Log file: /home/kailer/EE2026/FDP/vivado.log
 # Journal file: /home/kailer/EE2026/FDP/vivado.jou
 #-----------------------------------------------------------
 start_gui
-open_project /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr
+open_project /home/kailer/EE2026/FDP/Gate/gate.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/ethan/Downloads/FDP_Grp5/Gate' since last save.
 Scanning sources...
 Finished scanning sources
+WARNING: [filemgmt 56-2] IPUserFilesDir: Could not find the directory '/home/kailer/EE2026/FDP/Gate/gate.ip_user_files', nor could it be found using path '/home/kailer/EE2026/FDP/C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.ip_user_files'.
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2018.2/data/ip'.
 update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 27 13:38:34 2025...
