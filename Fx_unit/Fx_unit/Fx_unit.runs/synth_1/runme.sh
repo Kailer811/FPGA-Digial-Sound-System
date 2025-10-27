@@ -20,7 +20,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/synth_1'
+HD_PWD='/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -36,4 +36,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log Fs_clk.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fs_clk.tcl
+EAStep vivado -log fx_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source fx_top.tcl

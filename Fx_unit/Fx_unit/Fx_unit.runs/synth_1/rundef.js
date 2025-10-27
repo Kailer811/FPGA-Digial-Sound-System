@@ -27,7 +27,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log Fs_clk.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source Fs_clk.tcl" );
+         "-log fx_top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source fx_top.tcl" );
 
 
 

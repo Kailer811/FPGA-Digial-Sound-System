@@ -29,7 +29,7 @@ set_property target_language Verilog [current_project]
 set_property ip_output_repo /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.cache/ip [current_project]
 set_property ip_cache_permissions {read write} [current_project]
 read_verilog -library xil_defaultlib {
-  /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/amp2.v
+  /home/kailer/EE2026/FDP/Pmod/amp2.v
   /home/kailer/EE2026/FDP/Pmod/da2.v
   /home/kailer/EE2026/FDP/Pmod/mic3.v
   /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/pmod_test.v

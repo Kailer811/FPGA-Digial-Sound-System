@@ -19,20 +19,24 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-module delay(
+module delay #(
+parameter DEPTH = 96000  // e.g. 1 second at 48 kHz
+    )(
     input clk,
     input sample,
     input signed [15:0] audio_in,
-    output reg signed [15:0] delay
+    output reg signed [15:0] audio_out
     );
     reg [$clog2(DEPTH)-1:0] w = 0;
     reg signed [15:0] ram [0:DEPTH-1];
-    always @ (posedge clk) begin
+
+    always @(posedge clk) begin
         if (sample) begin
-            y <= ram[w];
-            ram[w] <= w;
-            w <= (w==DEPTH-1) ? 0 : w+1;
+            audio_out <= ram[w];           // read old sample (delayed output)
+            ram[w] <= audio_in;        // store new input sample
+            w <= (w == DEPTH-1) ? 0 : w + 1; // increment pointer
         end
-    end            
+    end
 endmodule
+
 
