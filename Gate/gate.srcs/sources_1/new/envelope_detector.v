@@ -1,7 +1,18 @@
-module envelope_detector(input clk, reset, input signed [11:0] signed_mic_in, input [23:0] ATTACK, input [23:0] RELEASE, output [11:0] envelope_out );
+//
+// MODULE: envelope_detector
+//
+module envelope_detector(
+    input clk, 
+    reset, 
+    input [11:0] mic_in, 
+    input [23:0] ATTACK, 
+    input [23:0] RELEASE, 
+    output [11:0] envelope_out 
+);
     localparam DATA_WIDTH    = 12;
     localparam FXP_WIDTH     = 24;
     localparam FXP_FRAC_BITS = 12;
+    localparam ADC_MIDPOINT  = 12'd2048;
     
     // register to store register value
     reg [FXP_WIDTH-1:0] envelope_q = 0;
@@ -10,11 +21,12 @@ module envelope_detector(input clk, reset, input signed [11:0] signed_mic_in, in
     // logic implementation
     //=======================================
     
-    // rectify the input signal (take its input value)
+    // rectify the input signal (take its absolute value relative to the midpoint)
     wire [DATA_WIDTH-1:0] abs_input;
     
-    // for a 2s complement number, if the msb is 1, the value would be negative
-    assign abs_input = (signed_mic_in[DATA_WIDTH-1]) ? -signed_mic_in : signed_mic_in;
+    // CHANGED: Logic to handle unsigned offset-binary format
+    // The magnitude is the distance from the silent midpoint (2048)
+    assign abs_input = (mic_in >= ADC_MIDPOINT) ? (mic_in - ADC_MIDPOINT) : (ADC_MIDPOINT - mic_in);
     
     // temp values to use within the always block
     reg [FXP_WIDTH-1:0] alpha_selected;
@@ -27,7 +39,7 @@ module envelope_detector(input clk, reset, input signed [11:0] signed_mic_in, in
         if (reset) begin
             envelope_q <= 0;
         end else begin
-            // convert 12 bit absooulte input to a 24 bit fixed point format
+            // convert 12 bit absolute input to a 24 bit fixed point format
             input_fxp = {abs_input, {FXP_FRAC_BITS{1'b0}}};
             
             // select the correct alpha based on whether the signal is rising or falling
