@@ -51,22 +51,24 @@ module mic3(
 
     reg  ESclk_dly;
     wire ESclk_posedge;
+    wire ESclk_negedge;
 
     // Safer edge detector for ESclk in the main clk domain
     always @(posedge clk) ESclk_dly <= ESclk;
     assign ESclk_posedge = ~ESclk_dly & ESclk;
-
+    assign ESclk_negedge = ESclk_dly & ~ESclk;
+    
     always @(posedge clk) begin
         if (reset || in_PRE) begin // Reset counter before transaction starts
             transaction_counter <= 4'd0;
-        end else if (in_WORKING && ESclk_posedge) begin
+        end else if (in_WORKING && ESclk_negedge) begin
             transaction_counter <= transaction_counter + 1;
         end
     end
 
     // Shift register to capture MISO data, synchronized to the main clock
     always @(posedge clk) begin
-        if (in_WORKING && ESclk_posedge) begin
+        if (in_WORKING && ESclk_negedge) begin
             rx_buff <= {rx_buff[14:0], MISO}; // Shift in new bit on the rising edge of ESclk
         end
     end

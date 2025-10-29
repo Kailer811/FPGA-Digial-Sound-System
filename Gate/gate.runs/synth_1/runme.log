@@ -14,61 +14,64 @@ Starting synth_design
 Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
 INFO: Launching helper process for spawning children vivado processes
-INFO: Helper process launched with PID 12536 
+INFO: Helper process launched with PID 32108 
 ---------------------------------------------------------------------------------
-Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 355.988 ; gain = 99.176
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 356.023 ; gain = 99.582
 ---------------------------------------------------------------------------------
 INFO: [Synth 8-6157] synthesizing module 'Top' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/Top.v:3]
 	Parameter DATA_WIDTH bound to: 12 - type: integer 
 	Parameter FXP_WIDTH bound to: 24 - type: integer 
 	Parameter ADC_MIDPOINT bound to: 12'b100000000000 
 	Parameter ALPHA_ATTACK_FXP bound to: 24'b000000000000000100000000 
+INFO: [Synth 8-6157] synthesizing module 'envelope_detector' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:1]
+	Parameter DATA_WIDTH bound to: 12 - type: integer 
+	Parameter FXP_WIDTH bound to: 24 - type: integer 
+	Parameter FXP_FRAC_BITS bound to: 12 - type: integer 
+	Parameter ADC_MIDPOINT bound to: 12'b100000000000 
+INFO: [Synth 8-6155] done synthesizing module 'envelope_detector' (1#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:1]
+INFO: [Synth 8-6157] synthesizing module 'ControlLogic' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:3]
+	Parameter HIGH bound to: 12'b001001011000 
+	Parameter MEDIUM bound to: 12'b000100101100 
+	Parameter LOW bound to: 12'b000010010110 
+	Parameter MIN bound to: 12'b000001001011 
+	Parameter SLOW_REL bound to: 24'b111111111111100110110000 
+	Parameter MED_REL bound to: 24'b111111111111001011110001 
+	Parameter FAST_REL bound to: 24'b111111111011110001110010 
+	Parameter ZERO_REL bound to: 24'b000000000000000000000000 
+INFO: [Synth 8-226] default block is never used [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:31]
+INFO: [Synth 8-6155] done synthesizing module 'ControlLogic' (2#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:3]
+INFO: [Synth 8-6157] synthesizing module 'AudioGate_Core' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v:55]
+	Parameter GATE_CLOSED bound to: 1'b0 
+	Parameter GATE_OPEN bound to: 1'b1 
+	Parameter SILENCE bound to: 12'b100000000000 
+	Parameter COUNT_THRESH bound to: 8'b01100100 
+INFO: [Synth 8-226] default block is never used [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v:90]
+INFO: [Synth 8-6155] done synthesizing module 'AudioGate_Core' (3#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v:55]
 INFO: [Synth 8-6157] synthesizing module 'mic3' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:1]
 	Parameter IDLE bound to: 2'b00 
 	Parameter PRE bound to: 2'b01 
 	Parameter WORKING bound to: 2'b11 
 	Parameter POST bound to: 2'b10 
 INFO: [Synth 8-226] default block is never used [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:41]
-INFO: [Synth 8-6155] done synthesizing module 'mic3' (1#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:1]
-INFO: [Synth 8-6157] synthesizing module 'envelope_detector' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:1]
-	Parameter DATA_WIDTH bound to: 12 - type: integer 
-	Parameter FXP_WIDTH bound to: 24 - type: integer 
-	Parameter FXP_FRAC_BITS bound to: 12 - type: integer 
-	Parameter ADC_MIDPOINT bound to: 12'b100000000000 
-INFO: [Synth 8-6155] done synthesizing module 'envelope_detector' (2#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:1]
-INFO: [Synth 8-6157] synthesizing module 'ControlLogic' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:3]
-	Parameter HIGH bound to: 12'b000001001001 
-	Parameter MEDIUM bound to: 12'b000000010100 
-	Parameter LOW bound to: 12'b000000000110 
-	Parameter MIN bound to: 12'b000000000010 
-	Parameter SLOW_REL bound to: 24'b111111111111100110110000 
-	Parameter MED_REL bound to: 24'b111111111111001011110001 
-	Parameter FAST_REL bound to: 24'b111111111011110001110010 
-	Parameter ZERO_REL bound to: 24'b000000000000000000000000 
-INFO: [Synth 8-226] default block is never used [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:31]
-INFO: [Synth 8-6155] done synthesizing module 'ControlLogic' (3#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v:3]
-INFO: [Synth 8-6157] synthesizing module 'AudioGate_Core' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v:2]
-	Parameter GATE_CLOSED bound to: 1'b0 
-	Parameter GATE_OPEN bound to: 1'b1 
-	Parameter SILENCE bound to: 12'b100000000000 
-INFO: [Synth 8-226] default block is never used [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v:25]
-INFO: [Synth 8-6155] done synthesizing module 'AudioGate_Core' (4#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v:2]
-INFO: [Synth 8-6157] synthesizing module 'clkDiv25en' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:240]
-INFO: [Synth 8-6155] done synthesizing module 'clkDiv25en' (5#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:240]
+INFO: [Synth 8-6155] done synthesizing module 'mic3' (4#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:1]
+INFO: [Synth 8-6157] synthesizing module 'amp2' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/amp2.v:1]
 INFO: [Synth 8-6157] synthesizing module 'da2AutoUpdate' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:169]
-INFO: [Synth 8-6155] done synthesizing module 'da2AutoUpdate' (6#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:169]
+INFO: [Synth 8-6155] done synthesizing module 'da2AutoUpdate' (5#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:169]
 INFO: [Synth 8-6157] synthesizing module 'da2' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:1]
 WARNING: [Synth 8-5788] Register SDATAbuff_reg in module da2 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:24]
-INFO: [Synth 8-6155] done synthesizing module 'da2' (7#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:1]
-INFO: [Synth 8-6155] done synthesizing module 'Top' (8#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/Top.v:3]
-WARNING: [Synth 8-3331] design da2AutoUpdate has unconnected port clk
+INFO: [Synth 8-6155] done synthesizing module 'da2' (6#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:1]
+INFO: [Synth 8-6157] synthesizing module 'clkDiv25en' [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:240]
+INFO: [Synth 8-6155] done synthesizing module 'clkDiv25en' (7#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v:240]
+INFO: [Synth 8-6155] done synthesizing module 'amp2' (8#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/amp2.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'Top' (9#1) [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/Top.v:3]
 WARNING: [Synth 8-3331] design clkDiv25en has unconnected port rst
+WARNING: [Synth 8-3331] design da2AutoUpdate has unconnected port clk
 WARNING: [Synth 8-3331] design ControlLogic has unconnected port clk
 WARNING: [Synth 8-3331] design ControlLogic has unconnected port sw[7]
 WARNING: [Synth 8-3331] design ControlLogic has unconnected port sw[6]
 WARNING: [Synth 8-3331] design ControlLogic has unconnected port sw[5]
 ---------------------------------------------------------------------------------
-Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 411.160 ; gain = 154.348
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 410.848 ; gain = 154.406
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -81,10 +84,10 @@ Report Check Netlist:
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 411.160 ; gain = 154.348
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 410.848 ; gain = 154.406
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 411.160 ; gain = 154.348
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 410.848 ; gain = 154.406
 ---------------------------------------------------------------------------------
 INFO: [Device 21-403] Loading part xc7a35tcpg236-1
 INFO: [Project 1-570] Preparing netlist for logic optimization
@@ -100,36 +103,38 @@ Completed Processing XDC Constraints
 INFO: [Project 1-111] Unisim Transformation Summary:
 No Unisim elements were transformed.
 
-Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 744.902 ; gain = 0.000
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 746.195 ; gain = 0.000
 ---------------------------------------------------------------------------------
-Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 744.902 ; gain = 488.090
+Finished Constraint Validation : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 746.195 ; gain = 489.754
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Loading Part and Timing Information
 ---------------------------------------------------------------------------------
 Loading part: xc7a35tcpg236-1
 ---------------------------------------------------------------------------------
-Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 744.902 ; gain = 488.090
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 746.195 ; gain = 489.754
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Applying 'set_property' XDC Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 744.902 ; gain = 488.090
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 746.195 ; gain = 489.754
 ---------------------------------------------------------------------------------
-WARNING: [Synth 8-3936] Found unconnected internal register 'rx_buff_reg' and it is trimmed from '16' to '15' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:70]
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 2 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element term2_p2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element envelope_q_p1_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:36]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element  was removed. 
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+INFO: [Synth 8-5546] ROM "GATE_STATE" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "stable_count" won't be mapped to RAM because it is too sparse
+WARNING: [Synth 8-3936] Found unconnected internal register 'rx_buff_reg' and it is trimmed from '16' to '15' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:72]
 INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'mic3'
 INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
-INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 2 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element term2_p2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element envelope_q_p1_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:39]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element  was removed. 
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
 ---------------------------------------------------------------------------------
-Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 744.902 ; gain = 488.090
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:09 . Memory (MB): peak = 746.195 ; gain = 489.754
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -144,17 +149,18 @@ Detailed RTL Component Info :
 +---Adders : 
 	   2 Input     48 Bit       Adders := 2     
 	   2 Input     12 Bit       Adders := 2     
+	   2 Input      8 Bit       Adders := 1     
 	   2 Input      4 Bit       Adders := 2     
 	   2 Input      3 Bit       Adders := 1     
 +---Registers : 
-	               48 Bit    Registers := 2     
+	               48 Bit    Registers := 3     
 	               25 Bit    Registers := 1     
 	               24 Bit    Registers := 3     
 	               18 Bit    Registers := 1     
 	               16 Bit    Registers := 1     
 	               15 Bit    Registers := 1     
-	               12 Bit    Registers := 2     
-	                8 Bit    Registers := 1     
+	               12 Bit    Registers := 3     
+	                8 Bit    Registers := 2     
 	                4 Bit    Registers := 2     
 	                3 Bit    Registers := 1     
 	                2 Bit    Registers := 2     
@@ -164,11 +170,11 @@ Detailed RTL Component Info :
 +---Muxes : 
 	   2 Input     24 Bit        Muxes := 1     
 	   4 Input     24 Bit        Muxes := 1     
-	   2 Input     16 Bit        Muxes := 2     
-	   2 Input     12 Bit        Muxes := 4     
-	   5 Input      7 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 3     
+	   2 Input     12 Bit        Muxes := 5     
+	   5 Input     10 Bit        Muxes := 1     
 	   5 Input      2 Bit        Muxes := 1     
-	   2 Input      1 Bit        Muxes := 6     
+	   2 Input      1 Bit        Muxes := 10    
 ---------------------------------------------------------------------------------
 Finished RTL Component Statistics 
 ---------------------------------------------------------------------------------
@@ -183,27 +189,15 @@ Detailed RTL Component Info :
 +---Registers : 
 	                3 Bit    Registers := 1     
 +---Muxes : 
-	   2 Input     12 Bit        Muxes := 1     
-Module mic3 
-Detailed RTL Component Info : 
-+---Adders : 
-	   2 Input      4 Bit       Adders := 1     
-+---Registers : 
-	               15 Bit    Registers := 1     
-	               12 Bit    Registers := 1     
-	                4 Bit    Registers := 1     
-	                2 Bit    Registers := 1     
-	                1 Bit    Registers := 2     
-+---Muxes : 
-	   5 Input      2 Bit        Muxes := 1     
-	   2 Input      1 Bit        Muxes := 1     
+	   2 Input     16 Bit        Muxes := 1     
+	   2 Input     12 Bit        Muxes := 2     
 Module envelope_detector 
 Detailed RTL Component Info : 
 +---Adders : 
 	   2 Input     48 Bit       Adders := 2     
 	   2 Input     12 Bit       Adders := 2     
 +---Registers : 
-	               48 Bit    Registers := 2     
+	               48 Bit    Registers := 3     
 	               25 Bit    Registers := 1     
 	               24 Bit    Registers := 3     
 	               18 Bit    Registers := 1     
@@ -217,18 +211,31 @@ Module ControlLogic
 Detailed RTL Component Info : 
 +---Muxes : 
 	   4 Input     24 Bit        Muxes := 1     
-	   5 Input      7 Bit        Muxes := 1     
+	   5 Input     10 Bit        Muxes := 1     
 Module AudioGate_Core 
 Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      8 Bit       Adders := 1     
 +---Registers : 
+	               12 Bit    Registers := 1     
+	                8 Bit    Registers := 1     
 	                1 Bit    Registers := 1     
 +---Muxes : 
 	   2 Input     12 Bit        Muxes := 1     
-	   2 Input      1 Bit        Muxes := 2     
-Module clkDiv25en 
+	   2 Input      1 Bit        Muxes := 6     
+Module mic3 
 Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
 +---Registers : 
+	               15 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
 	                1 Bit    Registers := 2     
++---Muxes : 
+	   5 Input      2 Bit        Muxes := 1     
+	   2 Input      1 Bit        Muxes := 1     
 Module da2AutoUpdate 
 Detailed RTL Component Info : 
 +---Registers : 
@@ -245,6 +252,10 @@ Detailed RTL Component Info :
 +---Muxes : 
 	   2 Input     16 Bit        Muxes := 2     
 	   2 Input      1 Bit        Muxes := 3     
+Module clkDiv25en 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
 ---------------------------------------------------------------------------------
 Finished RTL Hierarchical Component Statistics
 ---------------------------------------------------------------------------------
@@ -261,16 +272,19 @@ Finished Part Resource Summary
 Start Cross Boundary and Area Optimization
 ---------------------------------------------------------------------------------
 Warning: Parallel synthesis criteria is not met 
-WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-3936] Found unconnected internal register 'env_inst/term1_p2_reg' and it is trimmed from '48' to '36' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
-WARNING: [Synth 8-3936] Found unconnected internal register 'mic3_inst/rx_buff_reg' and it is trimmed from '15' to '14' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:70]
-INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 3 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
-WARNING: [Synth 8-6014] Unused sequential element env_inst/term1_p2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
-WARNING: [Synth 8-6014] Unused sequential element B was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-3936] Found unconnected internal register 'env_inst/sum_p3_reg' and it is trimmed from '48' to '36' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:53]
+WARNING: [Synth 8-3936] Found unconnected internal register 'env_inst/term1_p2_reg' and it is trimmed from '48' to '36' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:47]
+WARNING: [Synth 8-3936] Found unconnected internal register 'uut/rx_buff_reg' and it is trimmed from '15' to '14' bits. [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v:72]
+INFO: [Synth 8-5546] ROM "main_inst/stable_count" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5546] ROM "main_inst/GATE_STATE" won't be mapped to RAM because it is too sparse
+INFO: [Synth 8-5845] Not enough pipeline registers after wide multiplier. Recommended levels of pipeline registers is 3 [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:47]
+WARNING: [Synth 8-6014] Unused sequential element env_inst/term1_p2_reg was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:47]
+WARNING: [Synth 8-6014] Unused sequential element B was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
 WARNING: [Synth 8-6014] Unused sequential element B was removed. 
-WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
-WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:49]
+WARNING: [Synth 8-6014] Unused sequential element A was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
+WARNING: [Synth 8-6014] Unused sequential element  was removed.  [C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v:48]
 DSP Report: Generating DSP env_inst/term2_p20, operation Mode is: A2*B2.
 DSP Report: register B is absorbed into DSP env_inst/term2_p20.
 DSP Report: register A is absorbed into DSP env_inst/term2_p20.
@@ -289,7 +303,6 @@ DSP Report: Generating DSP env_inst/term1_p2_reg, operation Mode is: (PCIN>>17)+
 DSP Report: register env_inst/term1_p2_reg is absorbed into DSP env_inst/term1_p2_reg.
 DSP Report: operator env_inst/term1_p20 is absorbed into DSP env_inst/term1_p2_reg.
 DSP Report: operator env_inst/term1_p20 is absorbed into DSP env_inst/term1_p2_reg.
-WARNING: [Synth 8-3331] design Top has unconnected port sw[7]
 WARNING: [Synth 8-3331] design Top has unconnected port sw[6]
 INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[2]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
 INFO: [Synth 8-3886] merging instance 'env_inst/input_fxp_p1_reg[3]' (FDRE) to 'env_inst/input_fxp_p1_reg[11]'
@@ -321,11 +334,10 @@ INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[20]' (FDE)
 INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[21]' (FDE) to 'env_inst/alpha_selected_p1_reg[22]'
 INFO: [Synth 8-3886] merging instance 'env_inst/alpha_selected_p1_reg[22]' (FDE) to 'env_inst/alpha_selected_p1_reg[23]'
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\p_1_out[24] )
-INFO: [Synth 8-3886] merging instance 'dac_updater_inst/chmode_reg_reg[1]' (FDC) to 'dac_updater_inst/chmode_reg_reg[0]'
-INFO: [Synth 8-3333] propagating constant 0 across sequential element (\dac_updater_inst/chmode_reg_reg[0] )
-WARNING: [Synth 8-3332] Sequential element (mic3_inst/last_POST_reg) is unused and will be removed from module Top.
+INFO: [Synth 8-3886] merging instance 'amp/dacUpdater/chmode_reg_reg[1]' (FDC) to 'amp/dacUpdater/chmode_reg_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dacUpdater/chmode_reg_reg[0] )
 WARNING: [Synth 8-3332] Sequential element (p_1_out[24]) is unused and will be removed from module Top.
-WARNING: [Synth 8-3332] Sequential element (mic3_inst/rx_buff_reg[13]) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (uut/rx_buff_reg[13]) is unused and will be removed from module Top.
 WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[47]) is unused and will be removed from module Top.
 WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[46]) is unused and will be removed from module Top.
 WARNING: [Synth 8-3332] Sequential element (env_inst/term2_p2_reg[45]) is unused and will be removed from module Top.
@@ -423,12 +435,13 @@ WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[33]__0) is unu
 WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[32]__0) is unused and will be removed from module Top.
 WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[31]__0) is unused and will be removed from module Top.
 WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[30]__0) is unused and will be removed from module Top.
+WARNING: [Synth 8-3332] Sequential element (env_inst/term1_p2_reg[29]__0) is unused and will be removed from module Top.
 INFO: [Common 17-14] Message 'Synth 8-3332' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
 INFO: [Synth 8-3886] merging instance 'env_inst/term1_p2_reg[0]' (FDE) to 'env_inst/term1_p2_reg[1]'
-INFO: [Synth 8-3333] propagating constant 0 across sequential element (\dac_driver_inst/SDATAbuff_reg[0]_C )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dac/SDATAbuff_reg[0]_C )
 INFO: [Synth 8-3333] propagating constant 0 across sequential element (\env_inst/term1_p2_reg[1] )
 ---------------------------------------------------------------------------------
-Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 744.902 ; gain = 488.090
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 746.195 ; gain = 489.754
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start ROM, RAM, DSP and Shift Register Reporting
@@ -458,13 +471,13 @@ Report RTL Partitions:
 Start Applying XDC Timing Constraints
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 791.559 ; gain = 534.746
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 789.523 ; gain = 533.082
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Timing Optimization
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 802.133 ; gain = 545.320
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 800.145 ; gain = 543.703
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -476,7 +489,7 @@ Report RTL Partitions:
 Start Technology Mapping
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:21 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:19 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -502,7 +515,7 @@ INFO: [Synth 8-5365] Flop env_inst/alpha_selected_p1_reg[11] is being inverted a
 Finished Final Netlist Cleanup
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished IO Insertion : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished IO Insertion : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 
 Report Check Netlist: 
@@ -515,7 +528,7 @@ Report Check Netlist:
 Start Renaming Generated Instances
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Instances : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 
 Report RTL Partitions: 
@@ -527,25 +540,25 @@ Report RTL Partitions:
 Start Rebuilding User Hierarchy
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Ports
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Ports : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:16 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Handling Custom Attributes
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Handling Custom Attributes : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Renaming Generated Nets
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
-Finished Renaming Generated Nets : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------
 Start Writing Synthesis Report
@@ -562,47 +575,47 @@ Report Cell Usage:
 |      |Cell      |Count |
 +------+----------+------+
 |1     |BUFG      |     3|
-|2     |CARRY4    |    29|
+|2     |CARRY4    |    26|
 |3     |DSP48E1   |     1|
 |4     |DSP48E1_1 |     1|
 |5     |DSP48E1_2 |     1|
 |6     |DSP48E1_3 |     1|
-|7     |LUT1      |    37|
-|8     |LUT2      |    62|
-|9     |LUT3      |    56|
-|10    |LUT4      |    36|
-|11    |LUT5      |    20|
-|12    |LUT6      |    18|
+|7     |LUT1      |    38|
+|8     |LUT2      |    75|
+|9     |LUT3      |    36|
+|10    |LUT4      |    35|
+|11    |LUT5      |    68|
+|12    |LUT6      |    41|
 |13    |FDCE      |    35|
 |14    |FDPE      |    13|
-|15    |FDRE      |   112|
-|16    |FDSE      |     2|
+|15    |FDRE      |   155|
+|16    |FDSE      |     3|
 |17    |LDC       |    12|
-|18    |IBUF      |     9|
-|19    |OBUF      |     6|
+|18    |IBUF      |    10|
+|19    |OBUF      |    22|
 +------+----------+------+
 
 Report Instance Areas: 
-+------+-------------------+------------------+------+
-|      |Instance           |Module            |Cells |
-+------+-------------------+------------------+------+
-|1     |top                |                  |   454|
-|2     |  con_inst         |ControlLogic      |     9|
-|3     |  dac_clk_gen_inst |clkDiv25en        |     4|
-|4     |  dac_driver_inst  |da2               |    92|
-|5     |  dac_updater_inst |da2AutoUpdate     |    13|
-|6     |  env_inst         |envelope_detector |   161|
-|7     |  main_inst        |AudioGate_Core    |    35|
-|8     |  mic3_inst        |mic3              |    91|
-+------+-------------------+------------------+------+
++------+---------------+------------------+------+
+|      |Instance       |Module            |Cells |
++------+---------------+------------------+------+
+|1     |top            |                  |   576|
+|2     |  amp          |amp2              |   109|
+|3     |    dac        |da2               |    92|
+|4     |    dacUpdater |da2AutoUpdate     |    13|
+|5     |    sclkGEN    |clkDiv25en        |     4|
+|6     |  env_inst     |envelope_detector |   192|
+|7     |  main_inst    |AudioGate_Core    |    64|
+|8     |  uut          |mic3              |   146|
++------+---------------+------------------+------+
 ---------------------------------------------------------------------------------
-Finished Writing Synthesis Report : Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 ---------------------------------------------------------------------------------
-Synthesis finished with 0 errors, 0 critical warnings and 147 warnings.
-Synthesis Optimization Runtime : Time (s): cpu = 00:00:12 ; elapsed = 00:00:16 . Memory (MB): peak = 812.375 ; gain = 221.820
-Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:22 . Memory (MB): peak = 812.375 ; gain = 555.562
+Synthesis finished with 0 errors, 0 critical warnings and 159 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:15 . Memory (MB): peak = 812.191 ; gain = 220.402
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:20 . Memory (MB): peak = 812.191 ; gain = 555.750
 INFO: [Project 1-571] Translating synthesized netlist
-INFO: [Netlist 29-17] Analyzing 54 Unisim elements for replacement
+INFO: [Netlist 29-17] Analyzing 52 Unisim elements for replacement
 INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
 INFO: [Project 1-570] Preparing netlist for logic optimization
 INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
@@ -611,11 +624,11 @@ INFO: [Project 1-111] Unisim Transformation Summary:
   LDC => LDCE: 12 instances
 
 INFO: [Common 17-83] Releasing license: Synthesis
-73 Infos, 126 Warnings, 0 Critical Warnings and 0 Errors encountered.
+79 Infos, 126 Warnings, 0 Critical Warnings and 0 Errors encountered.
 synth_design completed successfully
-synth_design: Time (s): cpu = 00:00:19 ; elapsed = 00:00:24 . Memory (MB): peak = 812.375 ; gain = 568.621
+synth_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:22 . Memory (MB): peak = 812.191 ; gain = 568.789
 WARNING: [Constraints 18-5210] No constraint will be written out.
 INFO: [Common 17-1381] The checkpoint 'C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.runs/synth_1/Top.dcp' has been generated.
 INFO: [runtcl-4] Executing : report_utilization -file Top_utilization_synth.rpt -pb Top_utilization_synth.pb
-report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.015 . Memory (MB): peak = 812.375 ; gain = 0.000
-INFO: [Common 17-206] Exiting Vivado at Mon Oct 27 22:32:05 2025...
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.015 . Memory (MB): peak = 812.191 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Wed Oct 29 11:54:02 2025...
