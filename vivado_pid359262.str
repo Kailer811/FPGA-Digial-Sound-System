@@ -1,0 +1,101 @@
+/*
+
+Xilinx Vivado v2018.2 (64-bit) [Major: 2018, Minor: 2]
+SW Build: 2258646 on Thu Jun 14 20:02:38 MDT 2018
+IP Build: 2256618 on Thu Jun 14 22:10:49 MDT 2018
+
+Process ID: 359262
+License: Customer
+
+Current time: 	Sat Oct 25 12:30:17 MYT 2025
+Time zone: 	Malaysia Time (Asia/Kuala_Lumpur)
+
+OS: Linux
+OS Version: 6.8.0-84-generic
+OS Architecture: amd64
+Available processors (cores): 16
+
+Display: :0
+Screen size: 3072x1920
+Screen resolution (DPI): 96
+Available screens: 1
+Available disk space: 348 GB
+Default font: family=Dialog,name=Dialog,style=plain,size=12
+
+Java version: 	1.8.0_112 64-bit
+Java home: 	/opt/Xilinx/Vivado/2018.2/tps/lnx64/jre
+Java executable location: 	/opt/Xilinx/Vivado/2018.2/tps/lnx64/jre/bin/java
+Java initial memory (-Xms): 	128 MB
+Java maximum memory (-Xmx):	 2 GB
+
+
+User name: 	kailer
+User home directory: /home/kailer
+User working directory: /home/kailer/EE2026/FDP
+User country: 	US
+User language: 	en
+User locale: 	en_US
+
+RDI_BASEROOT: /opt/Xilinx/Vivado
+HDI_APPROOT: /opt/Xilinx/Vivado/2018.2
+RDI_DATADIR: /opt/Xilinx/Vivado/2018.2/data
+RDI_BINDIR: /opt/Xilinx/Vivado/2018.2/bin
+
+Vivado preferences file location: /home/kailer/.Xilinx/Vivado/2018.2/vivado.xml
+Vivado preferences directory: /home/kailer/.Xilinx/Vivado/2018.2/
+Vivado layouts directory: /home/kailer/.Xilinx/Vivado/2018.2/layouts
+PlanAhead jar file location: 	/opt/Xilinx/Vivado/2018.2/lib/classes/planAhead.jar
+Vivado log file location: 	/home/kailer/EE2026/FDP/vivado.log
+Vivado journal file location: 	/home/kailer/EE2026/FDP/vivado.jou
+Engine tmp dir: 	./.Xil/Vivado-359262-kailer-Yoga-Pro-7-14AHP9
+
+Xilinx Environment Variables
+----------------------------
+SDKMAN_DIR: /home/kailer/.sdkman
+XILINX: /opt/Xilinx/Vivado/2018.2/ids_lite/ISE
+XILINX_DSP: /opt/Xilinx/Vivado/2018.2/ids_lite/ISE
+XILINX_PLANAHEAD: /opt/Xilinx/Vivado/2018.2
+XILINX_SDK: /opt/Xilinx/SDK/2018.2
+XILINX_VIVADO: /opt/Xilinx/Vivado/2018.2
+XILINX_VIVADO_HLS: /opt/Xilinx/Vivado/2018.2
+
+
+GUI allocated memory:	209 MB
+GUI max memory:		3,052 MB
+Engine allocated memory: 983 MB
+
+Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
+
+*/
+
+// TclEventType: START_GUI
+// Tcl Message: start_gui 
+// [GUI Memory]: 88 MB (+89663kb) [00:00:05]
+// [Engine Memory]: 983 MB (+879110kb) [00:00:05]
+// HMemoryUtils.trashcanNow. Engine heap size: 983 MB. GUI used memory: 60 MB. Current time: 10/25/25 12:30:19 PM MYT
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr", 0); // q (O, ck)
+selectList(PAResourceQtoS.SyntheticaGettingStartedView_RECENT_PROJECTS, "/home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr", 0, false, false, false, false, true); // q (O, ck) - Double Click
+// bx (ck):  Open Project : addNotify
+// Opening Vivado Project: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr. Version: Vivado v2018.2 
+// TclEventType: DEBUG_PROBE_SET_CHANGE
+// TclEventType: MSGMGR_MOVEMSG
+// TclEventType: FILE_SET_NEW
+// TclEventType: RUN_COMPLETED
+// TclEventType: RUN_CURRENT
+// TclEventType: PROJECT_NEW
+// Tcl Message: open_project /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.xpr 
+// Tcl Message: Scanning sources... Finished scanning sources 
+// Tcl Message: INFO: [IP_Flow 19-234] Refreshing IP repositories INFO: [IP_Flow 19-1704] No user IP repositories specified INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2018.2/data/ip'. 
+// TclEventType: PROJECT_NEW
+// [Engine Memory]: 1,066 MB (+35582kb) [00:00:09]
+// Project name: pmod_test; location: /home/kailer/EE2026/FDP/Pmod/pmod_test; part: xc7a35tcpg236-1
+dismissDialog("Open Project"); // bx (ck)
+// TclEventType: DG_ANALYSIS_MSG_RESET
+// TclEventType: DG_GRAPH_GENERATED
+// [Engine Memory]: 1,133 MB (+14391kb) [00:00:14]
+// Tcl Message: update_compile_order -fileset sources_1 
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, debouncer_fe (btn_debouncer.v)]", 6, false); // B (D, ck)
+selectTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, debouncer_fe (btn_debouncer.v)]", 6, false); // B (D, ck)
+// HMemoryUtils.trashcanNow. Engine heap size: 1,136 MB. GUI used memory: 65 MB. Current time: 10/25/25 12:30:39 PM MYT
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, pmod_test (pmod_test.v)]", 1); // B (D, ck)
+expandTree(PAResourceEtoH.FileSetPanel_FILE_SET_PANEL_TREE, "[root, Design Sources, pmod_test (pmod_test.v), amp : amp2 (amp2.v)]", 3); // B (D, ck)

@@ -1,52 +1,60 @@
-module envelope_detector(input clk, reset, input signed [11:0] signed_mic_in, input [23:0] ATTACK, input [23:0] RELEASE, output [11:0] envelope_out );
+module envelope_detector(
+    input clk, 
+    input reset, 
+    input [11:0] mic_in, 
+    input [23:0] ATTACK, 
+    input [23:0] RELEASE, 
+    output [11:0] envelope_out 
+);
     localparam DATA_WIDTH    = 12;
     localparam FXP_WIDTH     = 24;
     localparam FXP_FRAC_BITS = 12;
+    localparam ADC_MIDPOINT  = 12'd2048;
     
-    // register to store register value
     reg [FXP_WIDTH-1:0] envelope_q = 0;
     
-    //=======================================
-    // logic implementation
-    //=======================================
-    
-    // rectify the input signal (take its input value)
     wire [DATA_WIDTH-1:0] abs_input;
+    assign abs_input = (mic_in >= ADC_MIDPOINT) ? (mic_in - ADC_MIDPOINT) : (ADC_MIDPOINT - mic_in);
     
-    // for a 2s complement number, if the msb is 1, the value would be negative
-    assign abs_input = (signed_mic_in[DATA_WIDTH-1]) ? -signed_mic_in : signed_mic_in;
+    // Pipeline registers for each stage
+    reg [FXP_WIDTH-1:0]  alpha_selected_p1;
+    reg [FXP_WIDTH-1:0]  input_fxp_p1;
+    reg [FXP_WIDTH-1:0]  envelope_q_p1;
     
-    // temp values to use within the always block
-    reg [FXP_WIDTH-1:0] alpha_selected;
-    reg [FXP_WIDTH-1:0] input_fxp;
-    reg [FXP_WIDTH-1:0] one_minus_alpha;
-    reg [FXP_WIDTH*2-1:0] term1, term2; 
-    reg [FXP_WIDTH-1:0] new_envelope;   
+    reg [FXP_WIDTH*2-1:0] term1_p2, term2_p2; 
     
+    reg [FXP_WIDTH*2-1:0] sum_p3;
+
     always @(posedge clk) begin
         if (reset) begin
             envelope_q <= 0;
+            // You can also reset the pipeline registers to 0 here if you want
         end else begin
-            // convert 12 bit absooulte input to a 24 bit fixed point format
-            input_fxp = {abs_input, {FXP_FRAC_BITS{1'b0}}};
+
+            // Does fast work and prepares inputs for the next stage.
+            input_fxp_p1 <= {abs_input, {FXP_FRAC_BITS{1'b0}}};
+            envelope_q_p1 <= envelope_q;
             
-            // select the correct alpha based on whether the signal is rising or falling
-            if (input_fxp > envelope_q) begin
-                alpha_selected = ATTACK;
+            if ({abs_input, {FXP_FRAC_BITS{1'b0}}} > envelope_q) begin
+                alpha_selected_p1 <= ATTACK;
             end else begin
-                alpha_selected = RELEASE;
+                alpha_selected_p1 <= RELEASE;
             end
             
-            one_minus_alpha = {1'b1, {(FXP_WIDTH-1){1'b0}}} - alpha_selected;
+
+            // Performs the two slow 24x24 multiplications in parallel.
+            // Each multiplier gets a full clock cycle.
+            term1_p2 <= ({1'b1, {(FXP_WIDTH-1){1'b0}}} - alpha_selected_p1) * input_fxp_p1;
+            term2_p2 <= alpha_selected_p1 * envelope_q_p1;
             
-            term1 = one_minus_alpha * input_fxp;
+
+            // Performs the single slow 48-bit addition.
+            // The adder gets its own full clock cycle.
+            sum_p3 <= term1_p2 + term2_p2;
             
-            term2 = alpha_selected * envelope_q;
-            
-            new_envelope = {term1 + term2} >> FXP_FRAC_BITS;
-            
-            envelope_q <= new_envelope;
-            
+
+            // Performs the fast shift and updates the output register.
+            envelope_q <= sum_p3 >> FXP_FRAC_BITS;
         end
     end
     

@@ -2425,3 +2425,12 @@ selectButton(RDIResource.BaseDialog_OK, "OK"); // a (ah)
 dismissDialog("Bitstream Generation Completed"); // ah (ck)
 // Elapsed time: 191 seconds
 selectTab("PlanAheadTabBaseWorkspace_JideTabbedPane", (HResource) null, "compression4.v", 6); // k (j, ck)
+// Elapsed time: 17 seconds
+selectCodeEditor("compression4.v", 664, 73); // ce (w, ck)
+// Elapsed time: 122 seconds
+selectCodeEditor("compression4.v", 559, 157); // ce (w, ck)
+// Elapsed time: 31 seconds
+selectCodeEditor("compression4.v", 610, 139); // ce (w, ck)
+// Elapsed time: 27 seconds
+selectCodeEditor("compression4.v", 678, 158); // ce (w, ck)
+selectCodeEditor("compression4.v", 341, 239); // ce (w, ck)

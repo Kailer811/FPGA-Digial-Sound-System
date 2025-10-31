@@ -1,77 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1761373232">
-  <File Type="BITSTR-BMM" Name="pmod_test_bd.bmm"/>
-  <File Type="OPT-METHODOLOGY-DRC" Name="pmod_test_methodology_drc_opted.rpt"/>
-  <File Type="INIT-TIMING" Name="pmod_test_timing_summary_init.rpt"/>
-  <File Type="ROUTE-PWR" Name="pmod_test_power_routed.rpt"/>
-  <File Type="PA-TCL" Name="pmod_test.tcl"/>
-  <File Type="OPT-TIMING" Name="pmod_test_timing_summary_opted.rpt"/>
-  <File Type="OPT-DCP" Name="pmod_test_opt.dcp"/>
-  <File Type="ROUTE-PWR-SUM" Name="pmod_test_power_summary_routed.pb"/>
-  <File Type="REPORTS-TCL" Name="pmod_test_reports.tcl"/>
-  <File Type="OPT-DRC" Name="pmod_test_drc_opted.rpt"/>
-  <File Type="OPT-HWDEF" Name="pmod_test.hwdef"/>
-  <File Type="PWROPT-DCP" Name="pmod_test_pwropt.dcp"/>
-  <File Type="PWROPT-DRC" Name="pmod_test_drc_pwropted.rpt"/>
-  <File Type="PWROPT-TIMING" Name="pmod_test_timing_summary_pwropted.rpt"/>
-  <File Type="PLACE-DCP" Name="pmod_test_placed.dcp"/>
-  <File Type="PLACE-IO" Name="pmod_test_io_placed.rpt"/>
-  <File Type="PLACE-CLK" Name="pmod_test_clock_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL" Name="pmod_test_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL-PB" Name="pmod_test_utilization_placed.pb"/>
-  <File Type="PLACE-CTRL" Name="pmod_test_control_sets_placed.rpt"/>
-  <File Type="PLACE-SIMILARITY" Name="pmod_test_incremental_reuse_placed.rpt"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="pmod_test_incremental_reuse_pre_placed.rpt"/>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1761366894">
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="BG-DRC" Name="pmod_test.drc"/>
   <File Type="BG-BGN" Name="pmod_test.bgn"/>
-  <File Type="PLACE-TIMING" Name="pmod_test_timing_summary_placed.rpt"/>
-  <File Type="POSTPLACE-PWROPT-DCP" Name="pmod_test_postplace_pwropt.dcp"/>
-  <File Type="BG-BIN" Name="pmod_test.bin"/>
-  <File Type="POSTPLACE-PWROPT-TIMING" Name="pmod_test_timing_summary_postplace_pwropted.rpt"/>
-  <File Type="PHYSOPT-DCP" Name="pmod_test_physopt.dcp"/>
-  <File Type="PHYSOPT-DRC" Name="pmod_test_drc_physopted.rpt"/>
-  <File Type="BITSTR-MSK" Name="pmod_test.msk"/>
-  <File Type="PHYSOPT-TIMING" Name="pmod_test_timing_summary_physopted.rpt"/>
-  <File Type="ROUTE-ERROR-DCP" Name="pmod_test_routed_error.dcp"/>
-  <File Type="ROUTE-DCP" Name="pmod_test_routed.dcp"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="pmod_test_routed_bb.dcp"/>
-  <File Type="ROUTE-DRC" Name="pmod_test_drc_routed.rpt"/>
-  <File Type="ROUTE-DRC-PB" Name="pmod_test_drc_routed.pb"/>
+  <File Type="BITSTR-SYSDEF" Name="pmod_test.sysdef"/>
   <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
   <File Type="BITSTR-LTX" Name="pmod_test.ltx"/>
-  <File Type="ROUTE-DRC-RPX" Name="pmod_test_drc_routed.rpx"/>
   <File Type="BITSTR-MMI" Name="pmod_test.mmi"/>
-  <File Type="ROUTE-METHODOLOGY-DRC" Name="pmod_test_methodology_drc_routed.rpt"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="pmod_test_methodology_drc_routed.rpx"/>
-  <File Type="BITSTR-SYSDEF" Name="pmod_test.sysdef"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="pmod_test_methodology_drc_routed.pb"/>
-  <File Type="ROUTE-PWR-RPX" Name="pmod_test_power_routed.rpx"/>
-  <File Type="ROUTE-STATUS" Name="pmod_test_route_status.rpt"/>
-  <File Type="ROUTE-STATUS-PB" Name="pmod_test_route_status.pb"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="pmod_test_timing_summary_routed.rpt"/>
-  <File Type="ROUTE-TIMING-PB" Name="pmod_test_timing_summary_routed.pb"/>
-  <File Type="ROUTE-TIMING-RPX" Name="pmod_test_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-SIMILARITY" Name="pmod_test_incremental_reuse_routed.rpt"/>
-  <File Type="ROUTE-CLK" Name="pmod_test_clock_utilization_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW" Name="pmod_test_bus_skew_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW-PB" Name="pmod_test_bus_skew_routed.pb"/>
-  <File Type="ROUTE-BUS-SKEW-RPX" Name="pmod_test_bus_skew_routed.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-DCP" Name="pmod_test_postroute_physopt.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="pmod_test_postroute_physopt_bb.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="pmod_test_timing_summary_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="pmod_test_timing_summary_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="pmod_test_timing_summary_postroute_physopted.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="pmod_test_bus_skew_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="pmod_test_bus_skew_postroute_physopted.pb"/>
+  <File Type="BITSTR-BMM" Name="pmod_test_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="pmod_test.nky"/>
+  <File Type="BITSTR-RBT" Name="pmod_test.rbt"/>
+  <File Type="BITSTR-MSK" Name="pmod_test.msk"/>
+  <File Type="BG-BIN" Name="pmod_test.bin"/>
   <File Type="BG-BIT" Name="pmod_test.bit"/>
   <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="pmod_test_bus_skew_postroute_physopted.rpx"/>
-  <File Type="BITSTR-RBT" Name="pmod_test.rbt"/>
-  <File Type="BITSTR-NKY" Name="pmod_test.nky"/>
-  <File Type="BG-DRC" Name="pmod_test.drc"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="pmod_test_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="pmod_test_bus_skew_postroute_physopted.rpt"/>
   <File Type="RDI-RDI" Name="pmod_test.vdi"/>
-  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="pmod_test_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="pmod_test_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="pmod_test_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="pmod_test_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="pmod_test_postroute_physopt.dcp"/>
+  <File Type="ROUTE-BUS-SKEW" Name="pmod_test_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="pmod_test_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-SIMILARITY" Name="pmod_test_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-TIMING-RPX" Name="pmod_test_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-TIMING-PB" Name="pmod_test_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="pmod_test_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="pmod_test_route_status.pb"/>
+  <File Type="ROUTE-STATUS" Name="pmod_test_route_status.rpt"/>
+  <File Type="ROUTE-PWR-RPX" Name="pmod_test_power_routed.rpx"/>
+  <File Type="ROUTE-PWR-SUM" Name="pmod_test_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="pmod_test_power_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="pmod_test_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="pmod_test_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="pmod_test_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="pmod_test_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="pmod_test_drc_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="pmod_test_drc_routed.rpt"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="pmod_test_routed_bb.dcp"/>
+  <File Type="ROUTE-DCP" Name="pmod_test_routed.dcp"/>
+  <File Type="ROUTE-ERROR-DCP" Name="pmod_test_routed_error.dcp"/>
+  <File Type="PHYSOPT-TIMING" Name="pmod_test_timing_summary_physopted.rpt"/>
+  <File Type="PHYSOPT-DRC" Name="pmod_test_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="pmod_test_physopt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="pmod_test_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="pmod_test_postplace_pwropt.dcp"/>
+  <File Type="PLACE-TIMING" Name="pmod_test_timing_summary_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="pmod_test_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="pmod_test_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-CTRL" Name="pmod_test_control_sets_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="pmod_test_utilization_placed.pb"/>
+  <File Type="PLACE-UTIL" Name="pmod_test_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="pmod_test_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="pmod_test_io_placed.rpt"/>
+  <File Type="PLACE-DCP" Name="pmod_test_placed.dcp"/>
+  <File Type="PWROPT-TIMING" Name="pmod_test_timing_summary_pwropted.rpt"/>
+  <File Type="PWROPT-DRC" Name="pmod_test_drc_pwropted.rpt"/>
+  <File Type="PWROPT-DCP" Name="pmod_test_pwropt.dcp"/>
+  <File Type="OPT-TIMING" Name="pmod_test_timing_summary_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="pmod_test.hwdef"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="pmod_test_methodology_drc_opted.rpt"/>
+  <File Type="OPT-DRC" Name="pmod_test_drc_opted.rpt"/>
+  <File Type="OPT-DCP" Name="pmod_test_opt.dcp"/>
+  <File Type="INIT-TIMING" Name="pmod_test_timing_summary_init.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="pmod_test_bus_skew_routed.rpx"/>
+  <File Type="REPORTS-TCL" Name="pmod_test_reports.tcl"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="pmod_test_bus_skew_routed.pb"/>
+  <File Type="PA-TCL" Name="pmod_test.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
     <Filter Type="Srcs"/>
-    <File Path="$PSRCDIR/sources_1/new/amp2.v">
+    <File Path="$PPRDIR/../amp2.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
@@ -99,7 +99,7 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/btn_debouncer.v">
+    <File Path="$PSRCDIR/sources_1/new/amp2.v">
       <FileInfo>
         <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>

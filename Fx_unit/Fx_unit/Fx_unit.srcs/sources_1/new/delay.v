@@ -19,20 +19,31 @@
 // 
 //////////////////////////////////////////////////////////////////////////////////
 
-module delay(
-    input clk,
-    input sample,
-    input signed [15:0] audio_in,
-    output reg signed [15:0] delay
-    );
-    reg [$clog2(DEPTH)-1:0] w = 0;
-    reg signed [15:0] ram [0:DEPTH-1];
-    always @ (posedge clk) begin
+module delay #(
+    parameter integer DEPTH = 96000   // ~2.0 s @ 48 kHz
+)(
+    input  wire              clk,
+    input  wire              sample,         // 1-cycle strobe @ fs
+    input  wire signed [15:0] audio_in,
+    output reg  signed [15:0] audio_out
+);
+    localparam AW = $clog2(DEPTH);
+
+    // Force Block RAM
+    (* ram_style = "block" *) reg signed [15:0] mem [0:DEPTH-1];
+
+    reg [AW-1:0] addr = 0;
+
+    always @(posedge clk) begin
         if (sample) begin
-            y <= ram[w];
-            ram[w] <= w;
-            w <= (w==DEPTH-1) ? 0 : w+1;
+            // READ-FIRST behavior: read old, then write new at same addr
+            audio_out <= mem[addr];          // delayed sample
+            mem[addr] <= audio_in;           // store new sample
+
+            addr <= (addr == DEPTH-1) ? {AW{1'b0}} : addr + 1'b1;
         end
-    end            
+    end
 endmodule
+
+
 

@@ -179,17 +179,17 @@ set_property PACKAGE_PIN G2 [get_ports {sclk}]
 
 ##Pmod Header JC
 ##Sch name = JC1
-#set_property PACKAGE_PIN K17 [get_ports {JC[0]}]
-	#set_property IOSTANDARD LVCMOS33 [get_ports {JC[0]}]
+set_property PACKAGE_PIN K17 [get_ports {sync_dac}]
+	set_property IOSTANDARD LVCMOS33 [get_ports {sync_dac}]
 ##Sch name = JC2
-#set_property PACKAGE_PIN M18 [get_ports {JC[1]}]
-	#set_property IOSTANDARD LVCMOS33 [get_ports {JC[1]}]
+set_property PACKAGE_PIN M18 [get_ports {sdata_dac}]
+	set_property IOSTANDARD LVCMOS33 [get_ports {sdata_dac}]
 ##Sch name = JC3
-#set_property PACKAGE_PIN N17 [get_ports {JC[2]}]
-	#set_property IOSTANDARD LVCMOS33 [get_ports {JC[2]}]
+set_property PACKAGE_PIN N17 [get_ports {sdata_dac2}]
+	set_property IOSTANDARD LVCMOS33 [get_ports {sdata_dac2}]
 ##Sch name = JC4
-#set_property PACKAGE_PIN P18 [get_ports {JC[3]}]
-	#set_property IOSTANDARD LVCMOS33 [get_ports {JC[3]}]
+set_property PACKAGE_PIN P18 [get_ports {sclk_dac}]
+	set_property IOSTANDARD LVCMOS33 [get_ports {sclk_dac}]
 ##Sch name = JC7
 #set_property PACKAGE_PIN L17 [get_ports {JC[4]}]
 	#set_property IOSTANDARD LVCMOS33 [get_ports {JC[4]}]

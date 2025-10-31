@@ -7,11 +7,11 @@ module ControlLogic(
     output reg [11:0] close_threshold,
     output reg [23:0] release_time
     );
-    // Integer Value = 2047 * 10^(dBFS / 20) this formula calculates the 
-    localparam HIGH   = 12'd73;
-    localparam MEDIUM = 12'd20;
-    localparam LOW    = 12'd6;
-    localparam MIN    = 12'd2;
+    // Integer Value = 2047 * 10^(dBFS / 20) this formula calculates the dB
+    localparam HIGH   = 12'd600;  // -10.7 dBFS
+    localparam MEDIUM = 12'd300;  // -16.7 dBFS
+    localparam LOW    = 12'd150;  // -22.7 dBFS
+    localparam MIN    = 12'd75;   // -28.7 dBFS
     // params for release
     localparam SLOW_REL = 24'hFFF9B0;
     localparam MED_REL  = 24'hFFF2F1;
@@ -27,7 +27,7 @@ module ControlLogic(
             3'b100:  open_threshold = HIGH;
             default: open_threshold = MEDIUM;
     endcase
-        close_threshold = (open_threshold*3)/4; // gap between open and close levels
+        close_threshold = (open_threshold)/2; // gap between open and close levels
         case (sw[4:3])
             2'b00:   release_time = SLOW_REL;           
             2'b01:   release_time = MED_REL;           

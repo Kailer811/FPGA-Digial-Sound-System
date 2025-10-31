@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1761373232">
-  <File Type="PA-TCL" Name="pmod_test.tcl"/>
-  <File Type="RDS-PROPCONSTRS" Name="pmod_test_drc_synth.rpt"/>
-  <File Type="REPORTS-TCL" Name="pmod_test_reports.tcl"/>
-  <File Type="RDS-RDS" Name="pmod_test.vds"/>
-  <File Type="RDS-UTIL" Name="pmod_test_utilization_synth.rpt"/>
-  <File Type="RDS-UTIL-PB" Name="pmod_test_utilization_synth.pb"/>
-  <File Type="RDS-DCP" Name="pmod_test.dcp"/>
-  <File Type="VDS-TIMINGSUMMARY" Name="pmod_test_timing_summary_synth.rpt"/>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1761366894">
   <File Type="VDS-TIMING-PB" Name="pmod_test_timing_summary_synth.pb"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="pmod_test_timing_summary_synth.rpt"/>
+  <File Type="RDS-DCP" Name="pmod_test.dcp"/>
+  <File Type="RDS-UTIL-PB" Name="pmod_test_utilization_synth.pb"/>
+  <File Type="RDS-UTIL" Name="pmod_test_utilization_synth.rpt"/>
+  <File Type="RDS-PROPCONSTRS" Name="pmod_test_drc_synth.rpt"/>
+  <File Type="RDS-RDS" Name="pmod_test.vds"/>
+  <File Type="REPORTS-TCL" Name="pmod_test_reports.tcl"/>
+  <File Type="PA-TCL" Name="pmod_test.tcl"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
     <Filter Type="Srcs"/>
-    <File Path="$PSRCDIR/sources_1/new/amp2.v">
+    <File Path="$PPRDIR/../amp2.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
@@ -39,7 +39,7 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/btn_debouncer.v">
+    <File Path="$PSRCDIR/sources_1/new/amp2.v">
       <FileInfo>
         <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>

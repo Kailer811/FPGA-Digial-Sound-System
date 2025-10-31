@@ -2,59 +2,22 @@
 # Vivado v2018.2 (64-bit)
 # SW Build 2258646 on Thu Jun 14 20:02:38 MDT 2018
 # IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
-# Start of session at: Fri Oct 24 16:34:42 2025
-# Process ID: 137749
+# Start of session at: Mon Oct 27 13:38:12 2025
+# Process ID: 1487908
 # Current directory: /home/kailer/EE2026/FDP
 # Command line: vivado
 # Log file: /home/kailer/EE2026/FDP/vivado.log
 # Journal file: /home/kailer/EE2026/FDP/vivado.jou
 #-----------------------------------------------------------
 start_gui
-create_project pmod_test /home/kailer/EE2026/FDP/Pmod/pmod_test -part xc7a35tcpg236-1
+open_project /home/kailer/EE2026/FDP/Gate/gate.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/ethan/Downloads/FDP_Grp5/Gate' since last save.
+Scanning sources...
+Finished scanning sources
+WARNING: [filemgmt 56-2] IPUserFilesDir: Could not find the directory '/home/kailer/EE2026/FDP/Gate/gate.ip_user_files', nor could it be found using path '/home/kailer/EE2026/FDP/C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.ip_user_files'.
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/opt/Xilinx/Vivado/2018.2/data/ip'.
-add_files -fileset constrs_1 -norecurse /home/kailer/EE2026/FDP/Basys3_main_const.xdc
-add_files -norecurse {/home/kailer/EE2026/FDP/Pmod/da2.v /home/kailer/EE2026/FDP/Pmod/mic3.v}
 update_compile_order -fileset sources_1
-update_compile_order -fileset sources_1
-file mkdir /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new
-close [ open /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/pmod_test.v w ]
-add_files /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/pmod_test.v
-update_compile_order -fileset sources_1
-update_compile_order -fileset sources_1
-launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 16:44:43 2025] Launched synth_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 16:44:43 2025] Launched impl_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 16:45:42 2025] Launched synth_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 16:45:42 2025] Launched impl_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
-close [ open /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/btn_debouncer.v w ]
-add_files /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.srcs/sources_1/new/btn_debouncer.v
-update_compile_order -fileset sources_1
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 16:53:01 2025] Launched synth_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 16:53:01 2025] Launched impl_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
-update_compile_order -fileset sources_1
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 16:53:38 2025] Launched synth_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 16:53:38 2025] Launched impl_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
-reset_run synth_1
-launch_runs impl_1 -to_step write_bitstream -jobs 8
-[Fri Oct 24 17:00:46 2025] Launched synth_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/synth_1/runme.log
-[Fri Oct 24 17:00:46 2025] Launched impl_1...
-Run output will be captured here: /home/kailer/EE2026/FDP/Pmod/pmod_test/pmod_test.runs/impl_1/runme.log
 exit
-INFO: [Common 17-206] Exiting Vivado at Fri Oct 24 17:11:56 2025...
+INFO: [Common 17-206] Exiting Vivado at Mon Oct 27 13:38:34 2025...

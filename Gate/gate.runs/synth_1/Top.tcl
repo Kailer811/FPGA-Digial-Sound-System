@@ -17,6 +17,7 @@ proc create_report { reportName command } {
     send_msg_id runtcl-5 warning "$msg"
   }
 }
+set_param xicom.use_bs_reader 1
 create_project -in_memory -part xc7a35tcpg236-1
 
 set_param project.singleFileAddWarning.threshold 0
@@ -32,6 +33,7 @@ read_verilog -library xil_defaultlib {
   C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/AudioGate_Core.v
   C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/ControlLogic.v
   C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/DAC.v
+  C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/amp2.v
   C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/envelope_detector.v
   C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/mic3_pmod.v
   C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/sources_1/new/Top.v

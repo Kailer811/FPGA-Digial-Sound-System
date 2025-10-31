@@ -20,7 +20,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/kailer/Downloads/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/impl_1'
+HD_PWD='/home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -37,7 +37,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .write_bitstream.begin.rst
-EAStep vivado -log Fs_clk.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source Fs_clk.tcl -notrace
+/bin/touch .init_design.begin.rst
+EAStep vivado -log fx_top.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source fx_top.tcl -notrace
 
 
