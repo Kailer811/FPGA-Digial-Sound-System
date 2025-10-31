@@ -18,6 +18,7 @@ proc create_report { reportName command } {
   }
 }
 set_param xicom.use_bs_reader 1
+set_msg_config -id {Common 17-41} -limit 10000000
 create_project -in_memory -part xc7a35tcpg236-1
 
 set_param project.singleFileAddWarning.threshold 0
@@ -34,7 +35,9 @@ read_verilog -library xil_defaultlib {
   /home/kailer/EE2026/FDP/Pmod/amp2.v
   /home/kailer/EE2026/FDP/Pmod/da2.v
   /home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v
+  /home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay_fx.v
   /home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/gain.v
+  /home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/lowpass.v
   /home/kailer/EE2026/FDP/Pmod/mic3.v
   /home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/mix2aud.v
   /home/kailer/EE2026/FDP/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/pre-delay.v

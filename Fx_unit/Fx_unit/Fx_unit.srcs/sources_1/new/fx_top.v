@@ -26,14 +26,12 @@ module fx_top(
     input miso, //P3
     output cs, sclk, //P1, P4
     
-    input sw, btnR, fx_en, 
+    input sw, btnR, fx_en, delay_en, 
     output [15:0] led,
     
     output sync_dac, sclk_dac, sdata_dac, sdata_dac2 //P1, P4, __ , P2-3
     );      
-    wire [11:0] audio_in;
-    wire[11:0] fx_out;
-    wire [11:0] audio_out;
+    wire [11:0] audio_in, audio_out, fx_out, delay_out;
     wire new_data;
     wire read, single;
       
@@ -63,6 +61,10 @@ module fx_top(
     
     mic3 mic(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio_in, new_data);
     Fx_unit unit(clk, rst, new_data, audio_in, fx_out);
-    assign audio_out = (fx_en) ? fx_out : audio_in;
+    delay_fx delay_unit (clk, new_data, audio_in, delay_out);
+    assign audio_out = 
+        (delay_en) ? delay_out : 
+         (fx_en) ? fx_out : 
+        audio_in;
     amp2 amp(clk, rst, audio_out, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
 endmodule
