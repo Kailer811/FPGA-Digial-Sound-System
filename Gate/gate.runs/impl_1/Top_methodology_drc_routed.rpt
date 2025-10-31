@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 -----------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Wed Oct 29 11:54:50 2025
+| Date         : Fri Oct 31 16:56:52 2025
 | Host         : Ethan running 64-bit major release  (build 9200)
 | Command      : report_methodology -file Top_methodology_drc_routed.rpt -pb Top_methodology_drc_routed.pb -rpx Top_methodology_drc_routed.rpx
 | Design       : Top
@@ -23,12 +23,13 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max violations: <unlimited>
-             Violations found: 111
+             Violations found: 114
 +-----------+----------+-------------------------------+------------+
 | Rule      | Severity | Description                   | Violations |
 +-----------+----------+-------------------------------+------------+
 | LUTAR-1   | Warning  | LUT drives async reset alert  | 24         |
-| SYNTH-10  | Warning  | Wide multiplier               | 1          |
+| SYNTH-10  | Warning  | Wide multiplier               | 3          |
+| SYNTH-11  | Warning  | DSP output not registered     | 1          |
 | TIMING-17 | Warning  | Non-clocked sequential cell   | 45         |
 | TIMING-18 | Warning  | Missing input or output delay | 29         |
 | TIMING-20 | Warning  | Non-clocked latch             | 12         |
@@ -38,127 +39,142 @@ Table of Contents
 -----------------
 LUTAR-1#1 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[0]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[0]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[0]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[0]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#2 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[10]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[10]_C/CLR, amp/dac/SDATAbuff_reg[10]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[0]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[0]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#3 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[11]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[11]_C/CLR, amp/dac/SDATAbuff_reg[11]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[10]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[10]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#4 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[1]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[1]_C/CLR, amp/dac/SDATAbuff_reg[1]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[10]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[10]_C/CLR, amp/dac/SDATAbuff_reg[10]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#5 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[2]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[2]_C/CLR, amp/dac/SDATAbuff_reg[2]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[11]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[11]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#6 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[3]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[3]_C/CLR, amp/dac/SDATAbuff_reg[3]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[11]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[11]_C/CLR, amp/dac/SDATAbuff_reg[11]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#7 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[4]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[4]_C/CLR, amp/dac/SDATAbuff_reg[4]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[1]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[1]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#8 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[5]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[5]_C/CLR, amp/dac/SDATAbuff_reg[5]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[1]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[1]_C/CLR, amp/dac/SDATAbuff_reg[1]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#9 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[6]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[6]_C/CLR, amp/dac/SDATAbuff_reg[6]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[2]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[2]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#10 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[7]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[7]_C/CLR, amp/dac/SDATAbuff_reg[7]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[2]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[2]_C/CLR, amp/dac/SDATAbuff_reg[2]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#11 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[8]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[8]_C/CLR, amp/dac/SDATAbuff_reg[8]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[3]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[3]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#12 Warning
 LUT drives async reset alert  
-LUT cell amp/dac/SDATAbuff_reg[9]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[9]_C/CLR, amp/dac/SDATAbuff_reg[9]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[3]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[3]_C/CLR, amp/dac/SDATAbuff_reg[3]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#13 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[0]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[0]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[4]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[4]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#14 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[10]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[10]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[4]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[4]_C/CLR, amp/dac/SDATAbuff_reg[4]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#15 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[11]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[11]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[5]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[5]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#16 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[1]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[1]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[5]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[5]_C/CLR, amp/dac/SDATAbuff_reg[5]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#17 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[2]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[2]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[6]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[6]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#18 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[3]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[3]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[6]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[6]_C/CLR, amp/dac/SDATAbuff_reg[6]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#19 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[4]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[4]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[7]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[7]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#20 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[5]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[5]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[7]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[7]_C/CLR, amp/dac/SDATAbuff_reg[7]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#21 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[6]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[6]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[8]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[8]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#22 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[7]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[7]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[8]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[8]_C/CLR, amp/dac/SDATAbuff_reg[8]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#23 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[8]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[8]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[9]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[9]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 LUTAR-1#24 Warning
 LUT drives async reset alert  
-LUT cell main_inst/SDATAbuff_reg[9]_LDC_i_1, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[9]_P/PRE. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
+LUT cell amp/dac/SDATAbuff_reg[9]_LDC_i_2, with 2 or more inputs, drives asynchronous preset/clear pin(s) amp/dac/SDATAbuff_reg[9]_C/CLR, amp/dac/SDATAbuff_reg[9]_LDC/CLR. The LUT may glitch and trigger an unexpected reset, even if it is a properly timed path.
 Related violations: <none>
 
 SYNTH-10#1 Warning
 Wide multiplier  
 Detected multiplier at env_inst/term1_p20 of size 18x25, it is decomposed from a wide multipler into 3 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#2 Warning
+Wide multiplier  
+Detected multiplier at env_inst/term1_p2_reg of size 15x25, it is decomposed from a wide multipler into 3 DSP blocks.
+Related violations: <none>
+
+SYNTH-10#3 Warning
+Wide multiplier  
+Detected multiplier at env_inst/term1_p2_reg__1 of size 18x25, it is decomposed from a wide multipler into 3 DSP blocks.
+Related violations: <none>
+
+SYNTH-11#1 Warning
+DSP output not registered  
+DSP instance env_inst/term2_p20 is not fully pipelined on the output side. MREG/PREG are not used.
 Related violations: <none>
 
 TIMING-17#1 Warning
