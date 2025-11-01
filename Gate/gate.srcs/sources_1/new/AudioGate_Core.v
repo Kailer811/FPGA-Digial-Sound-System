@@ -12,20 +12,20 @@ module AudioGate_Core(
     //==========================
     // Parameters
     //==========================
-    localparam GATE_CLOSED = 1'b0;
-    localparam GATE_OPEN   = 1'b1;
-    localparam [11:0] SILENCE = 12'd2048;   // midpoint (silence)
+    localparam GATE_CLOSED    = 2'b00;
+    localparam GATE_OPEN      = 2'b01;
+    localparam GATE_RELEASING = 2'b10;
     
-    // 0.5 seconds at ~48 kHz sample rate
-    localparam integer CLOSE_COUNT_MAX = 17'd46875; 
+    localparam [11:0] SILENCE = 12'd2048;
+    localparam integer CLOSE_COUNT_MAX = 20'd781250; 
 
     //==========================
     // Internal registers
     //==========================
-    reg gate_state_q;
-    reg [15:0] below_count;
+    reg [1:0] gate_state_q;
+    reg [19:0] release_counter;
 
-    assign isOpen = (gate_state_q == GATE_OPEN);
+    assign isOpen = (gate_state_q == GATE_OPEN) || (gate_state_q == GATE_RELEASING);
 
     //==========================
     // Main process
@@ -33,40 +33,52 @@ module AudioGate_Core(
     always @(posedge clk or posedge reset) begin
         if (reset) begin
             gate_state_q <= GATE_CLOSED;
-            below_count  <= 16'd0;
-            audio_output <= SILENCE;
+            release_counter <= 0;
         end 
         else if (sample_tick) begin
             case (gate_state_q)
-                //--------------------------------------------
-                // Gate closed: open immediately if loud enough
-                //--------------------------------------------
                 GATE_CLOSED: begin
                     if (envelope_in >= open_threshold) begin
                         gate_state_q <= GATE_OPEN;
-                        below_count  <= 0;
                     end
                 end
 
-                //--------------------------------------------
-                // Gate open: close if quiet for long enough
-                //--------------------------------------------
                 GATE_OPEN: begin
-                    if (envelope_in < close_threshold) begin
-                        if (below_count >= CLOSE_COUNT_MAX) begin
-                            gate_state_q <= GATE_CLOSED;
-                            below_count  <= 0;
-                        end else begin
-                            below_count <= below_count + 1;
-                        end
+                     if (envelope_in < close_threshold) begin
+                         gate_state_q <= GATE_RELEASING;
+                         release_counter <= 0; 
+                     end
+                end
+
+                GATE_RELEASING: begin
+                    if (envelope_in >= open_threshold) begin
+                        gate_state_q <= GATE_OPEN;
+                    end else if (release_counter >= CLOSE_COUNT_MAX) begin
+                        gate_state_q <= GATE_CLOSED;
                     end else begin
-                        below_count <= 0; 
+                        release_counter <= release_counter + 1; 
                     end
+                end
+
+                default: begin
+                    gate_state_q <= GATE_CLOSED;
                 end
             endcase
-
-            // Output selection
-            audio_output <= (gate_state_q == GATE_OPEN) ? mic_in : SILENCE;
+        end
+    end
+    
+    //==========================
+    // Audio Output Logic
+    //==========================
+    always @(posedge clk) begin
+        if (reset) begin
+            audio_output <= SILENCE;
+        end else begin
+            if ((gate_state_q == GATE_OPEN) || (gate_state_q == GATE_RELEASING)) begin
+                audio_output <= mic_in;
+            end else begin
+                audio_output <= SILENCE;
+            end
         end
     end
 endmodule
