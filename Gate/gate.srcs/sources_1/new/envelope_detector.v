@@ -1,9 +1,6 @@
-//
-// MODULE: envelope_detector
-//
 module envelope_detector(
     input clk, 
-    reset, 
+    input reset, 
     input [11:0] mic_in, 
     input [23:0] ATTACK, 
     input [23:0] RELEASE, 
@@ -13,54 +10,81 @@ module envelope_detector(
     localparam FXP_WIDTH     = 24;
     localparam FXP_FRAC_BITS = 12;
     localparam ADC_MIDPOINT  = 12'd2048;
+    localparam [FXP_WIDTH-1:0] ONE_FXP = 24'h001000;
     
-    // register to store register value
+    // Noise floor threshold (suppress values below ~-52dB)
+    localparam NOISE_FLOOR = 12'd5;
+    
     reg [FXP_WIDTH-1:0] envelope_q = 0;
     
-    //=======================================
-    // logic implementation
-    //=======================================
+    //==========================================================
+    // 1. Safe rectification with CLAMPING to avoid overflow near ADC max/min
+    //==========================================================
+    wire [12:0] abs_raw_ext = (mic_in >= ADC_MIDPOINT) ? 
+                              (mic_in - ADC_MIDPOINT) : 
+                              (ADC_MIDPOINT - mic_in);
+    // Clamp to prevent 12-bit overflow
+    wire [11:0] abs_input_raw = (abs_raw_ext > 12'd2047) ? 12'd2047 : abs_raw_ext[11:0];
     
-    // rectify the input signal (take its absolute value relative to the midpoint)
-    wire [DATA_WIDTH-1:0] abs_input;
+    // Apply noise floor suppression
+    wire [11:0] abs_input = (abs_input_raw < NOISE_FLOOR) ? 12'd0 : abs_input_raw;
     
-    // CHANGED: Logic to handle unsigned offset-binary format
-    // The magnitude is the distance from the silent midpoint (2048)
-    assign abs_input = (mic_in >= ADC_MIDPOINT) ? (mic_in - ADC_MIDPOINT) : (ADC_MIDPOINT - mic_in);
+    //==========================================================
+    // 2. Convert to fixed point
+    //==========================================================
+    wire [FXP_WIDTH-1:0] input_fxp;
+    assign input_fxp = {abs_input, {FXP_FRAC_BITS{1'b0}}};
     
-    // temp values to use within the always block
-    reg [FXP_WIDTH-1:0] alpha_selected;
-    reg [FXP_WIDTH-1:0] input_fxp;
-    reg [FXP_WIDTH-1:0] one_minus_alpha;
-    reg [FXP_WIDTH*2-1:0] term1, term2; 
-    reg [FXP_WIDTH-1:0] new_envelope;   
+    //==========================================================
+    // 3. Select alpha based on envelope rise/fall
+    //==========================================================
+    wire [FXP_WIDTH-1:0] alpha_selected;
+    assign alpha_selected = (input_fxp > envelope_q) ? ATTACK : RELEASE;
+    
+    //==========================================================
+    // 4. Pipeline stages for stable fixed-point EMA
+    //==========================================================
+    reg [FXP_WIDTH-1:0] alpha_p1;
+    reg [FXP_WIDTH-1:0] input_fxp_p1;
+    reg [FXP_WIDTH-1:0] envelope_q_p1;
+    
+    reg [FXP_WIDTH*2-1:0] term1_p2, term2_p2; 
+    reg [FXP_WIDTH*2-1:0] sum_p3;
     
     always @(posedge clk) begin
         if (reset) begin
             envelope_q <= 0;
+            alpha_p1 <= 0;
+            input_fxp_p1 <= 0;
+            envelope_q_p1 <= 0;
+            term1_p2 <= 0;
+            term2_p2 <= 0;
+            sum_p3 <= 0;
         end else begin
-            // convert 12 bit absolute input to a 24 bit fixed point format
-            input_fxp = {abs_input, {FXP_FRAC_BITS{1'b0}}};
+            // Stage 1: latch input and alpha
+            alpha_p1 <= alpha_selected;
+            input_fxp_p1 <= input_fxp;
+            envelope_q_p1 <= envelope_q;
             
-            // select the correct alpha based on whether the signal is rising or falling
-            if (input_fxp > envelope_q) begin
-                alpha_selected = ATTACK;
-            end else begin
-                alpha_selected = RELEASE;
-            end
+            // Stage 2: multiply
+            term1_p2 <= (ONE_FXP - alpha_p1) * input_fxp_p1;
+            term2_p2 <= alpha_p1 * envelope_q_p1;
             
-            one_minus_alpha = {1'b1, {(FXP_WIDTH-1){1'b0}}} - alpha_selected;
+            // Stage 3: sum
+            sum_p3 <= term1_p2 + term2_p2;
             
-            term1 = one_minus_alpha * input_fxp;
-            
-            term2 = alpha_selected * envelope_q;
-            
-            new_envelope = {term1 + term2} >> FXP_FRAC_BITS;
-            
-            envelope_q <= new_envelope;
-            
+            // Stage 4: update envelope (clamped)
+            envelope_q <= (sum_p3 >> FXP_FRAC_BITS);
         end
     end
     
-    assign envelope_out = envelope_q[FXP_WIDTH-1:FXP_FRAC_BITS];
+    //==========================================================
+    // 5. Safe clamping and noise suppression for output
+    //==========================================================
+    wire [11:0] envelope_raw = envelope_q[FXP_WIDTH-1:FXP_FRAC_BITS];
+    // Clamp to 12-bit range to avoid top-end wraparound
+    wire [11:0] envelope_clamped = (envelope_raw > 12'd2047) ? 12'd2047 : envelope_raw;
+    
+    assign envelope_out = (envelope_clamped < NOISE_FLOOR) ? 12'd0 : envelope_clamped;
+    
 endmodule

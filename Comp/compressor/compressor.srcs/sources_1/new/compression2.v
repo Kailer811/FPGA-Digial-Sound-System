@@ -1,35 +1,63 @@
-module compression2(
-  input  clk,
-  input  rst,
-  input  sample_valid,
-  input  [11:0] audio,
-  output [11:0] out
+`timescale 1ns / 1ps
+//////////////////////////////////////////////////////////////////////////////////
+// Company: 
+// Engineer: 
+// 
+// Create Date: 10/27/2025 12:06:46 AM
+// Design Name: 
+// Module Name: compression3
+// Project Name: 
+// Target Devices: 
+// Tool Versions: 
+// Description: 
+// 
+// Dependencies: 
+// 
+// Revision:
+// Revision 0.01 - File Created
+// Additional Comments:
+// 
+//////////////////////////////////////////////////////////////////////////////////
+
+
+
+module compression2 (
+    input  wire clk,
+    input  wire rst,
+    input  wire sample_valid,
+    input  wire [11:0] audio,   // 12-bit unsigned audio input
+    output wire [11:0] out      // 12-bit unsigned compressed output
 );
-  localparam signed [13:0] MID   = 14'd2048;
-  localparam [13:0]        THRES = 14'd50; 
+    
+    wire [11:0] THRES = 12'd2100;
+    wire [11:0] THRES2 = THRES + 12'd400; 
+    wire [11:0] THRES3 = THRES2 + 12'd800;  // compression threshold
+        
 
-  wire signed [13:0] x14 = $signed({2'b00, audio}) - $signed(MID);
-  wire [13:0] mag14 = x14[13] ? (~x14 + 14'd1) : x14;
+    reg [11:0] comp_audio;
+    reg [11:0] excess;
+    reg [11:0] comp_excess;
 
-  reg signed [13:0] comp_audio;
-
-  always @(posedge clk or posedge rst) begin
-    if (rst)
-      comp_audio <= 14'd0;
-    else if (sample_valid) begin
-      if (mag14 > THRES)
-        comp_audio <= x14 >>> 3;  
-      else
-        comp_audio <= x14;  
+    always @(posedge clk or posedge rst) begin
+        if (rst)
+            comp_audio <= 12'd0;
+        else begin
+            if (audio > THRES3) 
+                begin
+                    comp_audio <= audio >> 3;
+                end
+            else if (audio > THRES2)
+                begin
+                    comp_audio <= audio >> 2;
+                end
+            else if (audio > THRES) 
+                begin
+                    comp_audio <= audio >> 1;
+                end
+            else begin
+                    comp_audio <= audio;
+                end
+        end
     end
-  end
-
-  // Back to unsigned and clip
-  wire signed [13:0] out_signed = comp_audio + $signed(MID);
-  wire [13:0] out_clipped = 
-      (out_signed < 0) ? 14'd0 :
-      (out_signed > 14'd4095) ? 14'd4095 :
-      out_signed;
-
-  assign out = out_clipped[11:0];
+    assign out = comp_audio;
 endmodule

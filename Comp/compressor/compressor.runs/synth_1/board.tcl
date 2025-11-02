@@ -31,7 +31,7 @@ set_property ip_output_repo c:/Users/russe/School/FDP_Grp5/Comp/compressor/compr
 set_property ip_cache_permissions {read write} [current_project]
 read_verilog -library xil_defaultlib {
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/amp2.v
-  C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/compression2.v
+  C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/compression4.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/mic3.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/board.v
