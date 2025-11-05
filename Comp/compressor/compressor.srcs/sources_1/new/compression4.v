@@ -22,6 +22,7 @@
 
 
 module compression4 (
+    input wire sw2,
     input  wire sw, 
     input  wire clk,
     input  wire rst,
@@ -47,19 +48,19 @@ module compression4 (
             if (audio > THRES3) 
                 begin
                     excess <= audio - THRES;
-                    comp_excess <= excess >> 6;
+                    comp_excess <= excess >>  5;
                     comp_target <= comp_excess + THRES;
                 end
             else if (audio > THRES2)
                 begin
                     excess <= audio - THRES;
-                    comp_excess <= excess >> 4;
+                    comp_excess <= excess >> 3;
                     comp_target <= comp_excess + THRES;
                 end
             else if (audio > THRES) 
                 begin
                     excess <= audio - THRES;
-                    comp_excess <= excess >> 3;
+                    comp_excess <= excess >> 2;
                     comp_target <= comp_excess + THRES;
                 end
             else begin

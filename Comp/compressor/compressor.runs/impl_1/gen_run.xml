@@ -1,76 +1,97 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1761892380">
-  <File Type="BITSTR-BMM" Name="board_bd.bmm"/>
-  <File Type="OPT-METHODOLOGY-DRC" Name="board_methodology_drc_opted.rpt"/>
-  <File Type="INIT-TIMING" Name="board_timing_summary_init.rpt"/>
-  <File Type="ROUTE-PWR" Name="board_power_routed.rpt"/>
-  <File Type="PA-TCL" Name="board.tcl"/>
-  <File Type="OPT-TIMING" Name="board_timing_summary_opted.rpt"/>
-  <File Type="OPT-DCP" Name="board_opt.dcp"/>
-  <File Type="ROUTE-PWR-SUM" Name="board_power_summary_routed.pb"/>
-  <File Type="REPORTS-TCL" Name="board_reports.tcl"/>
-  <File Type="OPT-DRC" Name="board_drc_opted.rpt"/>
-  <File Type="OPT-HWDEF" Name="board.hwdef"/>
-  <File Type="PWROPT-DCP" Name="board_pwropt.dcp"/>
-  <File Type="PWROPT-DRC" Name="board_drc_pwropted.rpt"/>
-  <File Type="PWROPT-TIMING" Name="board_timing_summary_pwropted.rpt"/>
-  <File Type="PLACE-DCP" Name="board_placed.dcp"/>
-  <File Type="PLACE-IO" Name="board_io_placed.rpt"/>
-  <File Type="PLACE-CLK" Name="board_clock_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL" Name="board_utilization_placed.rpt"/>
-  <File Type="PLACE-UTIL-PB" Name="board_utilization_placed.pb"/>
-  <File Type="PLACE-CTRL" Name="board_control_sets_placed.rpt"/>
-  <File Type="PLACE-SIMILARITY" Name="board_incremental_reuse_placed.rpt"/>
-  <File Type="PLACE-PRE-SIMILARITY" Name="board_incremental_reuse_pre_placed.rpt"/>
-  <File Type="BG-BGN" Name="board.bgn"/>
-  <File Type="PLACE-TIMING" Name="board_timing_summary_placed.rpt"/>
-  <File Type="POSTPLACE-PWROPT-DCP" Name="board_postplace_pwropt.dcp"/>
-  <File Type="BG-BIN" Name="board.bin"/>
-  <File Type="POSTPLACE-PWROPT-TIMING" Name="board_timing_summary_postplace_pwropted.rpt"/>
-  <File Type="PHYSOPT-DCP" Name="board_physopt.dcp"/>
-  <File Type="PHYSOPT-DRC" Name="board_drc_physopted.rpt"/>
-  <File Type="BITSTR-MSK" Name="board.msk"/>
-  <File Type="PHYSOPT-TIMING" Name="board_timing_summary_physopted.rpt"/>
-  <File Type="ROUTE-ERROR-DCP" Name="board_routed_error.dcp"/>
-  <File Type="ROUTE-DCP" Name="board_routed.dcp"/>
-  <File Type="ROUTE-BLACKBOX-DCP" Name="board_routed_bb.dcp"/>
-  <File Type="ROUTE-DRC" Name="board_drc_routed.rpt"/>
-  <File Type="ROUTE-DRC-PB" Name="board_drc_routed.pb"/>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1762325698">
+  <File Type="BITSTR-BMM" Name="board2_bd.bmm"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="board2_methodology_drc_opted.rpt"/>
+  <File Type="INIT-TIMING" Name="board2_timing_summary_init.rpt"/>
+  <File Type="ROUTE-PWR" Name="board2_power_routed.rpt"/>
+  <File Type="PA-TCL" Name="board2.tcl"/>
+  <File Type="OPT-TIMING" Name="board2_timing_summary_opted.rpt"/>
+  <File Type="OPT-DCP" Name="board2_opt.dcp"/>
+  <File Type="ROUTE-PWR-SUM" Name="board2_power_summary_routed.pb"/>
+  <File Type="REPORTS-TCL" Name="board2_reports.tcl"/>
+  <File Type="OPT-DRC" Name="board2_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="board2.hwdef"/>
+  <File Type="PWROPT-DCP" Name="board2_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="board2_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="board2_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="board2_placed.dcp"/>
+  <File Type="PLACE-IO" Name="board2_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="board2_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="board2_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="board2_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="board2_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="board2_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="board2_incremental_reuse_pre_placed.rpt"/>
+  <File Type="BG-BGN" Name="board2.bgn"/>
+  <File Type="PLACE-TIMING" Name="board2_timing_summary_placed.rpt"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="board2_postplace_pwropt.dcp"/>
+  <File Type="BG-BIN" Name="board2.bin"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="board2_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="board2_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="board2_drc_physopted.rpt"/>
+  <File Type="BITSTR-MSK" Name="board2.msk"/>
+  <File Type="PHYSOPT-TIMING" Name="board2_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="board2_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="board2_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="board2_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="board2_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="board2_drc_routed.pb"/>
   <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
-  <File Type="BITSTR-LTX" Name="board.ltx"/>
-  <File Type="ROUTE-DRC-RPX" Name="board_drc_routed.rpx"/>
-  <File Type="BITSTR-MMI" Name="board.mmi"/>
-  <File Type="ROUTE-METHODOLOGY-DRC" Name="board_methodology_drc_routed.rpt"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="board_methodology_drc_routed.rpx"/>
-  <File Type="BITSTR-SYSDEF" Name="board.sysdef"/>
-  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="board_methodology_drc_routed.pb"/>
-  <File Type="ROUTE-PWR-RPX" Name="board_power_routed.rpx"/>
-  <File Type="ROUTE-STATUS" Name="board_route_status.rpt"/>
-  <File Type="ROUTE-STATUS-PB" Name="board_route_status.pb"/>
-  <File Type="ROUTE-TIMINGSUMMARY" Name="board_timing_summary_routed.rpt"/>
-  <File Type="ROUTE-TIMING-PB" Name="board_timing_summary_routed.pb"/>
-  <File Type="ROUTE-TIMING-RPX" Name="board_timing_summary_routed.rpx"/>
-  <File Type="ROUTE-SIMILARITY" Name="board_incremental_reuse_routed.rpt"/>
-  <File Type="ROUTE-CLK" Name="board_clock_utilization_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW" Name="board_bus_skew_routed.rpt"/>
-  <File Type="ROUTE-BUS-SKEW-PB" Name="board_bus_skew_routed.pb"/>
-  <File Type="ROUTE-BUS-SKEW-RPX" Name="board_bus_skew_routed.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-DCP" Name="board_postroute_physopt.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="board_postroute_physopt_bb.dcp"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="board_timing_summary_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="board_timing_summary_postroute_physopted.pb"/>
-  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="board_timing_summary_postroute_physopted.rpx"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="board_bus_skew_postroute_physopted.rpt"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="board_bus_skew_postroute_physopted.pb"/>
-  <File Type="BG-BIT" Name="board.bit"/>
-  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="board_bus_skew_postroute_physopted.rpx"/>
-  <File Type="BITSTR-RBT" Name="board.rbt"/>
-  <File Type="BITSTR-NKY" Name="board.nky"/>
-  <File Type="BG-DRC" Name="board.drc"/>
-  <File Type="RDI-RDI" Name="board.vdi"/>
+  <File Type="BITSTR-LTX" Name="board2.ltx"/>
+  <File Type="ROUTE-DRC-RPX" Name="board2_drc_routed.rpx"/>
+  <File Type="BITSTR-MMI" Name="board2.mmi"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="board2_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="board2_methodology_drc_routed.rpx"/>
+  <File Type="BITSTR-SYSDEF" Name="board2.sysdef"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="board2_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="board2_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="board2_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="board2_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="board2_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="board2_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="board2_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="board2_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="board2_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="board2_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="board2_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="board2_bus_skew_routed.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="board2_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="board2_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="board2_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="board2_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="board2_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="board2_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="board2_bus_skew_postroute_physopted.pb"/>
+  <File Type="BG-BIT" Name="board2.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="board2_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BITSTR-RBT" Name="board2.rbt"/>
+  <File Type="BITSTR-NKY" Name="board2.nky"/>
+  <File Type="BG-DRC" Name="board2.drc"/>
+  <File Type="RDI-RDI" Name="board2.vdi"/>
   <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
   <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
     <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/AudioGate_Core.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/ControlLogic.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/new/amp2.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -92,7 +113,112 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay_fx.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/envelope_detector.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Eq/equaliser.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/gain.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/gate.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Eq/high_band_fir.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Eq/low_band_fir.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/lowpass.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Eq/main.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
     <File Path="$PSRCDIR/sources_1/new/mic3.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Eq/mid_band_fir.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/mix2aud.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PPRDIR/../../Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/pre-delay.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/toggle_button.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/board2.v">
       <FileInfo>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
@@ -101,6 +227,7 @@
     </File>
     <File Path="$PSRCDIR/sources_1/new/board.v">
       <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
         <Attr Name="UsedIn" Val="implementation"/>
         <Attr Name="UsedIn" Val="simulation"/>
@@ -114,23 +241,7 @@
         <Attr Name="UsedIn" Val="simulation"/>
       </FileInfo>
     </File>
-    <File Path="$PSRCDIR/sources_1/new/compression2.v">
-      <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/sources_1/new/compressor.v">
-      <FileInfo>
-        <Attr Name="AutoDisabled" Val="1"/>
-        <Attr Name="UsedIn" Val="synthesis"/>
-        <Attr Name="UsedIn" Val="implementation"/>
-        <Attr Name="UsedIn" Val="simulation"/>
-      </FileInfo>
-    </File>
-    <File Path="$PSRCDIR/sources_1/new/board2.v">
+    <File Path="$PSRCDIR/sources_1/new/fx.v">
       <FileInfo>
         <Attr Name="AutoDisabled" Val="1"/>
         <Attr Name="UsedIn" Val="synthesis"/>
@@ -140,7 +251,7 @@
     </File>
     <Config>
       <Option Name="DesignMode" Val="RTL"/>
-      <Option Name="TopModule" Val="board"/>
+      <Option Name="TopModule" Val="board2"/>
     </Config>
   </FileSet>
   <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">

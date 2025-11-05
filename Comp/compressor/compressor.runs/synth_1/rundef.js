@@ -23,7 +23,7 @@ eval( EAInclude(ISEJScriptLib) );
 
 
 ISEStep( "vivado",
-         "-log board.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source board.tcl" );
+         "-log board2.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source board2.tcl" );
 
 
 

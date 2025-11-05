@@ -24,18 +24,67 @@ module board2(
     clk, rst,
     miso, cs, sclk,// P3, P1, P4
     
-    sw, btnR, led,
+    an, dp, seg,
+    
+    btnL, btnR, btnU, btnD, btnC,
+    
+    sw, led,
 
     sync_dac, sclk_dac, sdata_dac, sdata_dac2 //P1, P4, __ , P2-3
     );
   input clk, rst, miso;
+ 
   output cs, sclk;
+  
+  output [3:0]an; 
+  output dp;
+  output [6:0]seg;
+  
+  input btnL, btnR, btnU, btnD, btnC;
 
-  input [2:0] sw, btnR;
+  input [14:0] sw;
   output [15:0] led;
 
   output sync_dac, sclk_dac, sdata_dac, sdata_dac2; 
-
+  wire eq_but;
+  wire comp_but;
+  wire fx_but;
+  wire delay_but;
+  wire gate_but;
+  toggle_button tog_eq (
+          .clk(clk),
+          .rst(rst),
+          .btn(btnU),
+          .state(eq_but)
+      );
+  toggle_button tog_comp (
+          .clk(clk),
+          .rst(rst),
+          .btn(btnR),
+          .state(comp_but)
+            );
+            
+  toggle_button tog_gate (
+           .clk(clk),
+           .rst(rst),
+           .btn(btnD),
+           .state(gate_but)
+           );
+    toggle_button tog_fx (
+           .clk(clk),
+           .rst(rst),
+           .btn(btnL),
+           .state(fx_but)
+           );
+    toggle_button tog_delay (
+                   .clk(clk),
+                   .rst(rst),
+                   .btn(btnC),
+                   .state(delay_but)
+                     );
+  assign seg = comp_but ? 7'b0000000 : 7'b1111111;
+  assign an = comp_but ? 4'b0000 : 4'b1111;
+  
   wire [11:0] audio;
   wire new_data;
   wire read, single;
@@ -45,46 +94,52 @@ module board2(
   wire [11:0] eq_audio;
   wire [11:0] gate_audio;
   wire [11:0] fx_audio;
+  wire [11:0] delay_audio;
   wire [11:0] out_2_audio;
   wire [11:0] out_3_audio;
   wire [11:0] out_4_audio;
+  wire [11:0] out_5_audio;
 
-  assign read = single | sw[0];
+  assign read = single | sw[14];
   
   reg [2:0] spi_div;
   always @(posedge clk) spi_div <= spi_div + 3'd1;
-  wire ext_spi_clk = spi_div[2]; // 100 MHz / 8 = 12.5 MHz
+  wire ext_spi_clk = spi_div[1]; // 100 MHz / 8 = 12.5 MHz
 
   //Monitor audio from LEDs
-  assign led[0]  = (out_audio > 12'd241);
-  assign led[1]  = (out_audio > 12'd482);
-  assign led[2]  = (out_audio > 12'd723);
-  assign led[3]  = (out_audio > 12'd964);
-  assign led[4]  = (out_audio > 12'd1205);
-  assign led[5]  = (out_audio > 12'd1446);
-  assign led[6]  = (out_audio > 12'd1686);
-  assign led[7]  = (out_audio > 12'd1927);
-  assign led[8]  = (out_audio > 12'd2168);
-  assign led[9]  = (out_audio > 12'd2409);
-  assign led[10] = (out_audio > 12'd2650);
-  assign led[11] = (out_audio > 12'd2891);
-  assign led[12] = (out_audio > 12'd3132);
-  assign led[13] = (out_audio > 12'd3373);
-  assign led[14] = (out_audio > 12'd3614);
-  assign led[15] = (out_audio > 12'd3855);
+  assign led[0]  = (out_5_audio > 12'd241);
+  assign led[1]  = (out_5_audio > 12'd482);
+  assign led[2]  = (out_5_audio > 12'd723);
+  assign led[3]  = (out_5_audio > 12'd964);
+  assign led[4]  = (out_5_audio > 12'd1205);
+  assign led[5]  = (out_5_audio > 12'd1446);
+  assign led[6]  = (out_5_audio > 12'd1686);
+  assign led[7]  = (out_5_audio > 12'd1927);
+  assign led[8]  = (out_5_audio > 12'd2168);
+  assign led[9]  = (out_5_audio > 12'd2409);
+  assign led[10] = (out_5_audio > 12'd2650);
+  assign led[11] = (out_5_audio > 12'd2891);
+  assign led[12] = (out_5_audio > 12'd3132);
+  assign led[13] = (out_5_audio > 12'd3373);
+  assign led[14] = (out_5_audio > 12'd3614);
+  assign led[15] = (out_5_audio > 12'd3855);
   
   mic3 uut(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
-  equalizer eq (clk,rst,new_data,audio,eq_audio);
-  assign out_audio = sw[1]? eq_audio : audio;
   
-  compression3 comp (sw[2],clk, rst, new_data, out_audio, comp_audio);
-  assign out_2_audio = (sw[2]) ? comp_audio : out_audio;
+  audio_equalizer_top eq (clk,rst,sw[14:0],new_data,audio,eq_audio);
+  assign out_audio = (eq_but) ? eq_audio : audio;
   
-  gate gt (clk,rst ,new_data,out_2_audio,gate_audio);
-  assign out_3_audio = (sw[3]) ? gate_audio : out_2_audio;
+  compression4 comp (sw [5], sw[6],clk, rst, new_data, out_audio, comp_audio);
+  assign out_2_audio = (comp_but) ? comp_audio : out_audio;
   
-  fx fx (clk, rst ,new_data, out_3_audio, fx_audio);
-  assign out_4_audio = (sw[4] ? fx_audio : out_3_audio);
+  gate gt (clk, rst ,new_data, sw[14:0] ,out_2_audio ,gate_audio);
+  assign out_3_audio = (gate_but) ? gate_audio : out_2_audio;
   
-  amp2 amp(clk, rst, out_3_audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
+  Fx_unit fx (clk, rst ,new_data, out_3_audio, fx_audio);
+  assign out_4_audio = (fx_but ? fx_audio : out_3_audio);
+  
+  delay_fx (clk,new_data, out_4_audio, delay_audio);
+  assign out_5_audio = (delay_but ? delay_audio : out_4_audio);
+  
+  amp2 amp(clk, rst, out_5_audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
 endmodule
