@@ -65,16 +65,15 @@ start_step init_design
 set ACTIVE_STEP init_design
 set rc [catch {
   create_msg_db init_design.pb
-  set_param xicom.use_bs_reader 1
   create_project -in_memory -part xc7a35tcpg236-1
   set_property design_mode GateLvl [current_fileset]
   set_param project.singleFileAddWarning.threshold 0
-  set_property webtalk.parent_dir C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.cache/wt [current_project]
-  set_property parent.project_path C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.xpr [current_project]
-  set_property ip_output_repo C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.cache/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/russe/School/FDP_Grp5/Gate/gate.cache/wt [current_project]
+  set_property parent.project_path C:/Users/russe/School/FDP_Grp5/Gate/gate.xpr [current_project]
+  set_property ip_output_repo C:/Users/russe/School/FDP_Grp5/Gate/gate.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
-  add_files -quiet C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.runs/synth_1/Top.dcp
-  read_xdc C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.srcs/constrs_1/new/constraints.xdc
+  add_files -quiet C:/Users/russe/School/FDP_Grp5/Gate/gate.runs/synth_1/Top.dcp
+  read_xdc C:/Users/russe/School/FDP_Grp5/Gate/gate.srcs/constrs_1/new/constraints.xdc
   link_design -top Top -part xc7a35tcpg236-1
   close_msg_db -file init_design.pb
 } RESULT]

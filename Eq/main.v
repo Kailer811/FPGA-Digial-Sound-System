@@ -55,14 +55,14 @@ module audio_equalizer_top (
     // 16'hFFFF          = -1.0x gain (inverts audio)
     // We'll use approx 0.5x, 1.0x, 2.0x (clipping may occur at 2.0x)
     //==========================================================
-    assign gain_low = (sw[8:7] == 2'b01) ? 16'sh3FFF :  // 0.5x (Cut)
-                      (sw[8:7] == 2'b10) ? 16'shFFFF : // -1.0x (Invert for demo of higher value, or use 16'sh7FFF + 16'sh3FFF for boost up to max)
+    assign gain_low = (sw[1:0] == 2'b01) ? 16'sh3FFF :  // 0.5x (Cut)
+                      (sw[1:0] == 2'b10) ? 16'shFFFF : // -1.0x (Invert for demo of higher value, or use 16'sh7FFF + 16'sh3FFF for boost up to max)
                                            16'sh7FFF;  // 1.0x (Unity)
-    assign gain_mid = (sw[10:9] == 2'b01) ? 16'sh3FFF :  // 0.5x (Cut)
-                      (sw[10:9] == 2'b10) ? 16'shFFFF : // -1.0x
+    assign gain_mid = (sw[3:2] == 2'b01) ? 16'sh3FFF :  // 0.5x (Cut)
+                      (sw[3:2] == 2'b10) ? 16'shFFFF : // -1.0x
                                            16'sh7FFF;  // 1.0x (Unity)
-    assign gain_high = (sw[12:11] == 2'b01) ? 16'sh3FFF : // 0.5x (Cut)
-                       (sw[12:11] == 2'b10) ? 16'shFFFF : // -1.0x
+    assign gain_high = (sw[5:4] == 2'b01) ? 16'sh3FFF : // 0.5x (Cut)
+                       (sw[5:4] == 2'b10) ? 16'shFFFF : // -1.0x
                                             16'sh7FFF; // 1.0x (Unity)
 
     //==========================================================
@@ -109,7 +109,7 @@ module audio_equalizer_top (
     );
     
     wire signed [15:0] eq_out_bypass;
-    assign eq_out_bypass = (sw[13]) ? audio_in : eq_out;
+    assign eq_out_bypass = eq_out;
 
     // Master Mute using sw[0]
     assign final_audio_output = eq_out_bypass;

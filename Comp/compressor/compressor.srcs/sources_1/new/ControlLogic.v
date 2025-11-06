@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module ControlLogic(
-    input [7:0] sw,
+    input [14:0] sw,
     output reg [11:0] open_threshold,
     output reg [11:0] close_threshold,
     output reg [23:0] release_time
@@ -26,7 +26,7 @@ module ControlLogic(
     localparam INST_REL = 24'h000400; // ~0.5ms release (near instant)
     
     always @(*) begin
-        case (sw[2:0])
+        case (sw[10:8])
             3'b000:  open_threshold = MIN;       
             3'b001:  open_threshold = VERY_LOW;  
             3'b010:  open_threshold = LOW;       
@@ -40,7 +40,7 @@ module ControlLogic(
         close_threshold = open_threshold*95/100; // 95% of open_threshold
         
         // SW[4:3] controls release time
-        case (sw[4:3])
+        case (sw[12:11])
             2'b00:   release_time = SLOW_REL;            
             2'b01:   release_time = MED_REL;            
             2'b10:   release_time = FAST_REL;            

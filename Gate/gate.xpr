@@ -3,7 +3,7 @@
 <!--                                                         -->
 <!-- Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.   -->
 
-<Project Version="7" Minor="38" Path="C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.xpr">
+<Project Version="7" Minor="38" Path="C:/Users/russe/School/FDP_Grp5/Gate/gate.xpr">
   <DefaultLaunch Dir="$PRUNDIR"/>
   <Configuration>
     <Option Name="Id" Val="9c6457745614465481ffcfe7df5a4e45"/>

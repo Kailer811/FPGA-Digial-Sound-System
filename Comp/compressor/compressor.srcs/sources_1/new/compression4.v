@@ -30,8 +30,8 @@ module compression4 (
     input  wire [11:0] audio,   
     output wire [11:0] out     
 );
-    
-    wire [11:0] THRES = (sw) ? 12'd2100 : 12'd3000;
+    wire [5:0] Ratio = sw2 ? 1 : 3;
+    wire [11:0] THRES = (sw) ? 12'd1700 : 12'd2700;
     wire [11:0] THRES2 = THRES + 12'd400; 
     wire [11:0] THRES3 = THRES2 + 12'd800;  // compression threshold
         
@@ -48,19 +48,19 @@ module compression4 (
             if (audio > THRES3) 
                 begin
                     excess <= audio - THRES;
-                    comp_excess <= excess >>  5;
+                    comp_excess <= excess >>  Ratio + 4;
                     comp_target <= comp_excess + THRES;
                 end
             else if (audio > THRES2)
                 begin
                     excess <= audio - THRES;
-                    comp_excess <= excess >> 3;
+                    comp_excess <= excess >> Ratio + 2;
                     comp_target <= comp_excess + THRES;
                 end
             else if (audio > THRES) 
                 begin
                     excess <= audio - THRES;
-                    comp_excess <= excess >> 2;
+                    comp_excess <= excess >> Ratio + 1;
                     comp_target <= comp_excess + THRES;
                 end
             else begin

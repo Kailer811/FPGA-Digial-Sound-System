@@ -23,10 +23,10 @@
 module gate(
     input clk,
     input reset,
-    input new_sample,
-    input [15:0] sw,
-    input [11:0] raw_audio_sample,
-    output [11:0] final_audio_data
+    input wire new_sample,
+    input [14:0] sw,
+    input wire [11:0] raw_audio_data,
+    output wire [11:0] final_audio_data
      // DAC pin2
 
     );
@@ -37,7 +37,7 @@ module gate(
         
         // Very fast attack (instant response to loud signals)
         localparam [FXP_WIDTH-1:0] ALPHA_ATTACK_FXP = 24'h000800;
-        wire [11:0] raw_audio_data;
+        
         wire [11:0] audio_to_process; // This is now the raw audio signal
         wire [11:0] gated_audio;
         wire [11:0] processed_audio_out;
@@ -49,6 +49,7 @@ module gate(
         wire enable_gate;
         wire [11:0] final_audio_out;
         reg [15:0] led_internal;
+        
 
         //=====================
         // Signal Routing
@@ -60,11 +61,11 @@ module gate(
         //=====================
         // Control Logic
         //=====================
-        assign enable_gate = sw[7];
+        assign enable_gate = 1'b1;
         // Use the raw audio for the bypass path as well
        
-        assign processed_audio_out = audio_to_process;
-        assign final_audio_out = enable_gate ? processed_audio_out : ADC_MIDPOINT;
+        assign processed_audio_out = gated_audio;
+        assign final_audio_data = processed_audio_out;
 
     
         //====================

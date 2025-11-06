@@ -1,0 +1,30 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Wed Nov  5 15:10:58 2025
+# Process ID: 8924
+# Current directory: C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent21892 C:\Users\russe\School\FDP_Grp5\Fx_unit\Fx_unit\Fx_unit.xpr
+# Log file: C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/vivado.log
+# Journal file: C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/Fx_unit.xpr
+update_compile_order -fileset sources_1
+open_hw
+connect_hw_server
+open_hw_target
+set_property PROGRAM.FILE {C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/Fx_unit.runs/impl_1/fx_top.bit} [get_hw_devices xc7a35t_0]
+current_hw_device [get_hw_devices xc7a35t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/Fx_unit.runs/impl_1/fx_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]
+set_property PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a35t_0]
+set_property PROGRAM.FILE {C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/Fx_unit.runs/impl_1/fx_top.bit} [get_hw_devices xc7a35t_0]
+program_hw_devices [get_hw_devices xc7a35t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a35t_0] 0]

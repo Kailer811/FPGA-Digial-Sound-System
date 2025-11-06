@@ -1,0 +1,1585 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Thu Nov  6 08:03:31 2025
+# Process ID: 28704
+# Current directory: C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.runs/synth_1
+# Command line: vivado.exe -log testing.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source testing.tcl
+# Log file: C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.runs/synth_1/testing.vds
+# Journal file: C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source testing.tcl -notrace
+Command: synth_design -top testing -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: Launching helper process for spawning children vivado processes
+INFO: Helper process launched with PID 26496 
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 356.051 ; gain = 99.465
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'testing' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/testing.v:23]
+INFO: [Synth 8-6157] synthesizing module 'mic3' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/mic3.v:14]
+	Parameter IDLE bound to: 2'b00 
+	Parameter PRE bound to: 2'b01 
+	Parameter WORKING bound to: 2'b11 
+	Parameter POST bound to: 2'b10 
+INFO: [Synth 8-6155] done synthesizing module 'mic3' (1#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/mic3.v:14]
+INFO: [Synth 8-6157] synthesizing module 'audio_equalizer_top' [C:/Users/russe/School/FDP_Grp5/Eq/main.v:9]
+INFO: [Synth 8-6157] synthesizing module 'equaliser' [C:/Users/russe/School/FDP_Grp5/Eq/equaliser.v:2]
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'low_band_fir' [C:/Users/russe/School/FDP_Grp5/Eq/low_band_fir.v:6]
+	Parameter TAPS bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'low_band_fir' (2#1) [C:/Users/russe/School/FDP_Grp5/Eq/low_band_fir.v:6]
+INFO: [Synth 8-6157] synthesizing module 'mid_band_fir' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:6]
+	Parameter TAPS bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'mid_band_fir' (3#1) [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:6]
+INFO: [Synth 8-6157] synthesizing module 'high_band_fir' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:6]
+	Parameter TAPS bound to: 32 - type: integer 
+	Parameter DATA_WIDTH bound to: 16 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'high_band_fir' (4#1) [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'equaliser' (5#1) [C:/Users/russe/School/FDP_Grp5/Eq/equaliser.v:2]
+INFO: [Synth 8-6155] done synthesizing module 'audio_equalizer_top' (6#1) [C:/Users/russe/School/FDP_Grp5/Eq/main.v:9]
+INFO: [Synth 8-6157] synthesizing module 'amp2' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/amp2.v:23]
+INFO: [Synth 8-6157] synthesizing module 'da2AutoUpdate' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:191]
+INFO: [Synth 8-6155] done synthesizing module 'da2AutoUpdate' (7#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:191]
+INFO: [Synth 8-6157] synthesizing module 'da2' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:23]
+WARNING: [Synth 8-5788] Register SDATAbuff_reg in module da2 is has both Set and reset with same priority. This may cause simulation mismatches. Consider rewriting code  [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:46]
+INFO: [Synth 8-6155] done synthesizing module 'da2' (8#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:23]
+INFO: [Synth 8-6157] synthesizing module 'clkDiv25en' [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:262]
+INFO: [Synth 8-6155] done synthesizing module 'clkDiv25en' (9#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v:262]
+INFO: [Synth 8-6155] done synthesizing module 'amp2' (10#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/amp2.v:23]
+WARNING: [Synth 8-3848] Net single in module/entity testing does not have driver. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/testing.v:41]
+INFO: [Synth 8-6155] done synthesizing module 'testing' (11#1) [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/testing.v:23]
+WARNING: [Synth 8-3331] design clkDiv25en has unconnected port rst
+WARNING: [Synth 8-3331] design da2AutoUpdate has unconnected port clk
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[14]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[13]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[12]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[11]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[10]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[9]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[8]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[7]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[6]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port mic_new_data
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[14]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[13]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[12]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[11]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[10]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[9]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[8]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[7]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[6]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[5]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[4]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[3]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[2]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[1]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[0]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 411.648 ; gain = 155.062
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 411.648 ; gain = 155.062
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 411.648 ; gain = 155.062
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc]
+WARNING: [Vivado 12-584] No ports matched 'seg[0]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:82]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:82]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[0]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:83]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:83]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[1]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:84]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:84]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[1]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:85]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:85]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[2]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:86]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:86]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[2]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:87]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:87]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[3]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:88]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:88]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[3]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:89]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:89]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[4]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:90]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:90]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[4]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:91]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:91]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[5]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:92]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:92]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[5]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:93]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:93]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[6]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:94]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:94]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'seg[6]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:95]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:95]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:97]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:97]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'dp'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:98]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:98]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[0]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:100]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:100]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[0]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:101]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:101]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[1]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:102]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:102]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[1]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:103]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:103]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[2]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:104]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:104]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[2]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:105]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:105]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[3]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:106]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:106]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'an[3]'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:107]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:107]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnC'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:111]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:111]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnC'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:112]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:112]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnU'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:113]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:113]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnU'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:114]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:114]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnL'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:115]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:115]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnL'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:116]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:116]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnD'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:119]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:119]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-584] No ports matched 'btnD'. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:120]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc:120]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/constrs_1/new/cons.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/testing_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/testing_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 755.621 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 755.621 ; gain = 499.035
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 755.621 ; gain = 499.035
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:14 . Memory (MB): peak = 755.621 ; gain = 499.035
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'mic3'
+INFO: [Synth 8-5544] ROM "stopper0" won't be mapped to Block RAM because address size (4) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+INFO: [Synth 8-5544] ROM "state0" won't be mapped to Block RAM because address size (1) smaller than threshold (5)
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                               00 |                               00
+                     PRE |                               01 |                               01
+                 WORKING |                               10 |                               11
+                    POST |                               11 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'mic3'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:13 ; elapsed = 00:00:16 . Memory (MB): peak = 755.621 ; gain = 499.035
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     34 Bit       Adders := 1     
+	   2 Input     33 Bit       Adders := 1     
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input     12 Bit       Adders := 1     
+	   2 Input      4 Bit       Adders := 2     
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 97    
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 2     
+	                4 Bit    Registers := 2     
+	                3 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 8     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 4     
+	   3 Input     16 Bit        Muxes := 3     
+	   2 Input     12 Bit        Muxes := 3     
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 7     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Hierarchical Component Statistics 
+---------------------------------------------------------------------------------
+Hierarchical RTL Component report 
+Module testing 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      3 Bit       Adders := 1     
++---Registers : 
+	                3 Bit    Registers := 1     
++---Muxes : 
+	   2 Input     12 Bit        Muxes := 1     
+Module mic3 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 2     
++---Muxes : 
+	   4 Input      2 Bit        Muxes := 1     
+	   2 Input      2 Bit        Muxes := 3     
+	   2 Input      1 Bit        Muxes := 4     
+Module low_band_fir 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 32    
+Module mid_band_fir 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 32    
+Module high_band_fir 
+Detailed RTL Component Info : 
++---Registers : 
+	               16 Bit    Registers := 32    
+Module equaliser 
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input     34 Bit       Adders := 1     
+	   2 Input     33 Bit       Adders := 1     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 2     
+Module audio_equalizer_top 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input     16 Bit       Adders := 1     
+	   2 Input     12 Bit       Adders := 1     
++---Muxes : 
+	   3 Input     16 Bit        Muxes := 3     
+	   2 Input     12 Bit        Muxes := 2     
+Module da2AutoUpdate 
+Detailed RTL Component Info : 
++---Registers : 
+	               12 Bit    Registers := 1     
+	                2 Bit    Registers := 1     
+Module da2 
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input      4 Bit       Adders := 1     
++---Registers : 
+	               16 Bit    Registers := 1     
+	                4 Bit    Registers := 1     
+	                1 Bit    Registers := 4     
++---Muxes : 
+	   2 Input     16 Bit        Muxes := 2     
+	   2 Input      1 Bit        Muxes := 3     
+Module clkDiv25en 
+Detailed RTL Component Info : 
++---Registers : 
+	                1 Bit    Registers := 2     
+---------------------------------------------------------------------------------
+Finished RTL Hierarchical Component Statistics
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+Warning: Parallel synthesis criteria is not met 
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[0][15:0]' into 'u_equaliser/u_low/samples_reg[0][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[1][15:0]' into 'u_equaliser/u_low/samples_reg[1][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[2][15:0]' into 'u_equaliser/u_low/samples_reg[2][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[3][15:0]' into 'u_equaliser/u_low/samples_reg[3][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[4][15:0]' into 'u_equaliser/u_low/samples_reg[4][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[5][15:0]' into 'u_equaliser/u_low/samples_reg[5][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[6][15:0]' into 'u_equaliser/u_low/samples_reg[6][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[7][15:0]' into 'u_equaliser/u_low/samples_reg[7][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[8][15:0]' into 'u_equaliser/u_low/samples_reg[8][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[9][15:0]' into 'u_equaliser/u_low/samples_reg[9][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[10][15:0]' into 'u_equaliser/u_low/samples_reg[10][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[11][15:0]' into 'u_equaliser/u_low/samples_reg[11][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[12][15:0]' into 'u_equaliser/u_low/samples_reg[12][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[13][15:0]' into 'u_equaliser/u_low/samples_reg[13][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[14][15:0]' into 'u_equaliser/u_low/samples_reg[14][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[15][15:0]' into 'u_equaliser/u_low/samples_reg[15][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[16][15:0]' into 'u_equaliser/u_low/samples_reg[16][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[17][15:0]' into 'u_equaliser/u_low/samples_reg[17][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[18][15:0]' into 'u_equaliser/u_low/samples_reg[18][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[19][15:0]' into 'u_equaliser/u_low/samples_reg[19][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[20][15:0]' into 'u_equaliser/u_low/samples_reg[20][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[21][15:0]' into 'u_equaliser/u_low/samples_reg[21][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[22][15:0]' into 'u_equaliser/u_low/samples_reg[22][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[23][15:0]' into 'u_equaliser/u_low/samples_reg[23][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[24][15:0]' into 'u_equaliser/u_low/samples_reg[24][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[25][15:0]' into 'u_equaliser/u_low/samples_reg[25][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[26][15:0]' into 'u_equaliser/u_low/samples_reg[26][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[27][15:0]' into 'u_equaliser/u_low/samples_reg[27][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[28][15:0]' into 'u_equaliser/u_low/samples_reg[28][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[29][15:0]' into 'u_equaliser/u_low/samples_reg[29][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[30][15:0]' into 'u_equaliser/u_low/samples_reg[30][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_mid/samples_reg[31][15:0]' into 'u_equaliser/u_low/samples_reg[31][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[0][15:0]' into 'u_equaliser/u_low/samples_reg[0][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[1][15:0]' into 'u_equaliser/u_low/samples_reg[1][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[2][15:0]' into 'u_equaliser/u_low/samples_reg[2][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[3][15:0]' into 'u_equaliser/u_low/samples_reg[3][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[4][15:0]' into 'u_equaliser/u_low/samples_reg[4][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[5][15:0]' into 'u_equaliser/u_low/samples_reg[5][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[6][15:0]' into 'u_equaliser/u_low/samples_reg[6][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[7][15:0]' into 'u_equaliser/u_low/samples_reg[7][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[8][15:0]' into 'u_equaliser/u_low/samples_reg[8][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[9][15:0]' into 'u_equaliser/u_low/samples_reg[9][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[10][15:0]' into 'u_equaliser/u_low/samples_reg[10][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[11][15:0]' into 'u_equaliser/u_low/samples_reg[11][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[12][15:0]' into 'u_equaliser/u_low/samples_reg[12][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[13][15:0]' into 'u_equaliser/u_low/samples_reg[13][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[14][15:0]' into 'u_equaliser/u_low/samples_reg[14][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[15][15:0]' into 'u_equaliser/u_low/samples_reg[15][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[16][15:0]' into 'u_equaliser/u_low/samples_reg[16][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[17][15:0]' into 'u_equaliser/u_low/samples_reg[17][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[18][15:0]' into 'u_equaliser/u_low/samples_reg[18][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[19][15:0]' into 'u_equaliser/u_low/samples_reg[19][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[20][15:0]' into 'u_equaliser/u_low/samples_reg[20][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[21][15:0]' into 'u_equaliser/u_low/samples_reg[21][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[22][15:0]' into 'u_equaliser/u_low/samples_reg[22][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[23][15:0]' into 'u_equaliser/u_low/samples_reg[23][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[24][15:0]' into 'u_equaliser/u_low/samples_reg[24][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[25][15:0]' into 'u_equaliser/u_low/samples_reg[25][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[26][15:0]' into 'u_equaliser/u_low/samples_reg[26][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[27][15:0]' into 'u_equaliser/u_low/samples_reg[27][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[28][15:0]' into 'u_equaliser/u_low/samples_reg[28][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[29][15:0]' into 'u_equaliser/u_low/samples_reg[29][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[30][15:0]' into 'u_equaliser/u_low/samples_reg[30][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-4471] merging register 'u_equaliser/u_high/samples_reg[31][15:0]' into 'u_equaliser/u_low/samples_reg[31][15:0]' [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[0] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[1] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[2] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[3] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[4] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[5] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[6] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[7] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[8] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[9] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[10] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[11] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[12] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[13] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[14] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[15] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[16] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[17] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[18] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[19] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[20] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[21] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[22] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[23] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[24] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[25] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[26] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[27] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[28] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[29] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[30] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_mid/samples_reg[31] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/mid_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[0] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[1] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[2] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[3] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[4] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[5] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[6] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[7] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[8] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[9] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[10] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[11] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[12] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[13] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[14] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[15] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[16] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[17] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[18] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[19] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[20] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[21] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[22] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[23] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[24] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[25] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[26] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[27] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[28] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[29] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[30] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+WARNING: [Synth 8-6014] Unused sequential element u_equaliser/u_high/samples_reg[31] was removed.  [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: C+A*(B:0x3fe50).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out2 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x5d6).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out3 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x302).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out4 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fbba).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out5 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3f24c).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out6 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3ee66).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out7 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3f43a).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out8 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fdfe).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out9 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3ffa8).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out10 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3f37c).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out11 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3e322).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out12 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3e222).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out13 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fc4a).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out14 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x279e).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out15 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x48ee).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out16 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x48ee).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out17 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x279e).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out18 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fc4a).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out19 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3e222).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out20 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3e322).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out21 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3f37c).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out22 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3ffa8).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out23 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fdfe).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out24 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3f43a).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out25 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3ee66).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out26 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3f24c).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out27 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fbba).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out28 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x302).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out29 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x5d6).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out30 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_mid/sample_out0, operation Mode is: PCIN+A*(B:0x3fe50).
+DSP Report: operator u_equaliser/u_mid/sample_out0 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: operator u_equaliser/u_mid/sample_out31 is absorbed into DSP u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP u_equaliser/mid_gained_q30, operation Mode is: A*B.
+DSP Report: operator u_equaliser/mid_gained_q30 is absorbed into DSP u_equaliser/mid_gained_q30.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out1, operation Mode is: A*(B:0x3fa52).
+DSP Report: operator u_equaliser/u_low/sample_out1 is absorbed into DSP u_equaliser/u_low/sample_out1.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fa52).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out31 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fcba).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out2 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fc54).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out3 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fc62).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out4 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fd0a).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out5 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fe62).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out6 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x7e).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out7 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x356).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out8 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x6d2).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out9 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0xac4).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out10 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0xef2).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out11 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1312).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out12 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x16dc).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out13 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1a00).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out14 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1c40).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out15 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1d6c).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out16 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1d6c).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out17 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1c40).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out18 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1a00).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out19 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x16dc).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out20 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x1312).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out21 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0xef2).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out22 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0xac4).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out23 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x6d2).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out24 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x356).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out25 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x7e).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out26 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fe62).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out27 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fd0a).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out28 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fc62).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out29 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fc54).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out30 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_low/sample_out0, operation Mode is: PCIN+A*(B:0x3fcba).
+DSP Report: operator u_equaliser/u_low/sample_out0 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: operator u_equaliser/u_low/sample_out31 is absorbed into DSP u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP u_equaliser/low_gained_q30, operation Mode is: A*B.
+DSP Report: operator u_equaliser/low_gained_q30 is absorbed into DSP u_equaliser/low_gained_q30.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out1, operation Mode is: A*(B:0x3fdb1).
+DSP Report: operator u_equaliser/u_high/sample_out1 is absorbed into DSP u_equaliser/u_high/sample_out1.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3fdb1).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out31 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x440).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out2 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3fb9b).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out3 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0xad3).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out4 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3f370).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out5 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0xe59).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out6 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3e622).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out7 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x1588).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out8 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3e3a4).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out9 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x2844).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out10 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3e8c3).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out11 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x2dcb).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out12 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3d203).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out13 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x11f6).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out14 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x38ed5).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out15 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x650b).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out16 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x650b).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out17 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x38ed5).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out18 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x11f6).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out19 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3d203).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out20 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x2dcb).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out21 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3e8c3).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out22 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x2844).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out23 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3e3a4).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out24 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x1588).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out25 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3e622).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out26 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0xe59).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out27 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3f370).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out28 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0xad3).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out29 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x3fb9b).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out30 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/u_high/sample_out0, operation Mode is: PCIN+A*(B:0x440).
+DSP Report: operator u_equaliser/u_high/sample_out0 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: operator u_equaliser/u_high/sample_out31 is absorbed into DSP u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP u_equaliser/high_gained_q30, operation Mode is: A*B.
+DSP Report: operator u_equaliser/high_gained_q30 is absorbed into DSP u_equaliser/high_gained_q30.
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[14]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[13]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[12]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[11]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[10]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[9]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[8]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[7]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port sw[6]
+WARNING: [Synth 8-3331] design audio_equalizer_top has unconnected port mic_new_data
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[14]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[13]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[12]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[11]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[10]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[9]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[8]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[7]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[6]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[5]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[4]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[3]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[2]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[1]
+WARNING: [Synth 8-3331] design testing has unconnected port btnR[0]
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[0][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[0][1]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[0][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[0][2]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[0][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[0][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[0][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[1][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[1][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[1][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[1][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[1][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[1][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[1][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[0][3]'
+INFO: [Synth 8-3886] merging instance 'amp/dacUpdater/chmode_reg_reg[1]' (FDC) to 'amp/dacUpdater/chmode_reg_reg[0]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dacUpdater/chmode_reg_reg[0] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[2][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[2][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[2][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[2][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[2][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[2][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[0][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[3][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[3][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[0][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[3][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[2][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[3][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[3][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[3][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[3][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[3][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[3][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[5][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[3][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[4][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[4][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[4][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[4][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[5][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[5][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[5][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[5][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[7][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[5][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[6][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[6][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[6][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[6][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[7][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[7][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[7][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[7][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[9][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[7][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[8][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[8][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[8][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[8][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[9][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[9][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[9][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[9][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[11][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[9][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[10][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[10][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[10][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[10][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[11][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[11][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[11][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[11][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[13][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[11][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[12][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[12][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[12][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[12][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[13][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[13][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[13][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[13][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[15][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[13][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[14][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[14][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[14][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[14][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[15][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[15][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[15][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[15][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[17][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[15][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[16][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[16][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[16][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[16][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[17][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[17][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[17][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[17][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[19][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[17][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[18][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[18][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[18][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[18][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[19][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[19][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[19][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[19][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[21][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[19][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[20][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[20][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[20][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[20][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[21][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[21][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[21][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[21][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[23][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[21][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[22][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[22][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[22][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[22][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[23][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[23][2]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[23][3]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[23][3] )
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[25][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[25][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[23][3]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[25][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[24][0]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[25][3]'
+INFO: [Synth 8-3886] merging instance 'eq/u_equaliser/u_low/samples_reg[24][1]' (FDC) to 'eq/u_equaliser/u_low/samples_reg[25][3]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[25][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[27][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[29][3] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\eq/u_equaliser/u_low/samples_reg[31][3] )
+WARNING: [Synth 8-3332] Sequential element (eq/u_equaliser/u_low/samples_reg[31][3]) is unused and will be removed from module testing.
+WARNING: [Synth 8-3332] Sequential element (amp/dacUpdater/chmode_reg_reg[0]) is unused and will be removed from module testing.
+WARNING: [Synth 8-3332] Sequential element (uut/last_POST_reg) is unused and will be removed from module testing.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\amp/dac/SDATAbuff_reg[0]_C )
+WARNING: [Synth 8-3332] Sequential element (amp/dac/SDATAbuff_reg[0]_C) is unused and will be removed from module testing.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 755.621 ; gain = 499.035
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-3323] Resources of type DSP have been overutilized. Used = 97, Available = 90. Use report_utilization command for details.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): C+A*(B:0x3fe50).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out2 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x5d6).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out3 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x302).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out4 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fbba).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out5 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f24c).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out6 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3ee66).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out7 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f43a).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out8 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fdfe).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out9 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3ffa8).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out10 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f37c).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out11 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e322).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out12 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e222).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out13 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fc4a).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out14 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x279e).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out15 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x48ee).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out16 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x48ee).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out17 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x279e).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out18 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fc4a).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out19 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e222).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out20 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e322).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out21 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f37c).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out22 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3ffa8).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out23 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fdfe).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out24 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f43a).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out25 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3ee66).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out26 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_mid/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f24c).
+DSP Report: operator eq/u_equaliser/u_mid/sample_out0 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: operator eq/u_equaliser/u_mid/sample_out27 is absorbed into DSP eq/u_equaliser/u_mid/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out1, operation Mode is (post resource management): A*(B:0x3fa52).
+DSP Report: operator eq/u_equaliser/u_low/sample_out1 is absorbed into DSP eq/u_equaliser/u_low/sample_out1.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fa52).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out31 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fcba).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out2 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fc54).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out3 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fc62).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out4 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fd0a).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out5 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fe62).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out6 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x7e).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out7 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x356).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out8 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x6d2).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out9 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xac4).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out10 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xef2).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out11 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1312).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out12 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x16dc).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out13 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1a00).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out14 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1c40).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out15 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1d6c).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out16 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1d6c).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out17 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1c40).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out18 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1a00).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out19 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x16dc).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out20 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1312).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out21 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xef2).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out22 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xac4).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out23 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x6d2).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out24 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x356).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out25 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x7e).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out26 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fe62).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out27 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fd0a).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out28 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fc62).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out29 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fc54).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out30 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_low/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fcba).
+DSP Report: operator eq/u_equaliser/u_low/sample_out0 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: operator eq/u_equaliser/u_low/sample_out31 is absorbed into DSP eq/u_equaliser/u_low/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out1, operation Mode is (post resource management): A*(B:0x3fdb1).
+DSP Report: operator eq/u_equaliser/u_high/sample_out1 is absorbed into DSP eq/u_equaliser/u_high/sample_out1.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fdb1).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out31 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x440).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out2 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fb9b).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out3 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xad3).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out4 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f370).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out5 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xe59).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out6 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e622).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out7 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1588).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out8 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e3a4).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out9 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x2844).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out10 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e8c3).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out11 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x2dcb).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out12 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3d203).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out13 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x11f6).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out14 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x38ed5).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out15 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x650b).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out16 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x650b).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out17 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x38ed5).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out18 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x11f6).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out19 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3d203).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out20 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x2dcb).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out21 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e8c3).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out22 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x2844).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out23 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e3a4).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out24 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x1588).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out25 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3e622).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out26 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xe59).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out27 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3f370).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out28 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0xad3).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out29 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x3fb9b).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out30 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: Generating DSP eq/u_equaliser/u_high/sample_out0, operation Mode is (post resource management): PCIN+A*(B:0x440).
+DSP Report: operator eq/u_equaliser/u_high/sample_out0 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+DSP Report: operator eq/u_equaliser/u_high/sample_out31 is absorbed into DSP eq/u_equaliser/u_high/sample_out0.
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping  Report (see note below)
++--------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name   | DSP Mapping        | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|mid_band_fir  | C+A*(B:0x3fe50)    | 16     | 10     | 32     | -      | 32     | 0    | 0    | 0    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x5d6)   | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x302)   | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fbba) | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3f24c) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3ee66) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3f43a) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fdfe) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3ffa8) | 16     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3f37c) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3e322) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3e222) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fc4a) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x279e)  | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x48ee)  | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x48ee)  | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x279e)  | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fc4a) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3e222) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3e322) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3f37c) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3ffa8) | 16     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fdfe) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3f43a) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3ee66) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3f24c) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fbba) | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x302)   | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x5d6)   | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|mid_band_fir  | PCIN+A*(B:0x3fe50) | 16     | 10     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|equaliser     | A*B                | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | A*(B:0x3fa52)      | 16     | 12     | -      | -      | 28     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fa52) | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fcba) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fc54) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fc62) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fd0a) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fe62) | 16     | 10     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x7e)    | 16     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x356)   | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x6d2)   | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0xac4)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0xef2)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1312)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x16dc)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1a00)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1c40)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1d6c)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1d6c)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1c40)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1a00)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x16dc)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x1312)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0xef2)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0xac4)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x6d2)   | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x356)   | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x7e)    | 16     | 8      | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fe62) | 16     | 10     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fd0a) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fc62) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fc54) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|low_band_fir  | PCIN+A*(B:0x3fcba) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|equaliser     | A*B                | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | A*(B:0x3fdb1)      | 16     | 11     | -      | -      | 27     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3fdb1) | 16     | 11     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x440)   | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3fb9b) | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0xad3)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3f370) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0xe59)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3e622) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x1588)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3e3a4) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x2844)  | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3e8c3) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x2dcb)  | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3d203) | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x11f6)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x38ed5) | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x650b)  | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x650b)  | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x38ed5) | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x11f6)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3d203) | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x2dcb)  | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3e8c3) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x2844)  | 16     | 15     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3e3a4) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x1588)  | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3e622) | 16     | 14     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0xe59)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3f370) | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0xad3)   | 16     | 13     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x3fb9b) | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|high_band_fir | PCIN+A*(B:0x440)   | 16     | 12     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
+|equaliser     | A*B                | 16     | 16     | -      | -      | 32     | 0    | 0    | -    | -    | -     | 0    | 0    | 
++--------------+--------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:33 ; elapsed = 00:00:37 . Memory (MB): peak = 798.770 ; gain = 542.184
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:45 ; elapsed = 00:00:49 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Synth 8-5844] Detected registers with asynchronous reset at DSP/BRAM block boundary. Consider using synchronous reset for optimal packing [C:/Users/russe/School/FDP_Grp5/Eq/high_band_fir.v:58]
+INFO: [Common 17-14] Message 'Synth 8-5844' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:49 ; elapsed = 00:00:53 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:50 ; elapsed = 00:00:54 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:50 ; elapsed = 00:00:54 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+
+Report RTL Partitions: 
++-+--------------+------------+----------+
+| |RTL Partition |Replication |Instances |
++-+--------------+------------+----------+
++-+--------------+------------+----------+
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+----------+------+
+|      |Cell      |Count |
++------+----------+------+
+|1     |BUFG      |     3|
+|2     |CARRY4    |   316|
+|3     |DSP48E1   |     1|
+|4     |DSP48E1_1 |    89|
+|5     |LUT1      |   188|
+|6     |LUT2      |   588|
+|7     |LUT3      |   167|
+|8     |LUT4      |   172|
+|9     |LUT5      |   170|
+|10    |LUT6      |   167|
+|11    |FDCE      |   436|
+|12    |FDPE      |    13|
+|13    |FDRE      |    19|
+|14    |LDC       |    12|
+|15    |IBUF      |     9|
+|16    |OBUF      |    22|
++------+----------+------+
+
+Report Instance Areas: 
++------+----------------+--------------------+------+
+|      |Instance        |Module              |Cells |
++------+----------------+--------------------+------+
+|1     |top             |                    |  2372|
+|2     |  amp           |amp2                |   123|
+|3     |    dac         |da2                 |   104|
+|4     |    dacUpdater  |da2AutoUpdate       |    15|
+|5     |    sclkGEN     |clkDiv25en          |     4|
+|6     |  eq            |audio_equalizer_top |  2164|
+|7     |    u_equaliser |equaliser           |  2162|
+|8     |      u_high    |high_band_fir       |   169|
+|9     |      u_low     |low_band_fir        |   670|
+|10    |      u_mid     |mid_band_fir        |   674|
+|11    |  uut           |mic3                |    45|
++------+----------------+--------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 936.328 ; gain = 679.742
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 94 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:43 ; elapsed = 00:00:49 . Memory (MB): peak = 936.328 ; gain = 335.770
+Synthesis Optimization Complete : Time (s): cpu = 00:00:53 ; elapsed = 00:00:57 . Memory (MB): peak = 936.328 ; gain = 679.742
+INFO: [Project 1-571] Translating synthesized netlist
+INFO: [Netlist 29-17] Analyzing 427 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 12 instances were transformed.
+  LDC => LDCE: 12 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+325 Infos, 155 Warnings, 32 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:55 ; elapsed = 00:01:01 . Memory (MB): peak = 936.328 ; gain = 692.750
+WARNING: [Constraints 18-5210] No constraint will be written out.
+INFO: [Common 17-1381] The checkpoint 'C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.runs/synth_1/testing.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file testing_utilization_synth.rpt -pb testing_utilization_synth.pb
+report_utilization: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.047 . Memory (MB): peak = 936.328 ; gain = 0.000
+INFO: [Common 17-206] Exiting Vivado at Thu Nov  6 08:04:37 2025...

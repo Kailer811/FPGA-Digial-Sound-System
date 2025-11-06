@@ -77,13 +77,27 @@ module board2(
            .state(fx_but)
            );
     toggle_button tog_delay (
-                   .clk(clk),
-                   .rst(rst),
-                   .btn(btnC),
-                   .state(delay_but)
-                     );
-  assign seg = comp_but ? 7'b0000000 : 7'b1111111;
-  assign an = comp_but ? 4'b0000 : 4'b1111;
+           .clk(clk),
+           .rst(rst),
+           .btn(btnC),
+           .state(delay_but)
+             );
+  
+  assign seg = 7'b 1001111;   
+     
+  assign an[0] = eq_but ? 1'b0 : 1'b1 ;
+  
+  
+  assign an[1] = comp_but ? 1'b0 : 1'b1 ;
+  
+  
+  assign an[2] = gate_but ? 1'b0 : 1'b1 ;
+  
+ 
+  assign an[3] = fx_but ? 1'b0 : 1'b1 ;
+  assign dp = delay_but ? 1'b0: 1'b1;
+    
+  
   
   wire [11:0] audio;
   wire new_data;
@@ -104,7 +118,7 @@ module board2(
   
   reg [2:0] spi_div;
   always @(posedge clk) spi_div <= spi_div + 3'd1;
-  wire ext_spi_clk = spi_div[1]; // 100 MHz / 8 = 12.5 MHz
+  wire ext_spi_clk = spi_div[2]; // 100 MHz / 8 = 12.5 MHz
 
   //Monitor audio from LEDs
   assign led[0]  = (out_5_audio > 12'd241);
@@ -126,10 +140,10 @@ module board2(
   
   mic3 uut(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
   
-  audio_equalizer_top eq (clk,rst,sw[14:0],new_data,audio,eq_audio);
+  audio_equalizer_top eq (clk,rst,sw[14:0],audio,new_data ,eq_audio);
   assign out_audio = (eq_but) ? eq_audio : audio;
   
-  compression4 comp (sw [5], sw[6],clk, rst, new_data, out_audio, comp_audio);
+  compression4 comp (sw [6], sw[7],clk, rst, new_data, out_audio, comp_audio);
   assign out_2_audio = (comp_but) ? comp_audio : out_audio;
   
   gate gt (clk, rst ,new_data, sw[14:0] ,out_2_audio ,gate_audio);
@@ -138,7 +152,7 @@ module board2(
   Fx_unit fx (clk, rst ,new_data, out_3_audio, fx_audio);
   assign out_4_audio = (fx_but ? fx_audio : out_3_audio);
   
-  delay_fx (clk,new_data, out_4_audio, delay_audio);
+  delay_fx delay (clk,new_data, out_4_audio, delay_audio);
   assign out_5_audio = (delay_but ? delay_audio : out_4_audio);
   
   amp2 amp(clk, rst, out_5_audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);

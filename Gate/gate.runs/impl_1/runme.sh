@@ -24,7 +24,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/ethan/Downloads/FDP_Grp5/Gate/gate.runs/impl_1'
+HD_PWD='C:/Users/russe/School/FDP_Grp5/Gate/gate.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

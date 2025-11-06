@@ -1,8 +1,8 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Sat Nov  1 10:31:31 2025
-| Host         : Ethan running 64-bit major release  (build 9200)
+| Date         : Wed Nov  5 15:08:12 2025
+| Host         : Russell running 64-bit major release  (build 9200)
 | Command      : report_control_sets -verbose -file Top_control_sets_placed.rpt
 | Design       : Top
 | Device       : xc7a35t
@@ -48,11 +48,11 @@ Table of Contents
 | Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 | No           | No                    | No                     |               8 |            2 |
-| No           | No                    | Yes                    |              70 |           19 |
-| No           | Yes                   | No                     |             206 |           39 |
+| No           | No                    | Yes                    |              70 |           21 |
+| No           | Yes                   | No                     |             206 |           44 |
 | Yes          | No                    | No                     |               0 |            0 |
-| Yes          | No                    | Yes                    |              74 |           23 |
-| Yes          | Yes                   | No                     |              58 |            7 |
+| Yes          | No                    | Yes                    |              74 |           20 |
+| Yes          | Yes                   | No                     |              58 |            6 |
 +--------------+-----------------------+------------------------+-----------------+--------------+
 
 
@@ -62,52 +62,52 @@ Table of Contents
 +----------------------------------------+---------------------------------------+---------------------------------------+------------------+----------------+
 |              Clock Signal              |             Enable Signal             |            Set/Reset Signal           | Slice Load Count | Bel Load Count |
 +----------------------------------------+---------------------------------------+---------------------------------------+------------------+----------------+
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[11]_LDC_i_2_n_0 |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[1]_LDC_i_2_n_0  |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[10]_LDC_i_2_n_0 |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[1]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[11]_LDC_i_2_n_0 |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[2]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[3]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[9]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[4]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[5]_LDC_i_2_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[7]_LDC_i_2_n_0  |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[8]_LDC_i_2_n_0  |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[6]_LDC_i_2_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[3]_LDC_i_2_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[5]_LDC_i_2_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[9]_LDC_i_2_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[7]_LDC_i_2_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    |                                       | amp/dac/SDATAbuff_reg[4]_LDC_i_2_n_0  |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[5]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[5]_LDC_i_2_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[11]_LDC_i_1_n_0 |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[1]_LDC_i_1_n_0  |                1 |              2 |
+|  amp/dac/SDATAbuff_reg[7]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[7]_LDC_i_2_n_0  |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[10]_LDC_i_1_n_0 |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[0]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[1]_LDC_i_1_n_0  |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[2]_LDC_i_1_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[4]_LDC_i_1_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[9]_LDC_i_1_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[8]_LDC_i_1_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[3]_LDC_i_1_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[6]_LDC_i_1_n_0  |                1 |              2 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[7]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[11]_LDC_i_1_n_0 |                1 |              2 |
 |  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[5]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[3]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[9]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[6]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[4]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[8]_LDC_i_1_n_0  |                1 |              2 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | amp/dac/SDATAbuff_reg[7]_LDC_i_1_n_0  |                1 |              2 |
 |  clk_IBUF_BUFG                         |                                       | DAC_SYNC_OBUF_BUFG                    |                1 |              2 |
 |  amp/sclkGEN/CLK                       |                                       | amp/sclkGEN/SCLK_i_2_n_0              |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[11]_LDC_i_1_n_0 |                                       | amp/dac/SDATAbuff_reg[11]_LDC_i_2_n_0 |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[1]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[1]_LDC_i_2_n_0  |                1 |              2 |
 |  amp/dac/SDATAbuff_reg[10]_LDC_i_1_n_0 |                                       | amp/dac/SDATAbuff_reg[10]_LDC_i_2_n_0 |                1 |              2 |
 |  amp/dac/SDATAbuff_reg[0]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[0]_LDC_i_2_n_0  |                1 |              2 |
+|  amp/dac/SDATAbuff_reg[1]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[1]_LDC_i_2_n_0  |                1 |              2 |
 |  amp/dac/SDATAbuff_reg[2]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[2]_LDC_i_2_n_0  |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[4]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[4]_LDC_i_2_n_0  |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[9]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[9]_LDC_i_2_n_0  |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[8]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[8]_LDC_i_2_n_0  |                1 |              2 |
+|  amp/dac/SDATAbuff_reg[11]_LDC_i_1_n_0 |                                       | amp/dac/SDATAbuff_reg[11]_LDC_i_2_n_0 |                1 |              2 |
+|  amp/dac/SDATAbuff_reg[5]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[5]_LDC_i_2_n_0  |                1 |              2 |
 |  amp/dac/SDATAbuff_reg[3]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[3]_LDC_i_2_n_0  |                1 |              2 |
+|  amp/dac/SDATAbuff_reg[9]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[9]_LDC_i_2_n_0  |                1 |              2 |
 |  amp/dac/SDATAbuff_reg[6]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[6]_LDC_i_2_n_0  |                1 |              2 |
-|  amp/dac/SDATAbuff_reg[7]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[7]_LDC_i_2_n_0  |                1 |              2 |
-|  clk_IBUF_BUFG                         | uut/transaction_counter0              | uut/transaction_counter[3]_i_1_n_0    |                1 |              8 |
+|  amp/dac/SDATAbuff_reg[4]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[4]_LDC_i_2_n_0  |                1 |              2 |
+|  amp/dac/SDATAbuff_reg[8]_LDC_i_1_n_0  |                                       | amp/dac/SDATAbuff_reg[8]_LDC_i_2_n_0  |                1 |              2 |
+|  clk_IBUF_BUFG                         | uut/transaction_counter0              | uut/transaction_counter[3]_i_1_n_0    |                2 |              8 |
 |  clk_IBUF_BUFG                         |                                       |                                       |                2 |              8 |
 | ~DAC_SCLK_OBUF_BUFG                    |                                       | DAC_SYNC_OBUF_BUFG                    |                1 |              8 |
-|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | DAC_SYNC_OBUF_BUFG                    |                4 |             10 |
-|  DAC_SYNC_OBUF_BUFG                    |                                       | reset_IBUF                            |                2 |             24 |
-|  clk_IBUF_BUFG                         | uut/in_POST                           | reset_IBUF                            |                3 |             24 |
-|  clk_IBUF_BUFG                         | uut/rx_buff0                          | reset_IBUF                            |                3 |             26 |
+|  DAC_SCLK_OBUF_BUFG                    | amp/dac/count                         | DAC_SYNC_OBUF_BUFG                    |                1 |             10 |
+|  DAC_SYNC_OBUF_BUFG                    |                                       | reset_IBUF                            |                3 |             24 |
+|  clk_IBUF_BUFG                         | uut/in_POST                           | reset_IBUF                            |                2 |             24 |
+|  clk_IBUF_BUFG                         | uut/rx_buff0                          | reset_IBUF                            |                2 |             26 |
 |  clk_IBUF_BUFG                         | main_inst/release_counter[19]_i_1_n_0 | reset_IBUF                            |                7 |             40 |
-|  clk_IBUF_BUFG                         |                                       | reset_IBUF                            |               30 |            194 |
+|  clk_IBUF_BUFG                         |                                       | reset_IBUF                            |               36 |            194 |
 +----------------------------------------+---------------------------------------+---------------------------------------+------------------+----------------+
 
 
