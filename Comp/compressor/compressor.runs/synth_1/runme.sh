@@ -40,4 +40,4 @@ EAStep()
      fi
 }
 
-EAStep vivado -log testing.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source testing.tcl
+EAStep vivado -log board2.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source board2.tcl

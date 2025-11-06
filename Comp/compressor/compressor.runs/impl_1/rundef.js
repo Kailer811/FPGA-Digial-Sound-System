@@ -25,7 +25,7 @@ eval( EAInclude(ISEJScriptLib) );
 // pre-commands:
 ISETouchFile( "init_design", "begin" );
 ISEStep( "vivado",
-         "-log testing.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source testing.tcl -notrace" );
+         "-log board2.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source board2.tcl -notrace" );
 
 
 

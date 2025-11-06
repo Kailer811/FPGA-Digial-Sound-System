@@ -49,7 +49,7 @@ wire [11:0] out_2_audio;
 wire [11:0] out_3_audio;
 wire [11:0] out_4_audio;
 
-assign read = single | sw[0];
+assign read = single | sw[13];
 
 reg [2:0] spi_div;
 always @(posedge clk) spi_div <= spi_div + 3'd1;
@@ -76,7 +76,7 @@ assign led[15] = (out_audio > 12'd3855);
 mic3 uut(clk, rst, ext_spi_clk, sclk, cs, miso, read, audio, new_data);
 
 audio_equalizer_top eq (clk,rst,sw[14:0],audio,new_data ,eq_audio);
-assign out_audio = sw[1] ? eq_audio : audio;
+assign out_audio = sw[14] ? eq_audio : audio;
 
 
 amp2 amp(clk, rst, out_audio, sync_dac, sclk_dac, sdata_dac, sdata_dac2);
