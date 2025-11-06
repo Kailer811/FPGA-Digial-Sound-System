@@ -1,7 +1,7 @@
 Copyright 1986-2018 Xilinx, Inc. All Rights Reserved.
 ------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2018.2 (win64) Build 2258646 Thu Jun 14 20:03:12 MDT 2018
-| Date         : Thu Nov  6 11:12:29 2025
+| Date         : Thu Nov  6 22:25:14 2025
 | Host         : Russell running 64-bit major release  (build 9200)
 | Command      : report_drc -file board2_drc_routed.rpt -pb board2_drc_routed.pb -rpx board2_drc_routed.rpx
 | Design       : board2
@@ -343,62 +343,62 @@ Related violations: <none>
 
 PDRC-153#1 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[0]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[0]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[0]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[0]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[0]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[0]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#2 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[10]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[10]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[10]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[10]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[10]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[10]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#3 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[11]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[11]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[11]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[11]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[11]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[11]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#4 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[1]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[1]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[1]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[1]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[1]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[1]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#5 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[2]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[2]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[2]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[2]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[2]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[2]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#6 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[3]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[3]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[3]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[3]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[3]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[3]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#7 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[4]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[4]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[4]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[4]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[4]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[4]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#8 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[5]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[5]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[5]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[5]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[5]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[5]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#9 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[6]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[6]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[6]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[6]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[6]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[6]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#10 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[7]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[7]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[7]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[7]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[7]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[7]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#11 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[8]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[8]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[8]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[8]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[8]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[8]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#12 Warning
 Gated clock check  
-Net tog_delay/SDATAbuff_reg[9]_P is a gated clock net sourced by a combinational pin tog_delay/SDATAbuff_reg[9]_LDC_i_1/O, cell tog_delay/SDATAbuff_reg[9]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
+Net tog_fx/SDATAbuff_reg[9]_P is a gated clock net sourced by a combinational pin tog_fx/SDATAbuff_reg[9]_LDC_i_1/O, cell tog_fx/SDATAbuff_reg[9]_LDC_i_1. This is not good design practice and will likely impact performance. For SLICE registers, for example, use the CE pin to control the loading of data.
 Related violations: <none>
 
 PDRC-153#13 Warning

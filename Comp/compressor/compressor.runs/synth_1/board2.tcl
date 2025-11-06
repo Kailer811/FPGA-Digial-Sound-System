@@ -34,9 +34,11 @@ set_property ip_output_repo c:/Users/russe/School/FDP_Grp5/Comp/compressor/compr
 set_property ip_cache_permissions {read write} [current_project]
 read_verilog -library xil_defaultlib {
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/AudioGate_Core.v
+  C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/Clk_500Hz.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/ControlLogic.v
   C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/Fx_unit.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/amp2.v
+  C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/clk_count.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/compression4.v
   C:/Users/russe/School/FDP_Grp5/Comp/compressor/compressor.srcs/sources_1/new/da2.v
   C:/Users/russe/School/FDP_Grp5/Fx_unit/Fx_unit/Fx_unit.srcs/sources_1/new/delay.v

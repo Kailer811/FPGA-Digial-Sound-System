@@ -36,9 +36,9 @@ module board2(
  
   output cs, sclk;
   
-  output [3:0]an; 
-  output dp;
-  output [6:0]seg;
+  output reg [3:0] an; 
+  output reg dp;
+  output reg [6:0] seg;
   
   input btnL, btnR, btnU, btnD, btnC;
 
@@ -83,19 +83,41 @@ module board2(
            .state(delay_but)
              );
   
-  assign seg = 7'b 1001111;   
-     
-  assign an[0] = eq_but ? 1'b0 : 1'b1 ;
-  
-  
-  assign an[1] = comp_but ? 1'b0 : 1'b1 ;
-  
-  
-  assign an[2] = gate_but ? 1'b0 : 1'b1 ;
-  
  
-  assign an[3] = fx_but ? 1'b0 : 1'b1 ;
-  assign dp = delay_but ? 1'b0: 1'b1;
+  
+  wire [3:0] count;
+  clk_count cc (clk,rst,count);
+  
+  always @(*) begin
+      
+      an  = 4'b1111;
+      seg = 7'b1111111;
+      dp  = 1'b1;
+  
+      case (count)
+          0: if (eq_but) begin
+                  an  = 4'b1110;
+                  seg = 7'b0000110;  
+              end
+          1: if (comp_but) begin
+                  an  = 4'b1101;
+                  seg = 7'b1000110;
+              end
+          2: if (gate_but) begin
+                  an  = 4'b1011;
+                  seg = 7'b1000010;
+              end
+          3: if (fx_but) begin
+                  an  = 4'b0111;
+                  seg = 7'b0001110;
+              end
+          4: if (delay_but) begin
+                  an  = 4'b0111;
+                  seg = 7'b0001110;  
+                  dp  = 1'b0;
+              end
+      endcase
+  end
     
   
   
