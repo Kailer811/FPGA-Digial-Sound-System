@@ -67,6 +67,11 @@ module gate(
         assign processed_audio_out = gated_audio;
         assign final_audio_data = processed_audio_out;
 
+//        wire signed [12:0] mic_centered = {1'b0, audio_to_process} - 13'sd2048;          
+//        wire signed [12:0] mic_abs      = mic_centered[12] ? (~mic_centered + 13'sd1):  mic_centered;              
+//        wire [12:0] abs_x2              = {mic_abs, 1'b0};                               
+//        wire [11:0] env_input           = abs_x2[12] ? 12'hFFF : abs_x2[11:0];           
+
     
         //====================
         // Envelope detector instance
@@ -84,7 +89,7 @@ module gate(
         // Control logic instance
         //====================
         ControlLogic con_inst(
-            .sw  (sw),
+            .sw  (sw[14:0]),
             .open_threshold  (open_threshold_wire),
             .close_threshold (close_threshold_wire),
             .release_time    (release_time_wire)

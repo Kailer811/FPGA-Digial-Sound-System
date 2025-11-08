@@ -24,8 +24,9 @@ module envelope_detector(
                               (mic_in - ADC_MIDPOINT) : 
                               (ADC_MIDPOINT - mic_in);
     // Clamp to prevent 12-bit overflow
-    wire [11:0] abs_input_raw = (abs_raw_ext > 12'd2047) ? 12'd2047 : abs_raw_ext[11:0];
-    
+    //wire [11:0] abs_input_raw = (abs_raw_ext > 12'd2047) ? 12'd2047 : abs_raw_ext[11:0];
+    wire [13:0] abs_x2_full = {abs_raw_ext, 1'b0};                       
+    wire [11:0] abs_input_raw = (|abs_x2_full[13:12])? 12'hFFF : abs_x2_full[11:0];           
     // Apply noise floor suppression
     wire [11:0] abs_input = (abs_input_raw < NOISE_FLOOR) ? 12'd0 : abs_input_raw;
     
@@ -83,8 +84,8 @@ module envelope_detector(
     //==========================================================
     wire [11:0] envelope_raw = envelope_q[FXP_WIDTH-1:FXP_FRAC_BITS];
     // Clamp to 12-bit range to avoid top-end wraparound
-    wire [11:0] envelope_clamped = (envelope_raw > 12'd2047) ? 12'd2047 : envelope_raw;
+    // wire [11:0] envelope_clamped = (envelope_raw > 12'd2047) ? 12'd2047 : envelope_raw;
     
-    assign envelope_out = (envelope_clamped < NOISE_FLOOR) ? 12'd0 : envelope_clamped;
+    assign envelope_out = (envelope_raw < NOISE_FLOOR) ? 12'd0 : envelope_raw; 
     
 endmodule

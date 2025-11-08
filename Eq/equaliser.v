@@ -56,9 +56,9 @@ module equaliser #(
     wire signed [19:0] high_gained;
     
     // Pipeline the gain multiplication
-    reg signed [19:0] low_gained_reg;
-    reg signed [19:0] mid_gained_reg;
-    reg signed [19:0] high_gained_reg;
+    reg signed [20:0] low_gained_reg;
+    reg signed [20:0] mid_gained_reg;
+    reg signed [20:0] high_gained_reg;
     
     assign low_gained  = (low_out  * $signed({1'b0, gain_low}));
     assign mid_gained  = (mid_out  * $signed({1'b0, gain_mid}));
@@ -77,7 +77,7 @@ module equaliser #(
     end
     
     // Sum all bands with proper bit width
-    wire signed [21:0] mixed;
+    wire signed [23:0] mixed;
     assign mixed = low_gained_reg + mid_gained_reg + high_gained_reg;
     
     //==========================================================
@@ -90,9 +90,9 @@ module equaliser #(
         if (!rst_n) begin
             sample_out_reg <= 16'sd0;
         end else begin
-            if (mixed > 22'sd32767) begin
+            if (mixed > 24'sd32767) begin
                 sample_out_reg <= 16'sd32767;
-            end else if (mixed < -22'sd32768) begin
+            end else if (mixed < -24'sd32768) begin
                 sample_out_reg <= -16'sd32768;
             end else begin
                 sample_out_reg <= mixed[15:0];

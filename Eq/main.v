@@ -19,7 +19,7 @@ module audio_equalizer_top (
     input [11:0]mic_audio,
     input mic_new_data,
     output [11:0]dac_value
-    // Optional: Status LEDs for debugging  // LED indicators
+    
 );
 
     //==========================================================
@@ -59,60 +59,24 @@ module audio_equalizer_top (
     // 15 = ~2.0x (max boost, may clip)
     //==========================================================
     assign gain_low = (sw[1:0] == 2'b00) ? 4'd8 :  // Unity
-                      (sw[1:0] == 2'b01) ? 4'd4 :  // Cut (0.5x)
-                      (sw[1:0] == 2'b10) ? 4'd12 : // Boost (1.5x)
+                      
+                      (sw[1:0] == 2'b10) ? 4'd15 : // Boost (1.5x)
                                            4'd0;   // Mute
     
     assign gain_mid = (sw[3:2] == 2'b00) ? 4'd8 :  // Unity
-                      (sw[3:2] == 2'b01) ? 4'd4 :  // Cut (0.5x)
-                      (sw[3:2] == 2'b10) ? 4'd12 : // Boost (1.5x)
+                      
+                      (sw[3:2] == 2'b10) ? 4'd15 : // Boost (1.5x)
                                            4'd0;   // Mute
     
     assign gain_high = (sw[5:4] == 2'b00) ? 4'd8 :  // Unity
-                       (sw[5:4] == 2'b01) ? 4'd4 :  // Cut (0.5x)
-                       (sw[5:4] == 2'b10) ? 4'd12 : // Boost (1.5x)
+                       
+                       (sw[5:4] == 2'b10) ? 4'd15 : // Boost (1.5x)
                                             4'd0;   // Mute
 
-    //==========================================================
-    // LED status indicators (optional - for debugging)
-    //==========================================================
-//    assign led[11:0] = mic_audio;
-//    assign led[12] = mic_new_data;
-//    assign led[13] = 1'b1;  // Always on to show system is running
-//    assign led[14] = mic_new_data;
-//    assign led[15] = ~rst;
+
+  
     
-    //==========================================================
-    // Clock divider for SPI (100 MHz -> 25 MHz)
-    //==========================================================
-//    clkDiv25en u_clk_div (
-//        .clk(clk),
-//        .rst(rst),
-//        .en(1'b1),              // Always enabled
-//        .SCLK(ext_spi_clk)
-//    );
     
-    //==========================================================
-    // Pmod MIC3 interface - JA connector
-    // Continuously read from microphone
-    //==========================================================
-//    mic3 u_mic3 (
-//        .clk(clk),
-//        .rst(rst),
-//        .ext_spi_clk(ext_spi_clk),
-//        // SPI signals
-//        .SCLK(JA4),
-//        .CS(JA1),
-//        .MISO(JA3),
-//        // Data interface
-//        .read(1'b1),            // Continuous reading mode
-//        .audio(mic_audio),
-//        .new_data(mic_new_data)
-//    );
-    
-    //==========================================================
-    // Capture microphone data
-    //==========================================================
     always @(posedge clk or posedge rst) begin
         if (rst) begin
             mic_audio_reg <= 12'd2048;  // Center value
@@ -121,19 +85,12 @@ module audio_equalizer_top (
         end
     end
     
-    //==========================================================
-    // Convert 12-bit unsigned microphone data to 16-bit signed
-    // MIC3 outputs unsigned 12-bit (0-4095)
-    // Convert to signed: subtract 2048 to get range -2048 to 2047
-    // Then sign-extend to 16 bits
-    //==========================================================
+    
     wire signed [12:0] mic_signed_13bit;
     assign mic_signed_13bit = {1'b0, mic_audio_reg} - 13'sd2048;
     assign audio_in = {{3{mic_signed_13bit[12]}}, mic_signed_13bit}; // Sign extend
  
-    //==========================================================
-    // 3-Band Parametric Equalizer (Integer version)
-    //==========================================================
+   
     equaliser #(
         .DATA_WIDTH(16)
     ) u_equaliser (
@@ -146,21 +103,10 @@ module audio_equalizer_top (
         .sample_out(eq_out)
     );
     
-    // Bypass switch - when sw[15]=1, directly use mic data (no conversion)
-    //wire signed [15:0] eq_out_bypass;
-    //assign eq_out_bypass = (sw[15]) ? audio_in : eq_out;
+    
     assign final_audio_output = eq_out;
 
-    // Master Mute using sw[0]
-    //assign final_audio_output = (sw[0]) ? 16'sd0 : eq_out_bypass;
-    
-
-    //==========================================================
-    // Convert 16-bit signed back to 12-bit unsigned for DAC
-    // Two paths:
-    // 1. Direct bypass (sw[14]=1): Pass mic_audio directly to DAC
-    // 2. Normal path: Convert signed audio back to unsigned
-    //==========================================================
+ 
     wire [11:0] dac_direct_bypass;
     wire [11:0] dac_converted;
     
@@ -177,35 +123,14 @@ module audio_equalizer_top (
     assign dac_offset = clamped_audio + 17'sd2048; // Add offset for unsigned
     assign dac_converted = dac_offset[11:0];
     
-    // Select output based on sw[14] (direct hardware bypass for testing)
-    //assign dac_value = (sw[14]) ? dac_direct_bypass : dac_converted;
+   
     assign dac_value = dac_converted;
 
-    //==========================================================
-    // DAC output using corrected amp2 module
-    // The amp2 module has a bug - it passes mic_new_data to da2's update port
-    // Instead, we need to instantiate da2 and da2AutoUpdate correctly
-    //==========================================================
+    
     wire update_dac;
     wire sync_dac;
     wire sclk_dac;
     wire sclkdac_en;
     
-     //Auto-generate update signal when audio value changes
-//    da2AutoUpdate dacUpdater(
-//        .clk(clk),
-//        .rst(rst),
-//        .SYNC(sync_dac),
-//        .update(update_dac),
-//        .chmode(2'd0),
-//        .value(dac_value)
- //   );
-    
-    // DAC module - send audio data via SPI
-    
-    
-   
-    
- 
 
 endmodule

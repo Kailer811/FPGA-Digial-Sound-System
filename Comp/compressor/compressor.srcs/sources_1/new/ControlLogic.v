@@ -8,12 +8,12 @@ module ControlLogic(
     );
     
     
-    localparam VERY_HIGH = 12'd1950;  // ~-2.7 dBFS (very loud sounds only)
-    localparam HIGH      = 12'd1900;   // ~-10.7 dBFS (loud sounds)
-    localparam MEDIUM    = 12'd1850;   // ~-20.2 dBFS (moderate sounds)
-    localparam LOW       = 12'd1700;   // ~-26.2 dBFS (quiet sounds)
-    localparam VERY_LOW  = 12'd1625;    // ~-32.2 dBFS (very quiet sounds)
-    localparam MIN       = 12'd1600;    // ~-40.2 dBFS (cuts room noise)
+    localparam VERY_HIGH = 12'd3600;   //  (very loud sounds only)
+    localparam HIGH      = 12'd3400;   //  (loud sounds)
+    localparam MEDIUM    = 12'd3000;   //  (moderate sounds)
+    localparam LOW       = 12'd2600;   //  (quiet sounds)
+    localparam VERY_LOW  = 12'd2100;   //  (very quiet sounds)
+    localparam MIN       = 12'd2000;   //  (cuts room noise)
     
     // Release time parameters
     // Alpha values for exponential decay
@@ -33,7 +33,7 @@ module ControlLogic(
             3'b011:  open_threshold = MEDIUM;    
             3'b100:  open_threshold = HIGH;      
             3'b101:  open_threshold = VERY_HIGH; 
-            default: open_threshold = LOW;       
+            default: open_threshold = MEDIUM;       
         endcase
         
         // Hysteresis

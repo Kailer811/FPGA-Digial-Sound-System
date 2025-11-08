@@ -107,15 +107,28 @@ module board2(
                   an  = 4'b1011;
                   seg = 7'b1000010;
               end
-          3: if (fx_but) begin
+          3: 
+            if (fx_but && delay_but) begin
+                          an = 4'b0111;
+                          seg = 7'b0001110;
+                          end
+            else if  (fx_but) begin
                   an  = 4'b0111;
-                  seg = 7'b0001110;
-              end
-          4: if (delay_but) begin
+                  seg = 7'b0101111;
+                  end
+            
+              
+          4: 
+            if (delay_but && fx_but) begin
+                an = 4'b0111;
+                seg = 7'b0001110;
+            end
+            else if (delay_but) begin
                   an  = 4'b0111;
-                  seg = 7'b0001110;  
-                  dp  = 1'b0;
-              end
+                  seg = 7'b0100001;  
+                  
+            end
+              
       endcase
   end
     
