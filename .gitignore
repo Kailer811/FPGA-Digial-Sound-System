@@ -1,0 +1,24 @@
+# Vivado generated directories
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+xsim.dir/
+
+# Vivado logs, journals and crash dumps
+vivado*.log
+vivado*.jou
+vivado*.str
+vivado_pid*.zip
+hs_err_pid*.log
+
+# Generated simulation waveforms
+*.wdb
+*.vcd
+
+# OS files
+Thumbs.db
+.DS_Store
