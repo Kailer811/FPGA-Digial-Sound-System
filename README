@@ -1,4 +1,4 @@
-i# FPGA Digital Sound System
+# FPGA Digital Sound System
 
 A Verilog audio-processing project for the **Digilent Basys 3**, using a **Pmod MIC3** for microphone input and a **Pmod DA2** for analogue output. The combined design includes a three-band equaliser, compressor, noise gate, reverb, and delay, with controls on the board's switches and pushbuttons.
 
